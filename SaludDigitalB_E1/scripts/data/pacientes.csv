@@ -1,0 +1,3001 @@
+id_paciente,nombre,edad,sexo,distrito,servicio,fecha_atencion,monto
+P0001,Carlos Díaz,45,M,La Molina,Pediatría,2024-08-23,62.21
+P0002,Carlos Díaz,34,M,Surco,Pediatría,2023-02-12,59.12
+P0003,Jorge Ramírez,31,M,Barranco,Pediatría,2023-02-01,255.36
+P0004,Lucía Fernández,72,M,San Isidro,,2024-11-09,485.2
+P0005,Jorge Ramírez,12,F,La Molina,,2024-10-16,94.09
+P0006,Ana Torres,82,M,Miraflores,Ginecología,2024-10-05,400.11
+P0007,Ana Torres,9,M,,,2024-03-04,386.12
+P0008,Jorge Ramírez,31,F,San Borja,Pediatría,2023-06-11,389.82
+P0009,María Gómez,40,M,Barranco,Neurología,2023-01-03,190.28
+P0010,Luis Pérez,53,F,Miraflores,,2024-03-07,354.69
+P0011,Ana Torres,35,F,San Isidro,Traumatología,2023-06-02,337.8
+P0012,María Gómez,80,F,San Borja,Traumatología,2023-05-17,74.88
+P0013,Lucía Fernández,55,M,Barranco,,2023-08-07,244.48
+P0014,Ana Torres,47,M,Surco,Cardiología,2024-03-27,
+P0015,María Gómez,46,M,San Borja,Traumatología,2023-06-20,240.17
+P0016,Luis Pérez,72,M,Miraflores,Odontología,2023-07-29,298.99
+P0017,Luis Pérez,87,M,Barranco,Neurología,2024-03-26,102.66
+P0018,,4,F,San Isidro,Neurología,2024-10-09,297.68
+P0019,Lucía Fernández,73,M,Barranco,Pediatría,2024-06-04,363.79
+P0020,Jorge Ramírez,59,F,La Molina,Ginecología,2023-12-23,
+P0021,Luis Pérez,51,M,San Isidro,Traumatología,2023-10-05,365.0
+P0022,Carlos Díaz,65,M,San Borja,Cardiología,2023-06-19,291.7
+P0023,María Gómez,39,M,,Pediatría,2023-07-20,451.35
+P0024,Luis Pérez,25,F,Miraflores,Odontología,2023-01-21,280.42
+P0025,Jorge Ramírez,21,M,Barranco,Pediatría,2024-10-02,343.32
+P0026,Carlos Díaz,83,F,Miraflores,,2023-07-24,105.96
+P0027,Carlos Díaz,45,F,,Traumatología,2024-02-21,139.62
+P0028,Lucía Fernández,51,M,,Traumatología,2024-04-14,342.62
+P0029,María Gómez,79,M,Miraflores,Neurología,2023-07-22,329.3
+P0030,,92,M,La Molina,Cardiología,2023-05-09,224.18
+P0031,Carlos Díaz,60,M,La Molina,Pediatría,2023-03-09,412.91
+P0032,Ana Torres,48,F,La Molina,Ginecología,2023-07-20,170.09
+P0033,María Gómez,20,M,Miraflores,Pediatría,2024-04-19,
+P0034,Ana Torres,6,F,Barranco,Ginecología,2023-07-04,493.86
+P0035,Lucía Fernández,19,F,Miraflores,Traumatología,2024-06-18,287.04
+P0036,María Gómez,88,M,San Isidro,Traumatología,2023-10-05,305.25
+P0037,Ana Torres,62,M,,Cardiología,2023-04-01,322.85
+P0038,Carlos Díaz,55,F,Surco,,2023-02-20,159.08
+P0039,Ana Torres,82,F,Barranco,Traumatología,2024-07-14,107.78
+P0040,María Gómez,94,F,San Isidro,Traumatología,2023-11-23,422.02
+P0041,Jorge Ramírez,66,F,La Molina,Odontología,2023-04-01,358.16
+P0042,Jorge Ramírez,98,M,San Isidro,Ginecología,2024-11-28,69.75
+P0043,Ana Torres,65,F,Surco,Cardiología,2024-06-07,68.25
+P0044,Luis Pérez,85,M,San Isidro,Odontología,2023-03-18,353.25
+P0045,Lucía Fernández,85,M,San Isidro,Pediatría,2024-01-27,462.26
+P0046,Lucía Fernández,15,M,,Pediatría,2024-10-08,468.57
+P0047,Ana Torres,27,F,Barranco,Neurología,2023-11-17,375.99
+P0048,Lucía Fernández,41,F,La Molina,Pediatría,2024-04-02,424.84
+P0049,Luis Pérez,26,M,Surco,Ginecología,2023-06-02,
+P0050,Luis Pérez,6,F,San Borja,Neurología,2023-01-18,428.34
+P0051,Luis Pérez,77,M,Surco,Ginecología,2024-01-02,265.26
+P0052,Lucía Fernández,16,F,San Isidro,Odontología,2024-08-24,
+P0053,Luis Pérez,45,F,San Isidro,Neurología,2023-07-27,458.92
+P0054,Jorge Ramírez,74,M,Miraflores,Pediatría,2024-07-05,158.97
+P0055,Luis Pérez,28,F,Barranco,Odontología,2024-03-25,151.4
+P0056,Jorge Ramírez,81,M,La Molina,Odontología,2023-08-30,214.76
+P0057,María Gómez,60,F,Miraflores,Neurología,2024-09-20,170.4
+P0058,Luis Pérez,32,F,Miraflores,Pediatría,2024-06-07,219.1
+P0059,Luis Pérez,21,M,San Isidro,Pediatría,2023-02-06,297.67
+P0060,Luis Pérez,83,M,,Traumatología,2024-09-13,155.6
+P0061,Lucía Fernández,33,F,San Borja,Cardiología,2023-09-01,73.48
+P0062,Jorge Ramírez,39,M,Surco,Traumatología,2023-10-28,386.34
+P0063,María Gómez,88,M,San Isidro,Traumatología,2023-11-29,153.75
+P0064,Ana Torres,49,F,Surco,Odontología,2023-05-13,115.82
+P0065,María Gómez,5,F,San Isidro,Pediatría,2024-09-25,134.28
+P0066,Carlos Díaz,43,M,San Borja,,2023-04-06,383.11
+P0067,Lucía Fernández,59,F,La Molina,Ginecología,2024-06-13,364.0
+P0068,María Gómez,60,M,La Molina,Pediatría,2024-06-25,471.33
+P0069,Ana Torres,9,M,La Molina,Neurología,2024-03-16,127.06
+P0070,Lucía Fernández,38,F,Barranco,Neurología,2024-06-29,131.47
+P0071,Carlos Díaz,46,F,Miraflores,,2023-07-31,162.18
+P0072,María Gómez,45,M,San Isidro,,2023-06-17,58.28
+P0073,Luis Pérez,93,F,Barranco,Odontología,2023-06-24,187.91
+P0074,Lucía Fernández,28,F,La Molina,Traumatología,2024-04-09,99.64
+P0075,María Gómez,47,M,San Isidro,Odontología,2024-06-13,60.67
+P0076,Luis Pérez,89,M,Barranco,Neurología,2023-04-05,225.19
+P0077,Carlos Díaz,68,M,Barranco,Cardiología,2023-05-26,282.17
+P0078,Jorge Ramírez,69,F,San Isidro,Neurología,2024-11-04,426.98
+P0079,María Gómez,31,F,San Borja,Ginecología,2024-07-11,275.59
+P0080,Lucía Fernández,62,F,San Borja,Traumatología,2023-08-22,148.42
+P0081,Luis Pérez,63,F,,,2024-04-02,106.19
+P0082,,4,F,La Molina,,2023-12-17,
+P0083,María Gómez,60,M,La Molina,Ginecología,2023-09-30,326.0
+P0084,María Gómez,40,M,Surco,Traumatología,2023-01-24,97.95
+P0085,Lucía Fernández,33,M,Barranco,Cardiología,2024-09-29,485.18
+P0086,Luis Pérez,98,M,San Isidro,Traumatología,2023-11-18,60.2
+P0087,Carlos Díaz,37,F,,Ginecología,2023-09-01,466.6
+P0088,Jorge Ramírez,27,F,Miraflores,Cardiología,2024-03-01,200.95
+P0089,Luis Pérez,73,M,Barranco,Ginecología,2023-02-03,257.26
+P0090,Lucía Fernández,22,M,San Isidro,Pediatría,2024-04-02,
+P0091,María Gómez,32,F,Miraflores,Ginecología,2023-11-15,175.82
+P0092,Carlos Díaz,61,M,San Isidro,Ginecología,2024-07-19,471.72
+P0093,Luis Pérez,23,F,Miraflores,Cardiología,2023-08-04,417.09
+P0094,Jorge Ramírez,86,M,La Molina,Ginecología,2023-05-05,
+P0095,Carlos Díaz,35,F,Barranco,Pediatría,2023-07-14,316.0
+P0096,María Gómez,2,M,Barranco,Neurología,2024-09-06,281.05
+P0097,Luis Pérez,27,F,La Molina,Pediatría,2023-12-30,335.69
+P0098,Luis Pérez,70,M,Miraflores,Cardiología,2023-04-04,495.18
+P0099,Luis Pérez,63,M,Barranco,Pediatría,2024-11-25,425.08
+P0100,Luis Pérez,63,M,San Borja,Pediatría,2024-10-05,324.06
+P0101,María Gómez,41,M,Miraflores,Ginecología,2023-05-23,122.96
+P0102,Jorge Ramírez,17,M,,Neurología,2024-06-27,
+P0103,,67,F,Barranco,,2023-02-27,351.54
+P0104,Carlos Díaz,59,F,Surco,Traumatología,2024-06-01,189.93
+P0105,Luis Pérez,71,M,Miraflores,Ginecología,2024-07-29,198.87
+P0106,Carlos Díaz,99,M,La Molina,Odontología,2023-06-12,124.46
+P0107,Ana Torres,53,F,La Molina,Ginecología,2024-02-12,236.21
+P0108,Carlos Díaz,70,M,La Molina,Neurología,2023-08-15,383.74
+P0109,Jorge Ramírez,18,M,Miraflores,Neurología,2024-02-22,184.41
+P0110,Lucía Fernández,87,M,La Molina,Cardiología,2023-04-12,78.45
+P0111,Lucía Fernández,84,F,Surco,Neurología,2023-08-13,56.38
+P0112,Lucía Fernández,15,M,Surco,Neurología,2023-12-27,303.83
+P0113,Carlos Díaz,74,M,Surco,Ginecología,2023-06-17,124.43
+P0114,María Gómez,25,M,Barranco,Cardiología,2024-09-21,283.42
+P0115,Carlos Díaz,79,F,Miraflores,Pediatría,2023-09-24,469.17
+P0116,Luis Pérez,98,M,,Ginecología,2023-03-30,316.51
+P0117,María Gómez,4,F,La Molina,Cardiología,2023-07-20,277.79
+P0118,Ana Torres,97,F,,Cardiología,2024-02-08,
+P0119,Jorge Ramírez,36,F,Barranco,Ginecología,2024-08-24,322.32
+P0120,Lucía Fernández,38,F,San Isidro,Neurología,2024-11-04,414.42
+P0121,Carlos Díaz,69,F,Surco,Cardiología,2023-07-15,433.6
+P0122,,71,M,Surco,Pediatría,2024-04-10,482.12
+P0123,Luis Pérez,34,M,Surco,Pediatría,2023-10-28,404.91
+P0124,Ana Torres,86,F,Barranco,Cardiología,2023-07-03,365.31
+P0125,Jorge Ramírez,75,M,Surco,Odontología,2023-04-30,106.38
+P0126,María Gómez,12,M,Surco,Traumatología,2024-07-24,188.15
+P0127,Ana Torres,81,M,Barranco,Ginecología,2024-01-22,454.0
+P0128,Jorge Ramírez,46,M,Miraflores,Pediatría,2023-07-29,437.18
+P0129,Ana Torres,92,M,,Ginecología,2024-05-18,306.76
+P0130,Lucía Fernández,81,F,Miraflores,Cardiología,2023-11-25,82.32
+P0131,Lucía Fernández,72,M,San Borja,Odontología,2023-09-10,152.99
+P0132,Lucía Fernández,40,F,San Isidro,,2023-09-25,96.74
+P0133,María Gómez,95,M,Surco,Neurología,2023-12-02,216.67
+P0134,Lucía Fernández,0,M,Surco,Odontología,2024-01-08,154.91
+P0135,Luis Pérez,14,M,La Molina,Ginecología,2023-01-12,482.48
+P0136,María Gómez,35,M,Barranco,Traumatología,2024-03-17,254.6
+P0137,Ana Torres,75,F,San Isidro,Pediatría,2023-12-26,350.33
+P0138,Jorge Ramírez,4,M,Surco,,2023-03-30,319.65
+P0139,Luis Pérez,92,M,Barranco,Ginecología,2024-04-18,
+P0140,Ana Torres,68,F,Surco,,2024-01-25,430.79
+P0141,Luis Pérez,96,M,San Borja,Odontología,2024-11-01,
+P0142,Carlos Díaz,44,F,La Molina,Traumatología,2023-01-30,114.66
+P0143,Luis Pérez,28,M,Surco,Pediatría,2023-05-25,
+P0144,Carlos Díaz,80,F,San Isidro,Pediatría,2024-03-02,174.57
+P0145,María Gómez,58,M,Barranco,Cardiología,2024-08-16,
+P0146,Luis Pérez,59,F,Miraflores,Neurología,2024-09-19,304.87
+P0147,Luis Pérez,34,M,San Borja,Neurología,2024-01-20,478.36
+P0148,Jorge Ramírez,55,F,La Molina,Odontología,2023-02-06,472.08
+P0149,Lucía Fernández,72,F,Miraflores,,2023-10-28,296.46
+P0150,Jorge Ramírez,45,M,Barranco,Traumatología,2023-08-08,494.78
+P0151,Luis Pérez,36,F,San Isidro,,2023-12-01,444.56
+P0152,María Gómez,59,F,La Molina,Ginecología,2023-02-15,106.01
+P0153,,21,F,Miraflores,Pediatría,2023-05-10,
+P0154,,69,M,La Molina,Traumatología,2023-11-19,147.72
+P0155,Ana Torres,92,F,Miraflores,Odontología,2024-06-14,154.24
+P0156,María Gómez,94,M,,Traumatología,2024-04-01,387.0
+P0157,Carlos Díaz,27,F,Miraflores,Odontología,2024-03-21,487.39
+P0158,Jorge Ramírez,81,M,Surco,Ginecología,2023-11-22,62.23
+P0159,Jorge Ramírez,31,F,San Isidro,Traumatología,2024-10-07,90.77
+P0160,Carlos Díaz,86,F,Barranco,Ginecología,2023-02-16,245.77
+P0161,Lucía Fernández,5,M,San Borja,Ginecología,2024-01-19,230.79
+P0162,Carlos Díaz,64,F,La Molina,Traumatología,2023-10-12,319.5
+P0163,Ana Torres,42,M,Surco,Odontología,2023-11-09,166.42
+P0164,Jorge Ramírez,88,M,,Pediatría,2024-07-20,400.09
+P0165,Luis Pérez,76,F,Miraflores,,2024-04-16,271.82
+P0166,Lucía Fernández,70,M,La Molina,Neurología,2024-04-22,84.1
+P0167,Ana Torres,17,F,,Neurología,2023-01-12,145.23
+P0168,Ana Torres,95,M,Barranco,Cardiología,2023-06-20,421.69
+P0169,María Gómez,68,F,La Molina,Odontología,2024-03-21,291.01
+P0170,María Gómez,13,M,San Isidro,Ginecología,2023-07-25,122.39
+P0171,Lucía Fernández,96,M,San Borja,Pediatría,2024-04-22,
+P0172,Luis Pérez,62,F,San Isidro,Odontología,2023-01-16,147.55
+P0173,Ana Torres,48,F,Miraflores,Pediatría,2024-09-06,211.3
+P0174,María Gómez,55,F,Barranco,Cardiología,2023-12-08,129.0
+P0175,Carlos Díaz,7,F,Miraflores,Odontología,2024-09-24,277.62
+P0176,Carlos Díaz,50,M,San Isidro,Cardiología,2024-09-09,218.24
+P0177,Luis Pérez,66,F,La Molina,Traumatología,2023-05-12,420.84
+P0178,Ana Torres,38,M,,Traumatología,2024-05-16,449.23
+P0179,Lucía Fernández,18,F,La Molina,Odontología,2024-04-18,97.98
+P0180,Lucía Fernández,97,M,San Isidro,Ginecología,2023-07-12,453.21
+P0181,Luis Pérez,87,F,La Molina,Ginecología,2024-01-13,102.72
+P0182,Carlos Díaz,65,M,La Molina,Ginecología,2023-06-13,90.86
+P0183,Luis Pérez,51,F,La Molina,Traumatología,2023-03-08,205.51
+P0184,María Gómez,34,F,Surco,Traumatología,2023-10-13,440.31
+P0185,Carlos Díaz,46,F,Surco,Traumatología,2023-02-22,355.04
+P0186,Lucía Fernández,68,F,Barranco,Pediatría,2023-01-05,485.39
+P0187,Jorge Ramírez,8,F,Barranco,Cardiología,2024-08-13,159.67
+P0188,Jorge Ramírez,53,F,Barranco,Cardiología,2024-05-10,324.63
+P0189,Ana Torres,80,M,San Borja,,2023-04-07,305.92
+P0190,Lucía Fernández,33,M,La Molina,Neurología,2024-11-07,481.45
+P0191,Luis Pérez,5,M,La Molina,Odontología,2023-02-11,335.41
+P0192,Luis Pérez,54,M,Barranco,Cardiología,2024-02-09,373.79
+P0193,Luis Pérez,26,F,La Molina,Traumatología,2023-08-04,220.23
+P0194,Lucía Fernández,27,F,Barranco,Ginecología,2024-05-13,104.22
+P0195,María Gómez,35,M,La Molina,Odontología,2024-07-13,83.63
+P0196,Ana Torres,82,M,,Cardiología,2023-08-22,150.77
+P0197,Lucía Fernández,22,M,,Cardiología,2023-06-11,491.56
+P0198,María Gómez,25,F,La Molina,Odontología,2024-06-12,139.61
+P0199,Lucía Fernández,14,F,Miraflores,Neurología,2023-02-06,83.52
+P0200,Carlos Díaz,99,F,,Neurología,2023-11-16,368.08
+P0201,María Gómez,26,M,San Borja,Neurología,2023-05-16,494.07
+P0202,María Gómez,45,F,San Isidro,Pediatría,2023-06-26,
+P0203,María Gómez,55,M,,Neurología,2023-06-02,257.9
+P0204,Lucía Fernández,19,M,San Borja,Odontología,2023-08-29,448.62
+P0205,Carlos Díaz,33,M,Miraflores,Odontología,2024-09-26,100.08
+P0206,María Gómez,71,M,Surco,Cardiología,2024-05-27,111.71
+P0207,Jorge Ramírez,37,F,,Traumatología,2024-11-20,248.54
+P0208,Carlos Díaz,55,M,San Borja,,2023-04-23,186.14
+P0209,,27,F,San Isidro,Neurología,2024-05-28,135.43
+P0210,Ana Torres,80,F,Barranco,Pediatría,2023-07-07,312.8
+P0211,Ana Torres,47,M,Surco,,2023-12-23,391.43
+P0212,María Gómez,22,M,Surco,Cardiología,2023-08-09,228.26
+P0213,Jorge Ramírez,51,M,San Isidro,Odontología,2023-03-20,486.67
+P0214,María Gómez,2,F,San Borja,Ginecología,2024-08-03,148.32
+P0215,Lucía Fernández,97,F,San Isidro,Neurología,2023-12-16,261.27
+P0216,Ana Torres,74,M,San Borja,Traumatología,2024-05-19,403.89
+P0217,Ana Torres,11,F,Surco,Pediatría,2023-03-30,70.34
+P0218,,62,M,La Molina,Cardiología,2024-01-15,76.07
+P0219,María Gómez,29,F,San Isidro,Pediatría,2023-12-27,485.21
+P0220,María Gómez,78,M,San Isidro,Neurología,2024-09-30,268.73
+P0221,Carlos Díaz,34,F,La Molina,Traumatología,2023-05-07,312.29
+P0222,Carlos Díaz,82,F,Surco,Odontología,2023-05-10,231.68
+P0223,Carlos Díaz,31,M,La Molina,Ginecología,2023-06-15,287.39
+P0224,Carlos Díaz,41,M,Surco,Traumatología,2024-11-27,390.62
+P0225,Luis Pérez,78,F,Miraflores,Odontología,2024-01-08,127.41
+P0226,María Gómez,65,M,La Molina,Cardiología,2023-06-28,114.54
+P0227,Ana Torres,35,F,Barranco,Neurología,2023-01-09,287.96
+P0228,Ana Torres,33,F,Barranco,Cardiología,2024-06-11,
+P0229,Lucía Fernández,75,M,San Borja,Traumatología,2023-02-14,122.7
+P0230,Jorge Ramírez,29,F,La Molina,Odontología,2024-11-01,474.17
+P0231,Lucía Fernández,99,F,San Isidro,Odontología,2023-08-19,300.98
+P0232,Carlos Díaz,28,F,San Borja,Pediatría,2024-09-28,470.4
+P0233,María Gómez,94,F,San Borja,Odontología,2023-01-17,457.92
+P0234,María Gómez,83,F,Miraflores,Pediatría,2024-08-20,372.96
+P0235,Lucía Fernández,76,F,San Isidro,Pediatría,2023-09-11,127.89
+P0236,Ana Torres,67,F,San Borja,Odontología,2023-12-04,309.05
+P0237,Ana Torres,7,F,Barranco,,2023-08-27,290.27
+P0238,,93,F,Surco,Neurología,2023-03-08,
+P0239,Lucía Fernández,63,M,Miraflores,Odontología,2024-06-10,231.45
+P0240,Luis Pérez,37,M,,Cardiología,2024-09-18,488.46
+P0241,Luis Pérez,54,F,San Isidro,Traumatología,2023-04-12,
+P0242,María Gómez,20,F,San Isidro,,2024-03-03,361.15
+P0243,María Gómez,47,F,San Isidro,Traumatología,2023-02-05,
+P0244,Lucía Fernández,21,M,Barranco,Neurología,2024-09-28,466.78
+P0245,María Gómez,6,F,Barranco,Neurología,2023-04-16,391.1
+P0246,Ana Torres,18,M,La Molina,Odontología,2024-08-16,353.38
+P0247,María Gómez,97,M,Miraflores,,2024-03-09,300.45
+P0248,María Gómez,68,F,Barranco,,2023-12-12,
+P0249,Ana Torres,61,F,Miraflores,Pediatría,2024-02-19,246.15
+P0250,Ana Torres,80,M,Barranco,Odontología,2023-07-12,115.07
+P0251,Carlos Díaz,67,F,San Borja,Odontología,2024-02-01,143.67
+P0252,María Gómez,78,M,San Borja,Cardiología,2023-07-28,
+P0253,Ana Torres,70,F,San Isidro,Pediatría,2023-12-13,137.28
+P0254,Jorge Ramírez,17,F,San Isidro,Odontología,2024-09-01,53.23
+P0255,María Gómez,36,F,Barranco,Odontología,2023-03-10,343.53
+P0256,María Gómez,57,M,La Molina,Pediatría,2023-01-16,123.44
+P0257,Luis Pérez,99,M,La Molina,Cardiología,2024-07-10,393.2
+P0258,María Gómez,31,M,Surco,Odontología,2023-09-28,392.23
+P0259,Lucía Fernández,91,F,San Borja,Pediatría,2023-10-14,211.9
+P0260,,11,F,,,2024-04-14,189.25
+P0261,Luis Pérez,55,M,San Isidro,Traumatología,2024-04-18,406.91
+P0262,María Gómez,10,M,San Isidro,Neurología,2023-10-13,449.78
+P0263,Lucía Fernández,32,M,Surco,Traumatología,2024-11-21,155.29
+P0264,Ana Torres,29,F,Surco,Pediatría,2024-05-21,308.61
+P0265,Lucía Fernández,63,F,La Molina,,2023-09-22,171.08
+P0266,Carlos Díaz,69,F,La Molina,Ginecología,2023-12-24,345.09
+P0267,Luis Pérez,30,F,San Isidro,Cardiología,2024-10-05,258.11
+P0268,Jorge Ramírez,43,F,San Isidro,Neurología,2023-06-18,268.82
+P0269,Carlos Díaz,18,F,La Molina,Neurología,2024-02-03,478.64
+P0270,María Gómez,1,F,San Isidro,Pediatría,2023-05-09,254.88
+P0271,Lucía Fernández,93,M,San Isidro,Neurología,2024-02-08,99.35
+P0272,Ana Torres,92,F,Barranco,Traumatología,2024-02-27,198.31
+P0273,Lucía Fernández,88,F,Barranco,Neurología,2023-11-05,402.38
+P0274,Ana Torres,31,M,Barranco,Odontología,2024-12-01,199.94
+P0275,,5,M,Surco,Ginecología,2023-09-16,90.26
+P0276,Ana Torres,6,M,Barranco,Pediatría,2023-12-29,326.35
+P0277,Lucía Fernández,37,M,La Molina,,2023-07-08,92.8
+P0278,,25,M,San Borja,,2024-04-23,
+P0279,María Gómez,12,M,Miraflores,Cardiología,2024-06-14,101.3
+P0280,Carlos Díaz,16,F,Barranco,,2023-06-09,165.09
+P0281,Jorge Ramírez,14,M,,Traumatología,2024-04-25,397.51
+P0282,Carlos Díaz,71,F,Barranco,Cardiología,2023-07-04,279.85
+P0283,María Gómez,3,F,Surco,Neurología,2023-01-07,148.67
+P0284,Lucía Fernández,76,M,Barranco,Ginecología,2023-10-17,402.12
+P0285,Jorge Ramírez,58,M,La Molina,Neurología,2024-04-28,50.72
+P0286,Jorge Ramírez,12,F,Miraflores,Traumatología,2023-11-25,142.49
+P0287,Lucía Fernández,47,F,San Isidro,Traumatología,2023-04-09,393.02
+P0288,Luis Pérez,73,F,,Traumatología,2024-10-05,469.97
+P0289,Luis Pérez,8,M,San Borja,Traumatología,2024-05-18,71.39
+P0290,,19,F,,Traumatología,2023-10-30,98.8
+P0291,Carlos Díaz,49,F,Barranco,Ginecología,2023-08-12,59.79
+P0292,Lucía Fernández,17,M,San Isidro,Ginecología,2023-01-29,406.62
+P0293,Lucía Fernández,95,M,Surco,Traumatología,2023-02-22,430.94
+P0294,Lucía Fernández,10,M,Miraflores,Ginecología,2024-07-04,82.41
+P0295,Jorge Ramírez,72,F,San Borja,,2023-06-09,107.46
+P0296,Carlos Díaz,80,F,San Isidro,Odontología,2023-09-13,260.56
+P0297,Luis Pérez,68,M,Barranco,Neurología,2023-06-30,255.42
+P0298,Lucía Fernández,68,F,Miraflores,Cardiología,2023-08-16,
+P0299,Ana Torres,70,M,La Molina,Pediatría,2023-09-05,184.71
+P0300,Jorge Ramírez,44,M,Surco,Neurología,2024-07-20,382.94
+P0301,Lucía Fernández,87,F,La Molina,Cardiología,2024-07-07,193.35
+P0302,Lucía Fernández,40,M,San Borja,Traumatología,2024-08-01,303.0
+P0303,Carlos Díaz,62,F,Miraflores,Cardiología,2024-08-24,161.33
+P0304,Jorge Ramírez,84,M,,Cardiología,2024-01-28,136.05
+P0305,,1,M,Barranco,Odontología,2024-03-15,322.14
+P0306,Jorge Ramírez,41,M,Surco,Ginecología,2024-01-31,71.78
+P0307,Jorge Ramírez,54,F,San Borja,,2024-01-14,390.64
+P0308,María Gómez,12,F,Barranco,Ginecología,2024-05-06,347.25
+P0309,Jorge Ramírez,58,F,Miraflores,Pediatría,2023-11-17,368.84
+P0310,Carlos Díaz,17,F,Miraflores,Ginecología,2024-04-17,440.12
+P0311,Ana Torres,35,M,La Molina,Odontología,2024-08-20,270.19
+P0312,Luis Pérez,3,M,Miraflores,Pediatría,2023-06-13,128.25
+P0313,Carlos Díaz,80,M,Barranco,Ginecología,2023-08-24,293.68
+P0314,Lucía Fernández,50,F,,Odontología,2023-12-17,346.74
+P0315,María Gómez,19,F,,Cardiología,2024-02-13,120.65
+P0316,,3,M,San Isidro,Ginecología,2024-07-29,142.59
+P0317,Carlos Díaz,99,M,San Isidro,Odontología,2023-07-09,162.14
+P0318,Luis Pérez,39,F,,Ginecología,2023-10-07,426.82
+P0319,Ana Torres,51,M,,Ginecología,2023-12-31,254.94
+P0320,Jorge Ramírez,49,F,Surco,Neurología,2024-11-15,155.39
+P0321,Lucía Fernández,44,M,Surco,Neurología,2023-07-07,250.29
+P0322,María Gómez,22,F,La Molina,Ginecología,2024-02-21,173.18
+P0323,Luis Pérez,87,M,San Borja,Cardiología,2024-04-21,226.39
+P0324,María Gómez,79,M,San Isidro,Cardiología,2023-12-03,428.27
+P0325,Ana Torres,88,F,Miraflores,Ginecología,2024-04-18,260.29
+P0326,Lucía Fernández,35,F,Miraflores,Cardiología,2024-09-15,428.05
+P0327,Lucía Fernández,57,M,La Molina,Pediatría,2024-03-11,156.12
+P0328,Luis Pérez,99,F,Surco,Traumatología,2023-11-11,245.31
+P0329,María Gómez,46,M,Surco,Neurología,2023-11-06,484.81
+P0330,,92,M,Surco,Ginecología,2024-03-25,363.23
+P0331,Luis Pérez,46,F,Surco,Cardiología,2024-08-04,395.88
+P0332,Luis Pérez,95,M,San Isidro,Odontología,2024-04-17,499.08
+P0333,Luis Pérez,16,M,Barranco,Traumatología,2023-10-29,495.34
+P0334,Jorge Ramírez,5,M,San Borja,Neurología,2024-04-03,107.34
+P0335,Carlos Díaz,54,F,,,2023-03-20,385.34
+P0336,Carlos Díaz,68,M,Barranco,,2024-04-04,127.44
+P0337,Ana Torres,45,F,,Odontología,2024-10-09,463.96
+P0338,Carlos Díaz,73,F,Miraflores,Pediatría,2023-12-12,123.28
+P0339,Carlos Díaz,19,F,La Molina,Cardiología,2023-01-05,225.79
+P0340,Carlos Díaz,4,M,Barranco,Pediatría,2024-04-22,301.29
+P0341,Ana Torres,79,F,San Isidro,Pediatría,2024-04-04,75.21
+P0342,Carlos Díaz,5,F,Surco,Traumatología,2023-09-17,118.86
+P0343,María Gómez,60,F,San Isidro,Traumatología,2024-05-16,
+P0344,Ana Torres,1,F,Miraflores,Pediatría,2024-03-28,490.99
+P0345,Carlos Díaz,1,F,San Isidro,Cardiología,2024-04-27,491.52
+P0346,Carlos Díaz,29,F,San Isidro,Pediatría,2024-10-21,192.17
+P0347,Lucía Fernández,27,M,San Borja,Odontología,2024-11-06,102.47
+P0348,Carlos Díaz,34,F,San Isidro,Cardiología,2023-06-23,165.93
+P0349,Luis Pérez,34,F,Surco,Ginecología,2024-03-12,447.35
+P0350,Carlos Díaz,37,F,Miraflores,,2023-03-19,385.34
+P0351,Lucía Fernández,62,F,La Molina,Neurología,2024-03-28,396.18
+P0352,Luis Pérez,0,M,Barranco,Odontología,2023-10-10,303.1
+P0353,Lucía Fernández,37,M,San Borja,Ginecología,2023-12-06,58.52
+P0354,Lucía Fernández,40,F,Miraflores,,2023-02-09,473.96
+P0355,Lucía Fernández,91,M,Surco,Traumatología,2023-12-20,499.71
+P0356,Lucía Fernández,46,F,,Traumatología,2023-07-04,231.6
+P0357,Carlos Díaz,83,F,,Ginecología,2023-02-04,483.48
+P0358,Carlos Díaz,26,F,San Isidro,Ginecología,2023-02-19,113.58
+P0359,María Gómez,52,M,,Pediatría,2023-02-10,496.38
+P0360,Jorge Ramírez,28,F,Barranco,Traumatología,2023-10-28,90.71
+P0361,María Gómez,4,F,San Borja,Neurología,2023-05-12,83.67
+P0362,María Gómez,77,M,Surco,Ginecología,2024-02-02,435.78
+P0363,Ana Torres,12,M,Surco,Cardiología,2023-09-25,444.75
+P0364,Jorge Ramírez,68,F,San Borja,Odontología,2024-09-27,333.77
+P0365,Lucía Fernández,57,F,San Borja,Neurología,2024-10-08,
+P0366,Carlos Díaz,18,F,La Molina,Neurología,2023-02-04,248.65
+P0367,Carlos Díaz,63,M,San Borja,,2023-02-27,
+P0368,María Gómez,25,F,San Borja,,2023-10-30,142.99
+P0369,Jorge Ramírez,97,F,Miraflores,,2023-08-23,362.08
+P0370,,16,M,Barranco,Odontología,2024-01-17,345.07
+P0371,Carlos Díaz,46,F,San Isidro,,2023-04-04,392.23
+P0372,Carlos Díaz,37,F,Barranco,Odontología,2024-06-03,342.61
+P0373,Luis Pérez,68,M,,Ginecología,2024-07-16,446.56
+P0374,Luis Pérez,55,M,San Borja,Ginecología,2024-07-20,92.82
+P0375,Jorge Ramírez,48,F,Miraflores,,2024-07-10,169.11
+P0376,Luis Pérez,12,F,La Molina,Cardiología,2023-07-05,381.65
+P0377,Carlos Díaz,67,M,San Isidro,Traumatología,2023-09-10,434.26
+P0378,Lucía Fernández,59,F,San Borja,Ginecología,2023-03-26,254.0
+P0379,Lucía Fernández,43,M,San Borja,Cardiología,2024-01-24,472.84
+P0380,Carlos Díaz,91,F,,Ginecología,2023-01-20,456.19
+P0381,Ana Torres,67,F,Barranco,Neurología,2024-07-11,358.1
+P0382,Jorge Ramírez,47,F,La Molina,Neurología,2023-02-16,341.12
+P0383,María Gómez,86,M,,Odontología,2024-11-25,272.3
+P0384,Luis Pérez,97,M,La Molina,Cardiología,2024-03-03,210.01
+P0385,Carlos Díaz,19,F,Barranco,Odontología,2024-08-25,316.02
+P0386,,38,M,Surco,,2023-04-07,
+P0387,Lucía Fernández,89,M,Surco,Neurología,2023-02-04,204.96
+P0388,Lucía Fernández,79,M,Miraflores,Pediatría,2024-06-29,385.79
+P0389,Lucía Fernández,0,M,San Isidro,Ginecología,2024-09-20,
+P0390,Carlos Díaz,57,M,San Isidro,Pediatría,2023-06-07,96.24
+P0391,Lucía Fernández,43,F,La Molina,Ginecología,2024-04-07,499.37
+P0392,María Gómez,28,F,Miraflores,Neurología,2023-10-18,352.65
+P0393,Jorge Ramírez,77,F,La Molina,Pediatría,2023-01-16,431.94
+P0394,María Gómez,41,M,San Isidro,Neurología,2024-10-27,400.31
+P0395,Ana Torres,84,M,Surco,Cardiología,2024-10-05,63.66
+P0396,Lucía Fernández,37,M,Miraflores,Traumatología,2024-05-26,262.45
+P0397,Jorge Ramírez,24,M,San Isidro,Pediatría,2023-11-08,454.3
+P0398,Jorge Ramírez,50,F,Miraflores,Cardiología,2023-01-01,363.19
+P0399,Carlos Díaz,35,M,Barranco,Neurología,2023-09-15,477.92
+P0400,,62,F,Barranco,Odontología,2024-03-06,231.88
+P0401,Ana Torres,54,M,,Odontología,2024-09-25,420.38
+P0402,Lucía Fernández,97,F,Barranco,Neurología,2023-11-30,175.53
+P0403,Jorge Ramírez,67,M,,Neurología,2023-06-06,498.66
+P0404,Jorge Ramírez,22,F,Barranco,Cardiología,2023-01-05,433.63
+P0405,Carlos Díaz,38,M,San Isidro,Cardiología,2024-07-31,427.46
+P0406,Lucía Fernández,30,F,Surco,Traumatología,2024-01-01,475.8
+P0407,Ana Torres,95,M,La Molina,Ginecología,2023-10-18,495.05
+P0408,Luis Pérez,53,F,San Isidro,Traumatología,2024-10-17,66.3
+P0409,Lucía Fernández,31,M,,Neurología,2024-09-01,431.22
+P0410,María Gómez,22,M,La Molina,Odontología,2023-12-13,
+P0411,Jorge Ramírez,56,F,San Isidro,Neurología,2023-07-23,434.64
+P0412,María Gómez,82,M,San Borja,Ginecología,2024-07-17,466.41
+P0413,María Gómez,79,M,San Isidro,Odontología,2023-01-31,489.46
+P0414,María Gómez,11,F,Miraflores,Pediatría,2023-05-25,301.6
+P0415,Jorge Ramírez,89,M,Surco,Pediatría,2024-05-20,496.61
+P0416,Ana Torres,49,M,San Borja,Pediatría,2023-04-19,320.5
+P0417,Ana Torres,68,M,Miraflores,Odontología,2023-07-26,381.05
+P0418,Ana Torres,20,F,San Isidro,Pediatría,2024-08-23,480.75
+P0419,Jorge Ramírez,32,M,Miraflores,Neurología,2024-04-20,378.28
+P0420,Jorge Ramírez,8,F,La Molina,Odontología,2023-01-27,337.95
+P0421,Carlos Díaz,75,F,San Isidro,Ginecología,2024-09-22,258.93
+P0422,Jorge Ramírez,11,F,San Isidro,Ginecología,2023-11-21,451.33
+P0423,Carlos Díaz,16,F,San Borja,Cardiología,2024-10-15,493.99
+P0424,Ana Torres,80,M,Barranco,Traumatología,2024-08-15,282.72
+P0425,Jorge Ramírez,26,F,San Borja,Odontología,2023-03-04,411.74
+P0426,Luis Pérez,14,F,San Borja,Cardiología,2023-08-13,113.09
+P0427,Jorge Ramírez,19,M,Miraflores,Pediatría,2024-07-25,69.4
+P0428,Carlos Díaz,83,M,San Isidro,Cardiología,2023-02-03,111.83
+P0429,Ana Torres,94,F,Surco,Traumatología,2023-03-29,321.82
+P0430,Luis Pérez,43,M,,Ginecología,2023-12-21,175.95
+P0431,Ana Torres,23,M,Surco,Cardiología,2024-09-07,200.45
+P0432,Lucía Fernández,30,M,,Ginecología,2023-12-05,257.01
+P0433,Ana Torres,23,F,La Molina,Ginecología,2023-02-09,429.64
+P0434,Ana Torres,70,M,San Isidro,Neurología,2024-05-19,221.56
+P0435,Jorge Ramírez,32,M,San Isidro,Odontología,2023-11-04,175.31
+P0436,Carlos Díaz,10,F,La Molina,,2024-03-23,120.64
+P0437,Ana Torres,12,M,Barranco,Pediatría,2024-07-08,347.54
+P0438,Ana Torres,56,M,Surco,Neurología,2023-03-07,430.17
+P0439,Jorge Ramírez,74,F,La Molina,Cardiología,2023-07-29,485.99
+P0440,Ana Torres,50,M,Miraflores,Odontología,2023-02-14,389.19
+P0441,Ana Torres,32,M,Miraflores,Neurología,2023-02-28,393.11
+P0442,Carlos Díaz,2,F,San Borja,,2024-01-29,87.01
+P0443,,70,M,San Borja,Traumatología,2024-01-10,401.38
+P0444,Lucía Fernández,2,F,Miraflores,Neurología,2024-04-22,447.68
+P0445,María Gómez,16,F,San Isidro,Odontología,2024-05-21,161.49
+P0446,Jorge Ramírez,63,F,Barranco,,2023-03-15,171.66
+P0447,Luis Pérez,19,M,San Borja,Odontología,2023-05-30,483.66
+P0448,María Gómez,15,M,Surco,Odontología,2023-09-01,127.82
+P0449,Luis Pérez,25,F,San Borja,Traumatología,2023-06-15,488.8
+P0450,Lucía Fernández,60,M,Miraflores,Cardiología,2024-05-08,366.57
+P0451,Jorge Ramírez,20,M,Surco,,2024-06-10,306.16
+P0452,María Gómez,69,M,San Isidro,Traumatología,2024-02-29,62.77
+P0453,Jorge Ramírez,63,F,San Isidro,Traumatología,2024-02-01,117.12
+P0454,Jorge Ramírez,92,F,,Neurología,2024-09-16,361.94
+P0455,Jorge Ramírez,84,F,Barranco,Neurología,2024-02-24,161.29
+P0456,Jorge Ramírez,19,F,Miraflores,Cardiología,2023-09-25,371.56
+P0457,Carlos Díaz,48,F,San Borja,,2023-08-07,357.61
+P0458,Ana Torres,95,F,Miraflores,Neurología,2024-08-25,396.81
+P0459,Ana Torres,99,M,Miraflores,,2023-08-28,
+P0460,María Gómez,73,M,Miraflores,Neurología,2024-01-11,352.6
+P0461,Luis Pérez,82,F,Surco,Traumatología,2023-01-14,61.31
+P0462,Lucía Fernández,45,F,Miraflores,Traumatología,2024-10-08,240.87
+P0463,Carlos Díaz,31,M,La Molina,Odontología,2023-05-19,310.16
+P0464,Carlos Díaz,15,M,Surco,Cardiología,2024-10-26,274.31
+P0465,Jorge Ramírez,69,F,San Isidro,Ginecología,2023-02-27,444.52
+P0466,,73,M,Barranco,Odontología,2024-03-05,360.8
+P0467,Jorge Ramírez,88,F,La Molina,Neurología,2023-09-11,137.93
+P0468,Ana Torres,14,F,Barranco,Ginecología,2023-06-03,57.38
+P0469,Luis Pérez,72,M,Miraflores,Pediatría,2024-07-13,477.91
+P0470,Ana Torres,52,F,La Molina,Traumatología,2023-09-22,137.77
+P0471,Ana Torres,94,F,San Borja,Pediatría,2024-09-21,125.24
+P0472,Jorge Ramírez,25,M,San Borja,Traumatología,2023-12-03,57.84
+P0473,Carlos Díaz,91,F,San Borja,Pediatría,2023-08-01,175.4
+P0474,María Gómez,93,M,Surco,Traumatología,2023-08-02,61.9
+P0475,Jorge Ramírez,75,M,San Isidro,Neurología,2023-01-25,224.12
+P0476,Ana Torres,24,M,Surco,Cardiología,2023-03-12,373.07
+P0477,Lucía Fernández,90,M,San Isidro,Odontología,2024-04-10,453.7
+P0478,Lucía Fernández,97,M,Surco,Neurología,2024-09-22,124.52
+P0479,María Gómez,27,F,La Molina,Neurología,2024-09-27,131.9
+P0480,Carlos Díaz,51,M,Barranco,Traumatología,2023-08-06,436.83
+P0481,Lucía Fernández,60,M,San Isidro,Traumatología,2024-06-30,124.09
+P0482,Luis Pérez,96,M,Miraflores,Traumatología,2024-08-31,416.8
+P0483,Carlos Díaz,15,M,Barranco,Traumatología,2024-10-20,114.15
+P0484,Luis Pérez,44,M,La Molina,Pediatría,2024-01-23,302.21
+P0485,Ana Torres,45,F,San Borja,Neurología,2023-04-01,117.55
+P0486,Jorge Ramírez,14,M,,Cardiología,2024-04-28,299.41
+P0487,Luis Pérez,99,F,San Borja,Traumatología,2024-05-22,268.85
+P0488,Luis Pérez,60,F,Barranco,Neurología,2024-06-03,431.17
+P0489,María Gómez,58,F,San Borja,Ginecología,2023-03-16,169.09
+P0490,Carlos Díaz,15,F,San Isidro,Ginecología,2024-03-23,475.56
+P0491,Ana Torres,89,F,Surco,Ginecología,2023-03-27,305.14
+P0492,Lucía Fernández,31,M,,,2023-05-09,175.36
+P0493,Ana Torres,87,F,San Borja,Neurología,2023-10-12,429.09
+P0494,Ana Torres,10,M,Miraflores,Cardiología,2024-09-20,136.23
+P0495,María Gómez,99,F,San Isidro,Pediatría,2024-03-17,389.79
+P0496,Ana Torres,29,F,Barranco,Traumatología,2023-06-20,344.67
+P0497,Luis Pérez,9,F,Barranco,Ginecología,2023-01-23,466.2
+P0498,Carlos Díaz,88,M,San Isidro,Cardiología,2024-01-09,132.42
+P0499,,80,F,San Borja,Pediatría,2023-02-06,124.27
+P0500,Ana Torres,6,F,San Isidro,Pediatría,2024-02-05,303.89
+P0501,Lucía Fernández,56,F,Miraflores,Traumatología,2023-07-13,286.79
+P0502,María Gómez,74,M,San Isidro,Traumatología,2024-09-18,154.93
+P0503,Jorge Ramírez,81,F,La Molina,Neurología,2023-01-11,422.96
+P0504,Carlos Díaz,73,M,Barranco,Traumatología,2024-04-14,370.59
+P0505,Jorge Ramírez,55,M,Surco,Ginecología,2023-09-30,429.67
+P0506,Luis Pérez,10,M,Surco,Pediatría,2023-01-20,224.54
+P0507,Lucía Fernández,75,M,San Isidro,Odontología,2023-03-22,452.12
+P0508,Jorge Ramírez,57,F,San Isidro,Pediatría,2023-08-07,179.22
+P0509,Ana Torres,99,F,,Pediatría,2024-02-14,337.44
+P0510,Carlos Díaz,77,F,Surco,Traumatología,2023-03-06,377.04
+P0511,María Gómez,64,M,San Borja,Pediatría,2024-07-16,87.24
+P0512,Jorge Ramírez,86,F,San Isidro,Neurología,2024-07-26,484.66
+P0513,,78,M,San Isidro,Cardiología,2024-10-24,88.71
+P0514,Luis Pérez,47,M,Barranco,,2023-07-29,397.75
+P0515,María Gómez,78,M,Miraflores,Odontología,2024-08-08,399.55
+P0516,Lucía Fernández,53,M,Surco,Cardiología,2023-06-18,146.2
+P0517,Luis Pérez,24,M,Surco,Pediatría,2023-09-08,157.81
+P0518,Lucía Fernández,89,F,San Isidro,Ginecología,2024-02-11,107.14
+P0519,Carlos Díaz,51,F,Barranco,Pediatría,2023-04-06,64.78
+P0520,Jorge Ramírez,85,F,La Molina,Neurología,2023-04-21,191.62
+P0521,Lucía Fernández,27,F,Surco,Pediatría,2023-05-24,190.9
+P0522,María Gómez,84,M,,Pediatría,2023-07-15,146.83
+P0523,Carlos Díaz,62,F,Miraflores,,2024-01-14,131.5
+P0524,Ana Torres,43,F,Miraflores,Traumatología,2024-06-01,142.0
+P0525,Carlos Díaz,2,F,Miraflores,Odontología,2023-05-22,348.94
+P0526,María Gómez,25,M,Miraflores,Ginecología,2023-08-07,371.15
+P0527,Lucía Fernández,6,F,Barranco,Neurología,2024-11-12,430.73
+P0528,Ana Torres,40,F,Barranco,Cardiología,2023-01-11,303.79
+P0529,Jorge Ramírez,76,F,San Borja,Neurología,2024-10-22,421.71
+P0530,Luis Pérez,81,M,San Borja,Ginecología,2023-04-16,
+P0531,Carlos Díaz,36,F,Surco,Pediatría,2023-08-01,481.66
+P0532,Carlos Díaz,40,M,La Molina,,2023-03-02,76.51
+P0533,Lucía Fernández,10,M,La Molina,Odontología,2023-11-01,113.99
+P0534,Ana Torres,96,F,Miraflores,Neurología,2023-06-14,134.0
+P0535,María Gómez,2,F,Surco,Cardiología,2023-07-22,360.88
+P0536,Ana Torres,94,F,La Molina,Odontología,2024-11-09,288.93
+P0537,Lucía Fernández,19,F,Miraflores,Traumatología,2024-07-24,78.23
+P0538,Carlos Díaz,47,F,Miraflores,Traumatología,2024-11-30,269.56
+P0539,Lucía Fernández,8,M,San Isidro,Neurología,2023-11-12,191.22
+P0540,María Gómez,74,F,Barranco,Odontología,2023-04-08,335.61
+P0541,Jorge Ramírez,3,M,Barranco,Ginecología,2023-12-23,381.2
+P0542,Luis Pérez,25,F,Surco,Cardiología,2024-04-10,471.01
+P0543,Jorge Ramírez,0,M,Barranco,Pediatría,2023-06-02,253.71
+P0544,María Gómez,1,F,Miraflores,Odontología,2023-08-31,
+P0545,María Gómez,90,M,,Pediatría,2024-10-13,242.38
+P0546,Ana Torres,37,F,San Borja,Pediatría,2024-10-16,204.82
+P0547,Luis Pérez,0,F,La Molina,,2024-05-28,269.66
+P0548,Lucía Fernández,99,F,,Cardiología,2024-06-15,463.37
+P0549,Lucía Fernández,66,M,La Molina,Pediatría,2023-07-22,313.22
+P0550,María Gómez,48,F,Miraflores,Cardiología,2024-01-09,497.95
+P0551,Jorge Ramírez,66,M,Miraflores,Neurología,2024-03-26,91.42
+P0552,Ana Torres,15,F,La Molina,Odontología,2024-04-23,387.3
+P0553,Luis Pérez,83,M,Surco,Ginecología,2024-08-21,328.44
+P0554,María Gómez,72,F,Barranco,Neurología,2024-07-21,186.68
+P0555,María Gómez,71,M,Miraflores,Odontología,2024-09-30,183.9
+P0556,María Gómez,64,M,Miraflores,Traumatología,2024-08-13,108.82
+P0557,,26,M,La Molina,Traumatología,2024-08-26,181.54
+P0558,Lucía Fernández,69,M,Miraflores,Neurología,2023-03-03,297.15
+P0559,Carlos Díaz,70,F,San Borja,,2024-04-14,398.43
+P0560,Ana Torres,69,F,Barranco,Cardiología,2023-09-18,67.47
+P0561,Carlos Díaz,97,F,San Borja,Odontología,2024-09-19,439.79
+P0562,Ana Torres,80,F,San Borja,Traumatología,2023-05-16,144.37
+P0563,Carlos Díaz,27,F,,Cardiología,2024-06-06,317.25
+P0564,Luis Pérez,89,F,San Isidro,Odontología,2023-09-10,464.25
+P0565,Ana Torres,33,F,Barranco,Traumatología,2024-05-10,55.04
+P0566,Ana Torres,57,M,San Borja,Ginecología,2024-11-20,400.22
+P0567,Lucía Fernández,69,M,Barranco,Cardiología,2024-03-02,102.73
+P0568,Ana Torres,67,M,Surco,Ginecología,2023-08-10,
+P0569,Luis Pérez,90,F,San Borja,Pediatría,2024-03-02,164.85
+P0570,Carlos Díaz,13,M,San Borja,,2023-12-07,454.02
+P0571,Ana Torres,71,F,Miraflores,Traumatología,2024-04-26,263.87
+P0572,Ana Torres,76,F,San Isidro,Neurología,2023-01-18,203.64
+P0573,Luis Pérez,72,M,La Molina,Neurología,2024-10-14,291.19
+P0574,Ana Torres,48,F,San Isidro,Odontología,2024-03-23,343.89
+P0575,,60,F,La Molina,Odontología,2023-11-19,112.55
+P0576,Lucía Fernández,46,M,La Molina,Cardiología,2023-12-09,58.79
+P0577,Luis Pérez,41,F,San Borja,Ginecología,2024-03-07,228.57
+P0578,Carlos Díaz,79,F,La Molina,Traumatología,2023-11-14,355.23
+P0579,Carlos Díaz,5,F,Miraflores,Cardiología,2024-11-07,381.84
+P0580,Ana Torres,46,M,Barranco,Pediatría,2023-12-31,213.33
+P0581,Luis Pérez,3,F,San Borja,Ginecología,2023-11-28,208.51
+P0582,Luis Pérez,94,M,La Molina,Odontología,2023-12-07,216.57
+P0583,Lucía Fernández,17,F,Surco,Pediatría,2024-06-18,394.61
+P0584,Ana Torres,1,F,Barranco,Ginecología,2024-10-14,102.02
+P0585,Ana Torres,92,F,La Molina,Pediatría,2024-10-21,400.52
+P0586,Jorge Ramírez,33,M,La Molina,Cardiología,2023-07-01,97.9
+P0587,María Gómez,23,F,San Borja,Odontología,2023-06-14,328.45
+P0588,Carlos Díaz,57,F,San Borja,Neurología,2023-11-26,429.89
+P0589,María Gómez,24,F,La Molina,Odontología,2023-12-27,491.08
+P0590,Luis Pérez,36,M,Surco,Cardiología,2023-09-26,434.49
+P0591,Ana Torres,81,M,San Isidro,Traumatología,2023-02-15,364.6
+P0592,Lucía Fernández,55,M,Surco,Pediatría,2024-07-07,421.1
+P0593,Lucía Fernández,74,F,Barranco,Cardiología,2023-03-27,386.74
+P0594,Carlos Díaz,73,M,San Borja,Neurología,2024-04-26,197.13
+P0595,,54,F,Surco,Pediatría,2023-07-08,431.17
+P0596,Jorge Ramírez,28,F,San Borja,Odontología,2023-08-26,169.36
+P0597,Lucía Fernández,61,F,San Borja,Pediatría,2023-06-23,
+P0598,Luis Pérez,90,M,Miraflores,Neurología,2023-11-13,202.96
+P0599,Jorge Ramírez,7,F,Miraflores,Cardiología,2024-01-01,366.44
+P0600,María Gómez,3,F,La Molina,Ginecología,2023-05-26,94.21
+P0601,Luis Pérez,29,F,Miraflores,Ginecología,2023-09-17,322.08
+P0602,Jorge Ramírez,45,F,San Borja,Traumatología,2023-02-01,496.35
+P0603,Ana Torres,28,F,San Borja,Pediatría,2023-09-24,280.17
+P0604,Carlos Díaz,77,M,La Molina,Ginecología,2024-09-17,414.14
+P0605,Carlos Díaz,23,F,Miraflores,Cardiología,2024-05-28,431.03
+P0606,María Gómez,92,F,La Molina,Odontología,2024-06-03,
+P0607,Carlos Díaz,93,M,San Isidro,Neurología,2024-10-18,385.14
+P0608,María Gómez,51,M,Surco,,2024-06-06,154.36
+P0609,Lucía Fernández,53,M,,Pediatría,2024-05-10,62.39
+P0610,María Gómez,37,M,Miraflores,Odontología,2024-02-18,255.19
+P0611,María Gómez,56,F,Miraflores,,2023-06-24,328.39
+P0612,Lucía Fernández,37,M,La Molina,Neurología,2023-04-13,169.38
+P0613,Luis Pérez,65,F,San Isidro,Cardiología,2024-09-12,283.42
+P0614,Luis Pérez,58,F,Barranco,Cardiología,2024-01-12,194.61
+P0615,Lucía Fernández,11,F,San Isidro,Cardiología,2024-07-02,91.22
+P0616,Lucía Fernández,42,F,La Molina,Pediatría,2024-03-10,340.5
+P0617,María Gómez,7,M,San Isidro,Ginecología,2023-03-12,93.47
+P0618,Luis Pérez,79,F,Miraflores,Traumatología,2024-08-23,261.22
+P0619,María Gómez,62,F,Surco,Pediatría,2023-08-22,289.89
+P0620,Luis Pérez,88,M,Miraflores,Odontología,2024-03-07,109.82
+P0621,Luis Pérez,74,M,Barranco,Traumatología,2023-02-13,123.86
+P0622,Jorge Ramírez,96,M,Miraflores,Cardiología,2024-04-04,126.79
+P0623,Ana Torres,49,F,La Molina,Ginecología,2024-10-07,385.85
+P0624,María Gómez,53,F,Miraflores,Neurología,2023-10-29,226.96
+P0625,,41,M,San Isidro,Traumatología,2024-11-07,345.91
+P0626,Luis Pérez,13,F,San Isidro,Traumatología,2023-02-06,483.8
+P0627,Ana Torres,37,M,San Borja,Ginecología,2023-10-17,293.75
+P0628,Carlos Díaz,88,M,La Molina,Cardiología,2024-09-19,438.49
+P0629,Jorge Ramírez,41,F,San Borja,Cardiología,2023-03-16,119.41
+P0630,Luis Pérez,58,F,Surco,Ginecología,2023-12-30,70.05
+P0631,Carlos Díaz,89,F,Surco,Cardiología,2023-07-31,252.87
+P0632,Ana Torres,86,M,San Isidro,,2024-07-01,115.97
+P0633,Luis Pérez,82,F,San Isidro,Neurología,2024-04-23,336.35
+P0634,Carlos Díaz,70,M,,Traumatología,2024-10-04,358.69
+P0635,Jorge Ramírez,40,F,San Borja,Neurología,2024-10-08,274.5
+P0636,Luis Pérez,18,M,,Cardiología,2024-06-29,331.57
+P0637,Jorge Ramírez,28,F,Barranco,,2023-06-08,127.46
+P0638,Lucía Fernández,6,M,San Isidro,,2023-05-07,312.25
+P0639,María Gómez,6,M,Miraflores,Pediatría,2023-06-10,263.03
+P0640,Jorge Ramírez,5,M,San Borja,Neurología,2023-08-13,356.95
+P0641,Carlos Díaz,46,M,San Borja,,2023-03-13,376.27
+P0642,,10,F,San Borja,Ginecología,2024-10-20,122.76
+P0643,Carlos Díaz,66,F,Barranco,Cardiología,2023-02-16,198.61
+P0644,María Gómez,28,M,San Borja,Odontología,2023-06-15,205.53
+P0645,Ana Torres,66,F,,Neurología,2023-11-21,364.93
+P0646,Ana Torres,14,M,Surco,Neurología,2023-04-16,167.2
+P0647,Luis Pérez,80,F,,Traumatología,2024-01-29,356.42
+P0648,Jorge Ramírez,38,M,San Isidro,Traumatología,2023-05-23,85.66
+P0649,Jorge Ramírez,97,F,Surco,Pediatría,2023-10-07,286.63
+P0650,Carlos Díaz,16,M,Surco,,2023-04-11,250.97
+P0651,Ana Torres,65,M,Barranco,Traumatología,2023-03-15,307.08
+P0652,Lucía Fernández,32,M,San Borja,Neurología,2024-11-26,237.51
+P0653,María Gómez,98,F,,Odontología,2024-09-13,164.37
+P0654,Jorge Ramírez,79,F,La Molina,Odontología,2024-01-02,159.66
+P0655,Luis Pérez,26,F,La Molina,Odontología,2023-12-21,294.16
+P0656,Ana Torres,17,F,La Molina,Odontología,2023-10-16,
+P0657,Carlos Díaz,86,M,Surco,Neurología,2024-07-02,143.95
+P0658,Lucía Fernández,38,M,San Borja,Odontología,2024-11-28,289.4
+P0659,María Gómez,37,F,San Isidro,Ginecología,2024-03-28,128.77
+P0660,Carlos Díaz,59,F,Barranco,Traumatología,2024-11-23,94.64
+P0661,Carlos Díaz,69,F,San Borja,Ginecología,2023-11-26,224.29
+P0662,Lucía Fernández,55,F,San Isidro,Pediatría,2023-10-03,450.33
+P0663,Jorge Ramírez,97,M,La Molina,Traumatología,2024-05-02,335.68
+P0664,Luis Pérez,11,F,,,2024-03-26,57.15
+P0665,Carlos Díaz,58,F,Barranco,,2023-07-15,405.17
+P0666,Lucía Fernández,62,M,Miraflores,Ginecología,2023-12-15,180.6
+P0667,Luis Pérez,83,F,Miraflores,Ginecología,2023-11-21,
+P0668,Lucía Fernández,18,F,,,2024-03-17,250.67
+P0669,Jorge Ramírez,89,M,Miraflores,,2023-04-14,
+P0670,Luis Pérez,11,F,La Molina,Cardiología,2024-09-08,430.48
+P0671,,0,M,San Borja,Ginecología,2024-03-30,443.44
+P0672,,38,F,Barranco,Ginecología,2023-02-24,368.83
+P0673,Carlos Díaz,83,M,Barranco,Cardiología,2024-08-04,222.06
+P0674,Carlos Díaz,36,M,Barranco,Ginecología,2023-07-18,489.1
+P0675,María Gómez,56,M,San Isidro,Cardiología,2024-07-30,497.03
+P0676,Lucía Fernández,49,F,San Isidro,Pediatría,2024-08-19,456.87
+P0677,Carlos Díaz,78,F,Barranco,Odontología,2024-02-23,348.41
+P0678,Luis Pérez,65,F,San Borja,Odontología,2023-02-11,58.96
+P0679,Lucía Fernández,80,F,La Molina,Traumatología,2023-09-18,
+P0680,Carlos Díaz,31,F,Barranco,,2024-09-02,320.03
+P0681,María Gómez,69,M,,Pediatría,2023-01-09,292.05
+P0682,Luis Pérez,54,F,San Borja,Neurología,2023-03-09,206.41
+P0683,Lucía Fernández,88,F,Barranco,Ginecología,2023-04-13,
+P0684,Carlos Díaz,10,M,Surco,Neurología,2023-12-16,83.56
+P0685,Jorge Ramírez,30,F,,Ginecología,2023-06-04,145.92
+P0686,Lucía Fernández,88,F,Barranco,Traumatología,2023-07-03,193.9
+P0687,,41,F,Surco,Traumatología,2024-03-09,203.98
+P0688,Luis Pérez,70,M,Surco,Odontología,2023-10-29,410.8
+P0689,Jorge Ramírez,52,M,La Molina,Traumatología,2023-07-13,273.11
+P0690,Jorge Ramírez,70,M,San Borja,Odontología,2023-08-12,307.94
+P0691,Carlos Díaz,39,F,San Borja,Odontología,2023-05-29,129.51
+P0692,María Gómez,79,M,La Molina,Traumatología,2024-04-15,324.84
+P0693,Jorge Ramírez,1,M,Surco,Ginecología,2023-06-02,89.8
+P0694,Jorge Ramírez,97,M,Surco,Odontología,2023-11-04,388.32
+P0695,Ana Torres,32,M,Surco,,2024-06-16,359.41
+P0696,Lucía Fernández,50,F,San Borja,,2023-05-23,277.68
+P0697,Jorge Ramírez,3,M,Surco,Cardiología,2023-03-20,210.83
+P0698,Ana Torres,17,F,La Molina,Ginecología,2023-02-22,159.12
+P0699,Lucía Fernández,92,F,Miraflores,Odontología,2024-10-04,117.69
+P0700,Jorge Ramírez,47,F,Barranco,Pediatría,2024-09-03,250.78
+P0701,Jorge Ramírez,12,F,Miraflores,Ginecología,2023-12-03,
+P0702,Carlos Díaz,91,F,Miraflores,Odontología,2023-07-24,219.76
+P0703,Ana Torres,14,M,La Molina,Pediatría,2024-06-13,227.57
+P0704,Luis Pérez,26,F,La Molina,,2023-11-15,267.5
+P0705,Ana Torres,68,F,Barranco,Odontología,2023-08-26,92.83
+P0706,María Gómez,83,M,Miraflores,Neurología,2023-06-02,440.67
+P0707,María Gómez,37,F,Surco,Traumatología,2024-08-12,198.14
+P0708,María Gómez,36,M,San Borja,Odontología,2023-08-10,162.36
+P0709,Jorge Ramírez,1,F,Barranco,Cardiología,2023-04-20,113.97
+P0710,Luis Pérez,84,F,San Borja,,2023-12-17,130.14
+P0711,Luis Pérez,66,F,La Molina,Cardiología,2024-04-25,241.53
+P0712,Carlos Díaz,93,F,Barranco,Pediatría,2023-11-12,189.04
+P0713,Ana Torres,51,M,San Isidro,Ginecología,2024-06-11,417.09
+P0714,Carlos Díaz,92,F,,Odontología,2023-09-11,168.01
+P0715,Ana Torres,19,M,Miraflores,Pediatría,2023-08-20,76.74
+P0716,Jorge Ramírez,84,F,San Borja,Traumatología,2023-11-09,100.42
+P0717,Carlos Díaz,88,F,La Molina,Neurología,2023-08-30,461.34
+P0718,Jorge Ramírez,26,M,,Traumatología,2023-09-12,251.28
+P0719,María Gómez,2,F,Surco,Odontología,2024-02-02,373.92
+P0720,,47,F,San Isidro,Ginecología,2023-10-15,326.59
+P0721,Carlos Díaz,99,M,La Molina,Odontología,2023-10-11,374.4
+P0722,María Gómez,90,M,Surco,Neurología,2023-11-06,197.21
+P0723,Luis Pérez,20,F,La Molina,,2023-04-05,413.21
+P0724,Jorge Ramírez,67,M,Miraflores,,2023-06-04,113.75
+P0725,Luis Pérez,38,M,San Borja,Pediatría,2024-11-27,439.7
+P0726,María Gómez,10,F,Barranco,Odontología,2024-08-28,221.42
+P0727,Lucía Fernández,38,F,San Borja,Traumatología,2024-11-28,489.5
+P0728,Jorge Ramírez,95,M,San Borja,Ginecología,2023-01-28,301.28
+P0729,Lucía Fernández,89,M,Miraflores,,2024-09-09,285.04
+P0730,Jorge Ramírez,91,M,San Borja,Traumatología,2024-06-27,
+P0731,Luis Pérez,0,F,Barranco,Traumatología,2024-08-14,364.19
+P0732,María Gómez,48,M,La Molina,Cardiología,2024-06-24,387.19
+P0733,Jorge Ramírez,26,M,San Isidro,Neurología,2023-02-24,322.01
+P0734,Jorge Ramírez,96,M,Surco,Pediatría,2024-07-03,387.08
+P0735,Luis Pérez,11,F,Miraflores,Traumatología,2024-07-24,450.62
+P0736,Jorge Ramírez,1,M,San Isidro,Ginecología,2024-02-25,98.25
+P0737,Luis Pérez,28,F,La Molina,Cardiología,2024-01-09,338.23
+P0738,Carlos Díaz,23,M,La Molina,Traumatología,2024-02-13,289.79
+P0739,Ana Torres,50,M,Barranco,,2024-09-26,163.71
+P0740,Carlos Díaz,94,M,Barranco,,2024-08-02,134.72
+P0741,María Gómez,45,F,,Ginecología,2024-10-31,327.39
+P0742,Carlos Díaz,81,F,Barranco,Pediatría,2024-08-21,366.73
+P0743,María Gómez,74,F,La Molina,,2024-03-04,460.8
+P0744,Ana Torres,66,M,Barranco,Neurología,2024-07-29,81.73
+P0745,María Gómez,34,M,La Molina,Neurología,2024-09-19,
+P0746,Carlos Díaz,43,M,San Borja,Pediatría,2024-10-03,218.98
+P0747,Luis Pérez,97,F,La Molina,Odontología,2023-12-30,299.67
+P0748,María Gómez,87,M,Barranco,Cardiología,2023-06-16,419.33
+P0749,Luis Pérez,8,F,San Borja,Cardiología,2023-11-16,370.35
+P0750,Jorge Ramírez,21,M,La Molina,Odontología,2024-01-03,369.64
+P0751,Luis Pérez,20,M,La Molina,Neurología,2024-01-29,82.33
+P0752,Lucía Fernández,66,M,San Isidro,,2024-11-01,137.31
+P0753,María Gómez,93,M,San Isidro,Odontología,2024-06-28,293.73
+P0754,María Gómez,99,F,La Molina,,2024-01-30,
+P0755,Carlos Díaz,43,M,Miraflores,Neurología,2024-10-30,262.3
+P0756,Lucía Fernández,11,F,,Neurología,2024-01-25,156.73
+P0757,,90,F,San Isidro,Neurología,2024-04-27,413.03
+P0758,,27,M,La Molina,,2024-01-21,428.62
+P0759,Ana Torres,75,F,Barranco,Traumatología,2023-12-19,332.8
+P0760,,93,F,Surco,Pediatría,2023-03-16,425.67
+P0761,Jorge Ramírez,97,M,San Borja,Odontología,2023-05-17,373.29
+P0762,Jorge Ramírez,93,M,Miraflores,Odontología,2023-05-17,459.35
+P0763,María Gómez,30,M,San Isidro,Traumatología,2023-08-24,415.17
+P0764,Lucía Fernández,80,M,Barranco,Traumatología,2024-11-26,480.45
+P0765,Ana Torres,37,M,San Borja,Ginecología,2023-06-05,349.63
+P0766,Ana Torres,20,M,Barranco,,2024-03-01,236.46
+P0767,Carlos Díaz,48,M,San Borja,Ginecología,2023-09-20,77.8
+P0768,,4,F,Barranco,Pediatría,2024-01-20,83.78
+P0769,Carlos Díaz,59,F,Surco,Odontología,2023-06-07,94.73
+P0770,Jorge Ramírez,77,M,Barranco,,2023-04-28,331.19
+P0771,Ana Torres,61,F,La Molina,Cardiología,2024-04-14,443.78
+P0772,Luis Pérez,8,M,La Molina,Pediatría,2023-04-19,471.61
+P0773,Ana Torres,15,F,La Molina,Pediatría,2023-11-04,226.08
+P0774,Carlos Díaz,6,F,La Molina,Odontología,2024-01-21,351.7
+P0775,María Gómez,60,F,Surco,Neurología,2024-10-14,256.24
+P0776,María Gómez,64,F,,Traumatología,2023-04-17,232.21
+P0777,Jorge Ramírez,65,M,Surco,Pediatría,2024-01-19,128.01
+P0778,Lucía Fernández,33,F,San Isidro,Traumatología,2024-02-22,483.27
+P0779,Lucía Fernández,72,M,San Isidro,,2023-01-22,
+P0780,Carlos Díaz,5,F,San Isidro,Neurología,2024-04-06,372.39
+P0781,Ana Torres,29,F,,Pediatría,2023-03-28,63.04
+P0782,Carlos Díaz,28,F,,Pediatría,2023-03-17,388.77
+P0783,María Gómez,70,F,Surco,Cardiología,2023-08-31,171.19
+P0784,Carlos Díaz,3,M,San Isidro,Pediatría,2023-07-14,54.33
+P0785,Luis Pérez,17,F,,Pediatría,2023-07-30,417.8
+P0786,Lucía Fernández,40,F,La Molina,Neurología,2024-10-16,378.95
+P0787,Ana Torres,77,F,Barranco,Odontología,2023-05-11,424.12
+P0788,María Gómez,1,M,Barranco,Neurología,2023-11-05,105.37
+P0789,Luis Pérez,27,F,San Borja,,2024-06-25,372.93
+P0790,,89,F,,Neurología,2023-04-22,466.51
+P0791,Jorge Ramírez,10,F,Miraflores,,2024-04-26,150.11
+P0792,Ana Torres,94,F,La Molina,Odontología,2023-12-10,325.48
+P0793,Luis Pérez,91,F,San Borja,,2024-02-15,216.3
+P0794,Luis Pérez,29,M,San Borja,Odontología,2024-08-13,342.95
+P0795,Luis Pérez,95,M,,Cardiología,2024-09-30,369.43
+P0796,Jorge Ramírez,68,M,,Cardiología,2023-04-03,80.29
+P0797,Luis Pérez,13,M,San Isidro,Cardiología,2024-10-04,276.59
+P0798,Luis Pérez,79,F,San Borja,Traumatología,2024-06-13,450.66
+P0799,Ana Torres,86,F,Surco,Ginecología,2024-09-13,485.52
+P0800,Carlos Díaz,86,F,Surco,Ginecología,2023-07-04,473.62
+P0801,María Gómez,70,F,Surco,Ginecología,2023-12-31,56.31
+P0802,Carlos Díaz,77,F,San Isidro,Cardiología,2023-12-28,277.65
+P0803,Jorge Ramírez,33,F,Surco,Neurología,2023-09-21,177.42
+P0804,María Gómez,70,F,Barranco,Traumatología,2023-06-28,277.6
+P0805,Jorge Ramírez,73,F,Barranco,Ginecología,2023-10-21,177.34
+P0806,María Gómez,5,F,,Cardiología,2023-03-26,307.33
+P0807,Carlos Díaz,97,M,Surco,Traumatología,2024-09-11,281.0
+P0808,Jorge Ramírez,20,M,Barranco,Ginecología,2023-09-06,281.34
+P0809,Lucía Fernández,87,M,La Molina,Pediatría,2023-01-29,385.02
+P0810,Ana Torres,13,M,San Borja,Pediatría,2023-05-18,238.15
+P0811,Luis Pérez,14,M,Barranco,Traumatología,2023-04-23,316.47
+P0812,María Gómez,60,F,Surco,Odontología,2023-05-13,455.52
+P0813,Lucía Fernández,72,F,San Isidro,Traumatología,2024-08-27,304.59
+P0814,Lucía Fernández,63,M,Surco,Pediatría,2024-02-21,139.36
+P0815,Jorge Ramírez,44,M,La Molina,Ginecología,2024-07-19,183.67
+P0816,Lucía Fernández,54,F,Miraflores,Neurología,2023-09-24,497.02
+P0817,Carlos Díaz,6,F,La Molina,Cardiología,2023-12-17,357.29
+P0818,Ana Torres,99,F,Miraflores,Traumatología,2024-06-29,224.96
+P0819,Luis Pérez,62,F,San Borja,Neurología,2023-05-19,178.76
+P0820,Jorge Ramírez,19,F,Barranco,Traumatología,2023-01-29,159.2
+P0821,Ana Torres,82,M,Miraflores,Odontología,2024-08-06,463.99
+P0822,Luis Pérez,26,M,Miraflores,Cardiología,2024-08-23,417.89
+P0823,,42,F,Surco,Odontología,2023-11-30,323.68
+P0824,María Gómez,74,M,Miraflores,Traumatología,2023-04-19,153.23
+P0825,Luis Pérez,12,F,San Isidro,Odontología,2023-05-20,270.92
+P0826,Lucía Fernández,18,F,Barranco,Cardiología,2024-09-10,212.74
+P0827,Jorge Ramírez,83,F,San Isidro,Odontología,2024-09-10,132.91
+P0828,Carlos Díaz,90,M,La Molina,Pediatría,2023-08-21,198.68
+P0829,Jorge Ramírez,21,F,San Isidro,Traumatología,2024-05-03,391.43
+P0830,Luis Pérez,79,F,Barranco,Pediatría,2024-10-04,136.02
+P0831,Jorge Ramírez,64,F,Miraflores,,2024-01-05,147.04
+P0832,Ana Torres,49,M,Surco,Neurología,2024-09-02,170.71
+P0833,Luis Pérez,5,F,San Borja,Traumatología,2024-02-14,363.24
+P0834,María Gómez,87,F,San Isidro,Pediatría,2024-05-14,177.04
+P0835,Lucía Fernández,22,M,San Isidro,Odontología,2024-08-09,63.62
+P0836,Ana Torres,93,F,La Molina,Odontología,2024-03-22,162.4
+P0837,Luis Pérez,85,F,Surco,Pediatría,2023-04-14,444.63
+P0838,Carlos Díaz,15,M,La Molina,Neurología,2024-05-18,279.69
+P0839,Lucía Fernández,56,F,San Borja,Pediatría,2024-09-21,282.81
+P0840,Jorge Ramírez,75,M,Barranco,,2023-03-02,217.84
+P0841,Ana Torres,74,M,Surco,Cardiología,2023-11-15,422.99
+P0842,María Gómez,33,F,Miraflores,Odontología,2023-08-06,349.87
+P0843,Ana Torres,65,F,,Cardiología,2023-07-18,196.41
+P0844,María Gómez,85,M,Barranco,Odontología,2024-05-30,372.07
+P0845,Carlos Díaz,38,M,La Molina,Neurología,2023-06-24,484.69
+P0846,Lucía Fernández,19,F,La Molina,Ginecología,2023-05-16,248.6
+P0847,Lucía Fernández,24,M,,Odontología,2024-08-29,209.32
+P0848,Luis Pérez,95,M,Barranco,Neurología,2023-09-21,72.69
+P0849,Jorge Ramírez,94,F,Surco,Neurología,2024-02-28,301.9
+P0850,,71,F,La Molina,Cardiología,2023-08-09,413.84
+P0851,Luis Pérez,53,F,Miraflores,,2024-11-15,203.12
+P0852,Carlos Díaz,29,M,San Isidro,Neurología,2024-11-18,142.77
+P0853,Carlos Díaz,34,F,San Borja,Ginecología,2023-04-13,338.66
+P0854,María Gómez,15,M,La Molina,Pediatría,2023-04-20,203.49
+P0855,Luis Pérez,69,M,Miraflores,Odontología,2023-07-23,492.87
+P0856,Ana Torres,76,M,Surco,Odontología,2024-06-10,
+P0857,Luis Pérez,70,M,San Isidro,Odontología,2024-06-27,251.79
+P0858,María Gómez,66,M,,Odontología,2023-10-27,179.43
+P0859,Ana Torres,48,M,Surco,Traumatología,2023-01-29,424.99
+P0860,Carlos Díaz,24,M,Barranco,Cardiología,2024-05-10,352.72
+P0861,Lucía Fernández,37,M,Surco,Neurología,2023-11-26,188.25
+P0862,Carlos Díaz,30,M,Miraflores,,2023-07-15,226.12
+P0863,Carlos Díaz,40,F,Surco,Ginecología,2023-02-05,330.35
+P0864,Ana Torres,70,F,,Odontología,2024-08-27,495.57
+P0865,Luis Pérez,47,F,San Borja,,2024-07-30,337.56
+P0866,Carlos Díaz,71,F,,Cardiología,2024-11-26,285.65
+P0867,Ana Torres,22,M,Surco,Neurología,2023-04-27,86.66
+P0868,Lucía Fernández,98,F,La Molina,Cardiología,2024-10-19,52.29
+P0869,Carlos Díaz,96,F,San Isidro,Cardiología,2024-04-10,58.73
+P0870,María Gómez,67,M,San Borja,Pediatría,2024-03-20,185.33
+P0871,María Gómez,81,M,San Isidro,Ginecología,2023-04-29,335.64
+P0872,Luis Pérez,13,F,Miraflores,Pediatría,2024-03-25,296.12
+P0873,Ana Torres,76,F,San Borja,,2023-01-28,238.37
+P0874,Carlos Díaz,29,F,San Borja,Pediatría,2024-10-28,264.13
+P0875,Lucía Fernández,84,F,Miraflores,Neurología,2024-06-26,355.5
+P0876,Ana Torres,92,F,Miraflores,Odontología,2024-06-11,251.82
+P0877,Jorge Ramírez,62,M,Barranco,Odontología,2024-02-06,343.25
+P0878,Jorge Ramírez,0,F,La Molina,Neurología,2023-11-19,313.0
+P0879,Lucía Fernández,52,M,La Molina,Traumatología,2023-06-12,207.8
+P0880,Lucía Fernández,80,M,Miraflores,Traumatología,2023-04-28,425.0
+P0881,Luis Pérez,22,F,San Borja,,2023-09-19,287.01
+P0882,Jorge Ramírez,33,F,La Molina,Pediatría,2023-05-21,432.17
+P0883,Ana Torres,77,F,,Neurología,2024-01-29,59.83
+P0884,Carlos Díaz,36,F,Miraflores,Pediatría,2024-01-23,204.81
+P0885,Ana Torres,25,F,Miraflores,Cardiología,2024-05-02,440.4
+P0886,Carlos Díaz,25,F,San Isidro,Odontología,2023-09-28,188.61
+P0887,Carlos Díaz,81,F,Barranco,Cardiología,2024-01-12,454.92
+P0888,Ana Torres,53,F,Surco,Neurología,2024-04-01,305.66
+P0889,Carlos Díaz,90,F,La Molina,Odontología,2024-10-27,255.74
+P0890,Luis Pérez,59,F,San Borja,,2023-09-05,272.94
+P0891,Ana Torres,89,F,Barranco,Ginecología,2023-06-13,481.83
+P0892,Lucía Fernández,83,M,Surco,Pediatría,2024-11-10,374.75
+P0893,Carlos Díaz,79,F,San Isidro,Odontología,2023-01-19,364.83
+P0894,Lucía Fernández,71,M,Miraflores,Pediatría,2023-02-05,306.41
+P0895,Carlos Díaz,43,M,Barranco,Ginecología,2024-01-31,493.07
+P0896,Jorge Ramírez,69,M,,Pediatría,2024-04-09,381.07
+P0897,Carlos Díaz,97,M,San Borja,Pediatría,2023-09-29,245.63
+P0898,Ana Torres,18,F,San Isidro,Neurología,2023-11-23,266.06
+P0899,Jorge Ramírez,23,M,,Neurología,2023-05-27,358.08
+P0900,Ana Torres,31,M,San Borja,Traumatología,2023-03-07,78.1
+P0901,Carlos Díaz,35,M,Miraflores,,2024-07-03,100.54
+P0902,Lucía Fernández,99,F,La Molina,Ginecología,2024-04-24,199.61
+P0903,Lucía Fernández,52,F,Barranco,Pediatría,2024-02-27,111.86
+P0904,Carlos Díaz,99,F,San Borja,Traumatología,2024-10-11,210.39
+P0905,Jorge Ramírez,28,F,San Borja,Ginecología,2023-01-02,92.36
+P0906,Carlos Díaz,31,M,San Borja,Ginecología,2024-08-23,119.9
+P0907,Lucía Fernández,48,M,La Molina,Ginecología,2023-07-23,201.42
+P0908,Luis Pérez,64,F,San Borja,Neurología,2024-01-11,167.53
+P0909,,36,M,Surco,Cardiología,2024-07-04,108.89
+P0910,Jorge Ramírez,99,F,San Borja,Cardiología,2023-02-04,136.09
+P0911,Lucía Fernández,6,M,San Isidro,Traumatología,2023-10-16,109.07
+P0912,María Gómez,53,F,San Isidro,Ginecología,2024-02-28,204.67
+P0913,Ana Torres,38,M,Barranco,Neurología,2024-10-06,416.48
+P0914,Lucía Fernández,1,M,San Borja,Cardiología,2024-01-28,54.94
+P0915,Luis Pérez,64,M,Surco,Cardiología,2024-10-20,423.31
+P0916,Jorge Ramírez,80,M,Barranco,Cardiología,2024-08-29,354.11
+P0917,Luis Pérez,81,M,San Isidro,Cardiología,2023-06-24,66.85
+P0918,Luis Pérez,89,F,,Ginecología,2023-07-27,322.29
+P0919,Ana Torres,53,M,San Isidro,Neurología,2023-01-15,318.93
+P0920,Jorge Ramírez,12,M,San Isidro,Neurología,2023-05-14,219.38
+P0921,Carlos Díaz,84,M,,Odontología,2023-02-06,219.37
+P0922,Carlos Díaz,96,M,San Isidro,Cardiología,2024-01-20,151.46
+P0923,Jorge Ramírez,85,F,La Molina,Neurología,2024-11-23,153.02
+P0924,Carlos Díaz,55,M,Miraflores,Neurología,2024-01-02,309.69
+P0925,Luis Pérez,55,M,Miraflores,Ginecología,2023-01-24,278.43
+P0926,Jorge Ramírez,85,M,San Isidro,Pediatría,2023-02-20,394.38
+P0927,Luis Pérez,93,M,Surco,,2024-06-28,276.85
+P0928,Lucía Fernández,86,M,,Odontología,2024-05-08,132.69
+P0929,María Gómez,22,M,Surco,,2023-05-13,411.1
+P0930,Carlos Díaz,97,M,San Isidro,Pediatría,2024-01-21,
+P0931,Luis Pérez,34,M,Miraflores,Cardiología,2024-02-16,291.51
+P0932,Carlos Díaz,31,M,San Isidro,Neurología,2023-09-04,310.87
+P0933,Lucía Fernández,65,F,Miraflores,Pediatría,2024-08-18,241.72
+P0934,Jorge Ramírez,54,M,La Molina,Cardiología,2024-07-06,76.37
+P0935,María Gómez,90,F,Barranco,Pediatría,2023-10-19,
+P0936,Luis Pérez,81,M,La Molina,,2023-05-05,148.06
+P0937,Ana Torres,94,M,Surco,Pediatría,2023-11-25,417.39
+P0938,Lucía Fernández,26,F,Miraflores,Traumatología,2024-05-14,492.83
+P0939,María Gómez,37,F,San Borja,Neurología,2024-02-05,71.64
+P0940,Luis Pérez,24,M,San Borja,Ginecología,2024-10-21,
+P0941,Lucía Fernández,98,F,Miraflores,Pediatría,2024-11-13,468.87
+P0942,Luis Pérez,87,F,Miraflores,,2024-03-01,228.54
+P0943,Jorge Ramírez,24,M,La Molina,Ginecología,2024-07-12,287.1
+P0944,María Gómez,45,F,San Isidro,Neurología,2023-03-07,435.22
+P0945,Luis Pérez,1,M,La Molina,Odontología,2024-05-18,182.13
+P0946,Jorge Ramírez,43,M,San Borja,Cardiología,2023-05-19,407.48
+P0947,Luis Pérez,44,M,San Isidro,Ginecología,2023-05-30,221.05
+P0948,Ana Torres,22,M,San Isidro,Neurología,2023-09-27,123.56
+P0949,Carlos Díaz,18,M,Barranco,Traumatología,2023-11-09,134.73
+P0950,Luis Pérez,84,M,San Borja,Ginecología,2023-05-10,462.63
+P0951,Lucía Fernández,26,F,San Isidro,Cardiología,2024-04-04,424.08
+P0952,Luis Pérez,28,F,Miraflores,,2024-07-22,136.36
+P0953,Carlos Díaz,27,F,La Molina,Pediatría,2023-03-31,405.31
+P0954,Ana Torres,83,F,San Isidro,Neurología,2023-10-31,427.98
+P0955,Carlos Díaz,4,F,San Isidro,Ginecología,2024-08-06,366.34
+P0956,Carlos Díaz,9,M,La Molina,,2024-05-02,56.66
+P0957,Lucía Fernández,11,F,San Borja,,2023-06-05,230.57
+P0958,Jorge Ramírez,32,M,Surco,Odontología,2023-05-30,429.14
+P0959,Lucía Fernández,11,M,,Traumatología,2024-05-03,475.53
+P0960,Jorge Ramírez,33,F,Barranco,Odontología,2024-11-12,124.32
+P0961,María Gómez,63,M,Barranco,Ginecología,2024-06-26,294.03
+P0962,María Gómez,40,F,,,2023-08-08,233.3
+P0963,Carlos Díaz,79,F,Barranco,Ginecología,2024-07-24,170.36
+P0964,Jorge Ramírez,63,F,La Molina,Ginecología,2024-03-19,62.88
+P0965,María Gómez,67,M,San Isidro,Neurología,2023-10-07,148.53
+P0966,Jorge Ramírez,20,M,Surco,Traumatología,2023-09-21,456.78
+P0967,Lucía Fernández,27,M,San Borja,Ginecología,2023-01-09,181.06
+P0968,Carlos Díaz,71,F,,Traumatología,2023-06-28,55.48
+P0969,María Gómez,55,F,Miraflores,Odontología,2023-03-19,403.69
+P0970,Ana Torres,32,F,San Isidro,Ginecología,2024-01-14,302.37
+P0971,Ana Torres,28,F,Surco,,2024-09-19,347.93
+P0972,Luis Pérez,15,F,Barranco,Traumatología,2023-11-09,232.87
+P0973,Carlos Díaz,5,M,San Borja,,2024-08-21,188.27
+P0974,Luis Pérez,27,F,,Pediatría,2023-03-04,225.6
+P0975,María Gómez,28,M,Surco,Odontología,2024-07-29,392.16
+P0976,Luis Pérez,85,F,,Traumatología,2023-01-22,326.57
+P0977,María Gómez,46,M,,Cardiología,2024-11-03,87.89
+P0978,Lucía Fernández,99,F,San Borja,Ginecología,2023-02-05,256.98
+P0979,Lucía Fernández,9,F,Miraflores,,2023-01-29,403.33
+P0980,Carlos Díaz,47,F,San Isidro,Neurología,2024-09-19,486.87
+P0981,,40,F,Surco,Neurología,2024-10-08,450.4
+P0982,Carlos Díaz,26,M,Barranco,Traumatología,2024-06-14,368.02
+P0983,Ana Torres,78,M,La Molina,Traumatología,2023-07-22,411.05
+P0984,Jorge Ramírez,75,M,San Isidro,Odontología,2023-02-05,395.15
+P0985,Lucía Fernández,45,F,Miraflores,Pediatría,2024-09-19,422.8
+P0986,Luis Pérez,39,M,San Borja,Neurología,2023-03-27,380.14
+P0987,Carlos Díaz,25,M,,,2024-09-25,430.2
+P0988,Lucía Fernández,70,F,San Isidro,Neurología,2024-10-18,60.74
+P0989,María Gómez,3,M,La Molina,Cardiología,2024-09-21,291.32
+P0990,Carlos Díaz,52,M,San Borja,Odontología,2024-07-30,205.23
+P0991,,9,M,Barranco,Ginecología,2023-03-12,306.49
+P0992,Ana Torres,64,M,San Isidro,Cardiología,2023-03-07,471.68
+P0993,Carlos Díaz,48,M,San Borja,,2024-01-29,63.94
+P0994,Carlos Díaz,67,M,Barranco,Neurología,2023-10-11,475.71
+P0995,,73,M,San Borja,Pediatría,2024-05-30,251.31
+P0996,María Gómez,54,F,Miraflores,Neurología,2023-04-08,162.91
+P0997,Ana Torres,80,M,Barranco,,2023-09-20,80.39
+P0998,Luis Pérez,94,M,,Neurología,2023-07-19,247.34
+P0999,Lucía Fernández,95,F,San Isidro,Cardiología,2024-04-05,291.3
+P1000,María Gómez,23,M,La Molina,Odontología,2023-01-01,242.9
+P1001,Luis Pérez,69,M,La Molina,Cardiología,2024-08-04,382.69
+P1002,Jorge Ramírez,67,F,Barranco,Pediatría,2023-09-23,345.35
+P1003,Lucía Fernández,50,F,La Molina,Odontología,2024-10-06,231.7
+P1004,Ana Torres,74,F,Miraflores,Cardiología,2024-03-13,232.11
+P1005,Luis Pérez,59,F,La Molina,Cardiología,2024-09-12,148.7
+P1006,Jorge Ramírez,95,F,San Isidro,Cardiología,2024-11-01,265.72
+P1007,Lucía Fernández,67,F,Miraflores,,2023-09-01,90.91
+P1008,Luis Pérez,40,F,Barranco,Pediatría,2024-02-21,427.44
+P1009,María Gómez,71,F,San Isidro,Pediatría,2023-09-23,291.03
+P1010,María Gómez,46,F,San Borja,Ginecología,2024-08-18,240.75
+P1011,Luis Pérez,11,M,Surco,Neurología,2023-07-30,207.92
+P1012,María Gómez,71,M,,Traumatología,2023-02-07,397.51
+P1013,Luis Pérez,16,M,Barranco,Ginecología,2024-01-02,290.7
+P1014,Ana Torres,34,M,Surco,Neurología,2023-06-09,204.07
+P1015,,8,M,San Borja,Ginecología,2023-03-21,496.03
+P1016,María Gómez,86,M,Barranco,Pediatría,2023-04-13,270.51
+P1017,Lucía Fernández,80,F,Miraflores,Cardiología,2024-10-18,338.17
+P1018,Lucía Fernández,86,F,La Molina,Traumatología,2024-02-04,320.61
+P1019,Lucía Fernández,33,F,Miraflores,Odontología,2023-01-02,235.16
+P1020,María Gómez,16,M,San Isidro,Odontología,2023-07-16,194.07
+P1021,Jorge Ramírez,48,F,Surco,Traumatología,2024-03-21,235.24
+P1022,Luis Pérez,93,M,San Borja,,2023-04-20,103.94
+P1023,María Gómez,70,F,Barranco,Ginecología,2024-05-18,208.26
+P1024,Lucía Fernández,26,F,San Isidro,Traumatología,2024-06-26,261.11
+P1025,Carlos Díaz,89,F,Surco,Odontología,2024-07-26,92.74
+P1026,Ana Torres,6,F,La Molina,Ginecología,2024-05-12,163.98
+P1027,Luis Pérez,41,F,San Isidro,Odontología,2024-01-20,245.88
+P1028,María Gómez,7,F,La Molina,Pediatría,2024-02-19,162.08
+P1029,María Gómez,4,F,La Molina,Cardiología,2023-05-12,294.98
+P1030,María Gómez,48,M,La Molina,,2024-03-24,350.31
+P1031,Jorge Ramírez,79,M,Surco,Ginecología,2023-06-27,444.84
+P1032,Lucía Fernández,14,M,La Molina,Cardiología,2023-08-21,214.27
+P1033,Jorge Ramírez,49,F,Surco,Odontología,2024-07-01,117.96
+P1034,María Gómez,44,M,Miraflores,,2023-08-11,177.72
+P1035,Carlos Díaz,3,M,Barranco,Pediatría,2024-10-23,108.01
+P1036,Lucía Fernández,20,F,Miraflores,Ginecología,2023-02-27,172.37
+P1037,Jorge Ramírez,61,F,Surco,Ginecología,2024-06-18,198.76
+P1038,Luis Pérez,67,F,San Isidro,Traumatología,2023-01-12,225.24
+P1039,María Gómez,48,F,La Molina,Neurología,2023-12-18,289.3
+P1040,Ana Torres,63,F,,Ginecología,2023-06-02,92.44
+P1041,Lucía Fernández,42,M,Surco,Ginecología,2023-05-28,358.64
+P1042,Lucía Fernández,41,M,La Molina,Cardiología,2024-03-21,457.91
+P1043,María Gómez,11,F,La Molina,Ginecología,2024-07-27,387.47
+P1044,Lucía Fernández,17,F,San Borja,Traumatología,2023-11-20,83.25
+P1045,María Gómez,72,F,La Molina,Cardiología,2023-05-02,77.84
+P1046,Ana Torres,10,F,,Odontología,2024-09-16,466.71
+P1047,Ana Torres,6,F,,Ginecología,2023-07-10,320.76
+P1048,Lucía Fernández,1,M,La Molina,Neurología,2023-08-13,497.27
+P1049,María Gómez,15,M,San Borja,Neurología,2024-10-17,182.09
+P1050,Luis Pérez,44,F,,Traumatología,2023-07-19,427.67
+P1051,Carlos Díaz,32,M,Miraflores,,2023-11-01,116.47
+P1052,Lucía Fernández,1,F,San Isidro,Neurología,2023-02-25,186.09
+P1053,Lucía Fernández,37,F,,Traumatología,2024-03-28,228.72
+P1054,Luis Pérez,75,F,,Traumatología,2023-12-09,96.95
+P1055,Jorge Ramírez,92,F,Miraflores,Traumatología,2024-09-04,437.09
+P1056,Lucía Fernández,10,M,San Isidro,Pediatría,2023-12-16,308.68
+P1057,Luis Pérez,70,F,Miraflores,Pediatría,2023-06-05,213.77
+P1058,Ana Torres,87,M,,Traumatología,2023-05-31,
+P1059,Jorge Ramírez,54,F,Barranco,Neurología,2023-04-09,
+P1060,Ana Torres,17,F,Miraflores,Neurología,2023-04-04,181.57
+P1061,María Gómez,96,F,La Molina,Odontología,2023-02-10,313.96
+P1062,Luis Pérez,49,M,San Borja,Odontología,2023-01-31,415.93
+P1063,María Gómez,48,F,Surco,,2024-05-08,232.38
+P1064,Ana Torres,17,F,San Isidro,Ginecología,2023-05-16,408.41
+P1065,María Gómez,53,F,Miraflores,Ginecología,2023-02-05,396.25
+P1066,Jorge Ramírez,28,M,Miraflores,Cardiología,2024-04-22,489.5
+P1067,Carlos Díaz,88,F,Miraflores,Ginecología,2024-07-30,
+P1068,Luis Pérez,6,M,San Borja,Pediatría,2024-05-30,137.53
+P1069,María Gómez,96,F,San Borja,Cardiología,2024-06-06,355.43
+P1070,Ana Torres,35,M,San Borja,Traumatología,2024-01-12,162.86
+P1071,Lucía Fernández,84,F,San Isidro,,2023-09-29,176.98
+P1072,Lucía Fernández,88,F,San Isidro,Odontología,2023-09-07,376.92
+P1073,Lucía Fernández,72,F,San Borja,Neurología,2023-07-10,76.77
+P1074,Carlos Díaz,14,F,San Isidro,Traumatología,2023-04-07,411.94
+P1075,Jorge Ramírez,92,M,Miraflores,,2023-07-15,158.54
+P1076,Jorge Ramírez,73,M,San Isidro,Pediatría,2023-10-29,278.44
+P1077,María Gómez,8,M,San Isidro,Cardiología,2023-08-15,476.4
+P1078,Ana Torres,15,M,Miraflores,Neurología,2024-10-01,436.33
+P1079,Ana Torres,36,F,Surco,Neurología,2023-07-24,297.9
+P1080,Ana Torres,71,F,San Isidro,Neurología,2023-01-15,126.29
+P1081,María Gómez,17,F,,Odontología,2024-02-22,355.88
+P1082,,71,F,San Isidro,Pediatría,2024-04-02,437.43
+P1083,Jorge Ramírez,40,M,San Borja,Neurología,2024-08-20,90.31
+P1084,Ana Torres,39,M,La Molina,Neurología,2024-01-06,77.14
+P1085,María Gómez,2,F,Miraflores,Traumatología,2024-04-23,190.81
+P1086,Ana Torres,67,F,San Isidro,Ginecología,2024-10-03,418.38
+P1087,Carlos Díaz,25,M,San Borja,Cardiología,2023-10-02,73.84
+P1088,Carlos Díaz,75,F,San Isidro,Cardiología,2023-11-23,87.0
+P1089,María Gómez,78,M,San Isidro,Traumatología,2024-10-12,105.74
+P1090,Ana Torres,1,M,Surco,Pediatría,2023-08-04,185.97
+P1091,Carlos Díaz,73,F,Miraflores,,2023-05-26,493.91
+P1092,Lucía Fernández,33,M,La Molina,Ginecología,2023-08-10,398.39
+P1093,Luis Pérez,35,F,,Traumatología,2024-10-06,132.38
+P1094,Ana Torres,96,F,La Molina,Pediatría,2024-07-26,136.01
+P1095,Ana Torres,0,F,San Isidro,Odontología,2024-01-21,116.71
+P1096,María Gómez,76,M,San Borja,Neurología,2024-09-09,174.16
+P1097,Luis Pérez,58,F,Barranco,,2023-05-28,271.98
+P1098,,42,M,La Molina,Ginecología,2023-08-10,
+P1099,Luis Pérez,95,F,,Odontología,2023-03-27,344.47
+P1100,,53,F,Miraflores,Cardiología,2023-04-07,74.48
+P1101,Carlos Díaz,76,F,San Borja,Neurología,2024-06-13,154.26
+P1102,Luis Pérez,98,F,Miraflores,,2023-07-21,193.87
+P1103,Ana Torres,82,F,,Neurología,2023-04-13,148.16
+P1104,Jorge Ramírez,98,F,San Borja,Cardiología,2024-08-30,225.76
+P1105,Jorge Ramírez,3,F,San Borja,,2023-11-09,119.9
+P1106,Ana Torres,60,M,Surco,Neurología,2024-06-12,204.79
+P1107,Carlos Díaz,84,M,,Pediatría,2024-03-12,211.25
+P1108,Ana Torres,8,F,San Borja,Odontología,2024-06-26,436.88
+P1109,Ana Torres,89,M,San Borja,Cardiología,2023-03-04,
+P1110,Ana Torres,32,M,San Borja,Odontología,2024-03-04,52.67
+P1111,Ana Torres,55,M,Miraflores,Odontología,2024-02-24,57.91
+P1112,Carlos Díaz,5,M,Surco,Cardiología,2023-08-31,317.07
+P1113,Jorge Ramírez,77,F,Miraflores,,2024-11-20,62.82
+P1114,Carlos Díaz,7,M,Surco,Pediatría,2023-03-13,277.87
+P1115,Ana Torres,81,M,,,2024-10-20,163.29
+P1116,Luis Pérez,97,F,San Isidro,Odontología,2024-09-04,469.65
+P1117,Jorge Ramírez,14,M,San Borja,Cardiología,2024-10-21,418.52
+P1118,Jorge Ramírez,33,F,Miraflores,Traumatología,2024-08-30,67.65
+P1119,Carlos Díaz,89,F,San Isidro,Odontología,2024-10-11,416.63
+P1120,María Gómez,97,F,San Isidro,Ginecología,2023-03-07,266.73
+P1121,Jorge Ramírez,25,F,Barranco,Ginecología,2023-08-02,196.21
+P1122,Lucía Fernández,43,F,Barranco,Cardiología,2023-04-18,101.24
+P1123,Jorge Ramírez,36,M,Surco,Pediatría,2024-01-22,78.03
+P1124,Jorge Ramírez,82,F,San Isidro,Ginecología,2024-08-22,371.15
+P1125,Luis Pérez,70,F,Barranco,Ginecología,2023-09-05,56.67
+P1126,Jorge Ramírez,13,M,San Borja,Neurología,2023-08-05,469.03
+P1127,Lucía Fernández,15,F,Surco,Cardiología,2023-12-20,404.64
+P1128,Jorge Ramírez,67,F,La Molina,Neurología,2023-02-28,262.58
+P1129,,43,M,Miraflores,Neurología,2024-03-15,411.7
+P1130,Ana Torres,23,M,Surco,Ginecología,2023-05-07,103.38
+P1131,Carlos Díaz,80,M,Barranco,Traumatología,2024-10-19,84.46
+P1132,Luis Pérez,82,M,La Molina,Traumatología,2023-12-22,96.17
+P1133,Ana Torres,78,F,La Molina,Traumatología,2024-09-09,389.14
+P1134,Luis Pérez,4,M,Surco,Ginecología,2024-09-10,233.06
+P1135,Luis Pérez,95,F,Surco,Ginecología,2024-10-19,473.52
+P1136,Lucía Fernández,9,M,Barranco,,2024-11-16,482.38
+P1137,Lucía Fernández,91,F,,Ginecología,2023-04-08,470.94
+P1138,María Gómez,46,F,Surco,Cardiología,2023-10-12,160.06
+P1139,María Gómez,6,M,San Borja,Ginecología,2024-01-24,
+P1140,Carlos Díaz,93,M,Miraflores,Cardiología,2024-03-16,282.94
+P1141,Lucía Fernández,57,F,Barranco,Odontología,2024-08-14,174.1
+P1142,Lucía Fernández,80,F,La Molina,Odontología,2024-08-21,188.75
+P1143,,66,F,Barranco,Cardiología,2023-04-27,237.69
+P1144,Lucía Fernández,38,M,Barranco,Ginecología,2023-05-15,114.24
+P1145,Jorge Ramírez,12,F,San Borja,Cardiología,2023-04-02,174.98
+P1146,Luis Pérez,29,M,Surco,Odontología,2024-01-18,221.24
+P1147,María Gómez,43,F,Miraflores,Pediatría,2024-09-27,187.33
+P1148,Jorge Ramírez,16,F,San Borja,Pediatría,2024-07-26,188.7
+P1149,Luis Pérez,80,M,Barranco,Odontología,2024-09-02,109.83
+P1150,Luis Pérez,56,M,San Borja,Traumatología,2024-10-02,71.9
+P1151,María Gómez,32,F,Barranco,Ginecología,2023-02-14,438.95
+P1152,Jorge Ramírez,44,M,San Isidro,Traumatología,2023-08-03,251.13
+P1153,Luis Pérez,59,M,Miraflores,Traumatología,2024-05-31,237.09
+P1154,Carlos Díaz,82,F,San Isidro,Traumatología,2024-10-11,374.63
+P1155,Jorge Ramírez,17,F,Barranco,,2023-12-20,441.49
+P1156,Lucía Fernández,83,F,San Borja,Ginecología,2024-07-11,
+P1157,María Gómez,40,F,La Molina,Odontología,2023-03-03,344.99
+P1158,Luis Pérez,64,F,Miraflores,Cardiología,2024-11-24,200.99
+P1159,Luis Pérez,36,M,Barranco,Traumatología,2023-09-06,195.75
+P1160,Ana Torres,56,M,San Isidro,Pediatría,2023-01-24,268.07
+P1161,Ana Torres,90,F,Barranco,Traumatología,2023-12-09,472.63
+P1162,Ana Torres,84,F,San Isidro,Cardiología,2024-06-01,236.62
+P1163,Ana Torres,70,M,San Borja,Pediatría,2024-02-21,114.23
+P1164,Jorge Ramírez,57,M,San Borja,Traumatología,2023-05-21,110.01
+P1165,María Gómez,42,F,Barranco,Cardiología,2024-11-17,141.1
+P1166,Jorge Ramírez,22,M,San Borja,Cardiología,2023-08-01,215.99
+P1167,Carlos Díaz,66,M,Miraflores,Traumatología,2023-07-17,
+P1168,Carlos Díaz,18,M,San Isidro,Odontología,2024-10-21,
+P1169,,85,F,,Ginecología,2024-04-13,90.17
+P1170,Luis Pérez,4,M,,Ginecología,2023-03-29,270.19
+P1171,Carlos Díaz,17,M,San Borja,Pediatría,2023-07-18,208.89
+P1172,María Gómez,39,F,San Isidro,Cardiología,2023-09-06,278.85
+P1173,Carlos Díaz,0,M,,Neurología,2023-10-03,162.69
+P1174,Jorge Ramírez,27,F,La Molina,Odontología,2023-04-23,300.75
+P1175,María Gómez,12,M,Miraflores,Odontología,2023-06-06,258.68
+P1176,Lucía Fernández,55,F,San Isidro,Ginecología,2024-08-12,136.02
+P1177,Jorge Ramírez,95,F,Surco,Pediatría,2023-07-27,282.21
+P1178,Luis Pérez,95,F,San Borja,Ginecología,2023-08-15,133.48
+P1179,Lucía Fernández,68,F,Miraflores,Neurología,2024-04-29,169.36
+P1180,María Gómez,23,F,San Borja,Neurología,2023-04-19,272.04
+P1181,Ana Torres,9,M,San Isidro,Traumatología,2023-07-01,328.54
+P1182,María Gómez,69,F,San Isidro,Pediatría,2023-09-26,115.68
+P1183,Jorge Ramírez,66,F,Barranco,Pediatría,2023-09-09,349.54
+P1184,Carlos Díaz,5,M,Miraflores,Pediatría,2024-07-31,124.12
+P1185,Ana Torres,93,F,La Molina,Traumatología,2023-10-10,489.29
+P1186,María Gómez,19,F,Surco,Ginecología,2023-02-27,411.99
+P1187,Ana Torres,19,M,La Molina,Neurología,2024-02-02,108.72
+P1188,Jorge Ramírez,87,M,Surco,Cardiología,2024-07-21,477.77
+P1189,Luis Pérez,51,M,Surco,Pediatría,2023-07-06,365.13
+P1190,Luis Pérez,70,F,Barranco,Traumatología,2024-03-21,53.66
+P1191,Lucía Fernández,51,F,San Isidro,Traumatología,2024-09-08,409.45
+P1192,Lucía Fernández,58,M,,Cardiología,2024-08-07,421.8
+P1193,Luis Pérez,99,M,San Borja,Pediatría,2024-08-01,164.12
+P1194,Luis Pérez,54,M,Miraflores,Cardiología,2024-10-09,
+P1195,Lucía Fernández,24,M,Miraflores,,2023-11-09,399.6
+P1196,Carlos Díaz,80,F,San Borja,Pediatría,2023-04-01,233.25
+P1197,María Gómez,27,M,Miraflores,Pediatría,2024-05-29,
+P1198,María Gómez,53,M,La Molina,Cardiología,2024-04-17,192.82
+P1199,Ana Torres,7,F,La Molina,Ginecología,2023-01-28,347.33
+P1200,Luis Pérez,10,F,San Isidro,Neurología,2023-09-30,246.57
+P1201,Jorge Ramírez,23,F,Barranco,Traumatología,2023-01-06,194.02
+P1202,Jorge Ramírez,9,F,San Borja,Pediatría,2024-10-28,393.06
+P1203,Luis Pérez,70,F,Miraflores,Traumatología,2024-11-10,229.4
+P1204,María Gómez,12,M,Barranco,Odontología,2023-04-07,464.65
+P1205,Carlos Díaz,24,M,San Isidro,Odontología,2024-02-03,487.62
+P1206,Luis Pérez,95,F,Surco,Ginecología,2023-07-05,391.69
+P1207,María Gómez,49,F,Surco,Neurología,2023-04-29,492.32
+P1208,Ana Torres,84,F,San Isidro,Pediatría,2024-08-14,436.82
+P1209,Lucía Fernández,38,M,Miraflores,Neurología,2024-11-13,472.54
+P1210,María Gómez,85,F,San Isidro,Pediatría,2024-01-27,345.18
+P1211,María Gómez,98,M,San Isidro,Odontología,2024-09-21,126.45
+P1212,Lucía Fernández,45,M,Barranco,Pediatría,2024-05-31,
+P1213,María Gómez,35,F,La Molina,Ginecología,2023-08-03,75.77
+P1214,Luis Pérez,70,M,La Molina,Odontología,2024-06-09,207.14
+P1215,Jorge Ramírez,30,F,San Isidro,Ginecología,2024-06-19,375.47
+P1216,Ana Torres,50,F,La Molina,Neurología,2024-09-28,51.43
+P1217,Jorge Ramírez,71,F,La Molina,,2024-05-09,331.44
+P1218,,20,M,San Isidro,Ginecología,2024-08-13,113.49
+P1219,,31,M,La Molina,Cardiología,2023-07-22,260.81
+P1220,María Gómez,76,M,Barranco,Pediatría,2024-01-20,414.72
+P1221,Carlos Díaz,16,F,,,2024-06-06,
+P1222,María Gómez,92,F,Barranco,Neurología,2023-09-24,492.77
+P1223,María Gómez,33,F,San Isidro,,2023-10-24,275.49
+P1224,Carlos Díaz,40,M,Surco,Cardiología,2023-07-04,158.32
+P1225,Carlos Díaz,72,M,La Molina,Neurología,2023-04-17,88.57
+P1226,Ana Torres,26,M,Barranco,,2024-07-21,274.38
+P1227,Luis Pérez,65,M,Miraflores,Neurología,2024-11-12,329.78
+P1228,Lucía Fernández,71,F,San Borja,Neurología,2023-05-04,86.85
+P1229,Luis Pérez,99,M,,Odontología,2024-04-08,410.31
+P1230,María Gómez,75,M,Barranco,Pediatría,2024-08-20,364.2
+P1231,Lucía Fernández,81,F,Barranco,,2023-09-27,97.08
+P1232,Luis Pérez,52,F,Miraflores,Pediatría,2023-12-29,98.41
+P1233,Luis Pérez,63,F,,,2024-02-09,292.85
+P1234,Jorge Ramírez,32,F,Miraflores,,2023-05-18,
+P1235,Jorge Ramírez,83,F,San Borja,Ginecología,2024-09-22,418.32
+P1236,Jorge Ramírez,81,F,San Borja,Pediatría,2024-01-01,
+P1237,Jorge Ramírez,52,F,La Molina,,2024-08-04,223.89
+P1238,Luis Pérez,83,M,Surco,Odontología,2023-06-28,217.81
+P1239,Carlos Díaz,61,F,San Borja,,2023-06-27,310.47
+P1240,Lucía Fernández,39,M,,,2024-02-17,319.04
+P1241,Ana Torres,91,F,La Molina,,2024-09-01,495.54
+P1242,Luis Pérez,37,F,San Isidro,Ginecología,2023-09-13,439.92
+P1243,Lucía Fernández,77,F,Barranco,Odontología,2023-03-13,455.67
+P1244,Ana Torres,31,M,San Borja,Ginecología,2024-08-06,69.14
+P1245,Jorge Ramírez,84,F,Miraflores,Pediatría,2023-11-09,85.66
+P1246,Ana Torres,69,M,San Isidro,Odontología,2023-05-22,238.64
+P1247,María Gómez,97,M,Surco,Ginecología,2023-10-03,429.8
+P1248,Ana Torres,83,M,,Cardiología,2023-01-07,487.91
+P1249,María Gómez,62,F,,Traumatología,2023-05-11,83.22
+P1250,María Gómez,10,F,,Pediatría,2023-08-02,391.87
+P1251,Lucía Fernández,23,M,,Odontología,2024-02-03,296.63
+P1252,Luis Pérez,95,M,Miraflores,Traumatología,2024-08-07,170.81
+P1253,Carlos Díaz,55,M,Surco,Pediatría,2023-01-03,62.22
+P1254,Carlos Díaz,63,F,San Isidro,Pediatría,2024-09-04,225.53
+P1255,María Gómez,88,M,Miraflores,Cardiología,2023-06-12,460.91
+P1256,María Gómez,8,M,,Neurología,2023-02-04,271.16
+P1257,Luis Pérez,33,M,Surco,Neurología,2023-07-19,282.54
+P1258,María Gómez,63,M,San Borja,Neurología,2024-04-26,208.35
+P1259,,70,M,La Molina,Traumatología,2024-04-02,404.75
+P1260,Carlos Díaz,10,F,Miraflores,Pediatría,2023-05-25,193.78
+P1261,Carlos Díaz,44,F,La Molina,,2024-06-09,259.84
+P1262,Carlos Díaz,1,M,Barranco,Traumatología,2024-07-20,244.65
+P1263,,86,F,San Isidro,Traumatología,2023-10-20,134.75
+P1264,Luis Pérez,53,F,Miraflores,Cardiología,2024-09-12,228.89
+P1265,Lucía Fernández,28,M,Barranco,Odontología,2023-05-10,394.13
+P1266,Lucía Fernández,50,M,Surco,Ginecología,2024-11-20,453.2
+P1267,Carlos Díaz,52,M,San Isidro,Neurología,2023-12-30,193.8
+P1268,Ana Torres,81,F,Surco,,2023-10-08,135.13
+P1269,Lucía Fernández,50,M,San Borja,Neurología,2023-11-22,141.29
+P1270,Luis Pérez,57,M,San Borja,Pediatría,2023-08-07,247.49
+P1271,María Gómez,8,M,Miraflores,,2024-02-07,488.07
+P1272,Luis Pérez,11,F,,Neurología,2023-07-06,296.77
+P1273,María Gómez,2,M,,Odontología,2024-10-16,326.79
+P1274,Lucía Fernández,40,F,San Isidro,Neurología,2024-07-22,94.4
+P1275,,65,M,,Traumatología,2024-03-09,203.32
+P1276,Luis Pérez,4,F,San Borja,Pediatría,2024-03-16,214.2
+P1277,Lucía Fernández,62,F,Miraflores,,2024-02-25,163.91
+P1278,Lucía Fernández,0,M,La Molina,Pediatría,2023-10-24,403.75
+P1279,Ana Torres,41,M,San Borja,Cardiología,2023-03-31,81.34
+P1280,Carlos Díaz,53,F,Barranco,Neurología,2023-03-20,315.89
+P1281,Lucía Fernández,6,M,Surco,Odontología,2024-11-26,233.6
+P1282,Luis Pérez,31,F,Surco,Traumatología,2024-07-10,418.77
+P1283,Jorge Ramírez,38,M,San Isidro,Traumatología,2023-05-29,133.75
+P1284,Luis Pérez,13,M,San Borja,,2023-09-09,430.35
+P1285,Carlos Díaz,20,M,Surco,Neurología,2023-12-19,235.78
+P1286,Luis Pérez,44,F,Miraflores,Odontología,2024-03-01,471.92
+P1287,Lucía Fernández,67,F,San Borja,Cardiología,2024-09-24,317.64
+P1288,Jorge Ramírez,58,M,Barranco,Neurología,2023-02-08,165.42
+P1289,Carlos Díaz,50,F,San Borja,Ginecología,2023-10-30,405.45
+P1290,María Gómez,31,M,La Molina,Traumatología,2023-07-05,133.22
+P1291,Jorge Ramírez,13,M,Barranco,Traumatología,2023-11-22,359.49
+P1292,Lucía Fernández,3,M,San Isidro,Neurología,2023-06-22,54.26
+P1293,Jorge Ramírez,34,M,Miraflores,Pediatría,2024-09-21,160.28
+P1294,Ana Torres,27,F,La Molina,Traumatología,2023-01-23,238.52
+P1295,Carlos Díaz,8,M,San Borja,Ginecología,2024-01-10,284.08
+P1296,María Gómez,64,F,San Borja,Traumatología,2023-12-02,71.02
+P1297,Jorge Ramírez,27,F,La Molina,Pediatría,2023-01-08,121.39
+P1298,María Gómez,69,M,Barranco,Odontología,2024-09-15,410.83
+P1299,Jorge Ramírez,14,F,Surco,Ginecología,2023-08-14,264.27
+P1300,Carlos Díaz,63,F,San Borja,Cardiología,2024-01-01,108.31
+P1301,Lucía Fernández,42,M,San Borja,Ginecología,2023-03-04,291.82
+P1302,Ana Torres,74,M,,,2023-04-23,417.29
+P1303,Luis Pérez,54,F,Surco,Traumatología,2023-11-12,306.35
+P1304,Lucía Fernández,30,M,La Molina,Ginecología,2023-05-19,328.52
+P1305,María Gómez,3,F,Surco,,2024-03-25,55.4
+P1306,Carlos Díaz,10,F,San Isidro,Traumatología,2023-11-16,388.09
+P1307,Jorge Ramírez,63,M,Miraflores,Traumatología,2024-03-01,478.16
+P1308,Lucía Fernández,21,F,San Borja,Neurología,2023-01-21,136.28
+P1309,Ana Torres,2,M,Surco,Pediatría,2023-11-12,
+P1310,Jorge Ramírez,35,M,San Isidro,Odontología,2023-02-03,89.91
+P1311,Lucía Fernández,55,M,Barranco,Traumatología,2024-07-05,186.23
+P1312,Ana Torres,3,M,San Isidro,Cardiología,2023-09-24,
+P1313,Ana Torres,29,F,Miraflores,,2023-06-21,276.04
+P1314,Ana Torres,83,F,La Molina,Pediatría,2023-01-13,223.23
+P1315,María Gómez,35,M,La Molina,Pediatría,2023-04-15,460.5
+P1316,Lucía Fernández,11,F,San Isidro,Traumatología,2023-06-20,259.18
+P1317,María Gómez,53,F,Barranco,Neurología,2024-08-07,
+P1318,Carlos Díaz,49,F,Surco,Ginecología,2023-03-24,299.2
+P1319,,53,M,Miraflores,Cardiología,2024-09-21,
+P1320,Lucía Fernández,11,M,Barranco,Odontología,2023-04-02,186.28
+P1321,Jorge Ramírez,97,M,San Borja,Traumatología,2023-08-01,281.49
+P1322,Ana Torres,51,M,Barranco,Pediatría,2024-11-09,67.65
+P1323,Carlos Díaz,20,F,Miraflores,Traumatología,2023-06-25,346.76
+P1324,Lucía Fernández,48,F,Surco,Odontología,2024-01-18,77.89
+P1325,Carlos Díaz,92,M,,Pediatría,2024-10-27,386.52
+P1326,María Gómez,20,F,San Borja,Odontología,2023-06-22,279.83
+P1327,Ana Torres,60,M,Surco,Cardiología,2023-01-18,411.55
+P1328,Luis Pérez,21,M,San Borja,Cardiología,2023-11-11,389.79
+P1329,Ana Torres,28,M,Barranco,Neurología,2023-09-06,232.23
+P1330,María Gómez,30,M,San Isidro,Pediatría,2024-11-08,360.01
+P1331,Jorge Ramírez,76,M,Miraflores,Ginecología,2023-07-26,
+P1332,Lucía Fernández,82,M,San Isidro,Ginecología,2024-04-01,497.27
+P1333,María Gómez,96,F,San Isidro,Odontología,2023-05-29,463.62
+P1334,María Gómez,82,F,San Borja,,2024-02-09,193.78
+P1335,Luis Pérez,26,M,Miraflores,Ginecología,2023-08-27,327.46
+P1336,Luis Pérez,99,F,San Isidro,Ginecología,2024-05-06,124.16
+P1337,Jorge Ramírez,94,F,Barranco,Cardiología,2023-01-18,228.1
+P1338,Lucía Fernández,34,F,Surco,Traumatología,2024-11-05,237.99
+P1339,Carlos Díaz,95,M,San Borja,Ginecología,2024-08-29,96.2
+P1340,Ana Torres,49,M,San Isidro,Traumatología,2023-06-19,403.09
+P1341,Jorge Ramírez,73,M,,,2024-09-02,131.61
+P1342,Ana Torres,53,M,La Molina,Cardiología,2023-03-14,82.99
+P1343,Luis Pérez,48,M,San Isidro,Cardiología,2023-03-24,
+P1344,María Gómez,98,M,Miraflores,Neurología,2023-05-24,345.75
+P1345,María Gómez,57,F,Surco,Neurología,2023-07-03,412.48
+P1346,Ana Torres,29,F,Surco,Odontología,2024-09-02,240.34
+P1347,Carlos Díaz,45,F,,Ginecología,2024-10-26,369.47
+P1348,María Gómez,1,F,,Pediatría,2023-02-01,156.95
+P1349,Jorge Ramírez,81,F,San Isidro,Neurología,2024-06-29,217.37
+P1350,Lucía Fernández,7,F,Barranco,Traumatología,2023-08-06,438.94
+P1351,Ana Torres,3,F,,Cardiología,2023-09-22,141.02
+P1352,Jorge Ramírez,62,F,,Cardiología,2023-06-08,299.14
+P1353,María Gómez,87,F,La Molina,,2024-09-12,333.32
+P1354,Jorge Ramírez,73,M,,Neurología,2024-07-02,
+P1355,Carlos Díaz,87,M,San Isidro,Traumatología,2024-03-02,385.49
+P1356,Carlos Díaz,98,M,Miraflores,Odontología,2023-04-23,372.95
+P1357,Ana Torres,79,F,Miraflores,Odontología,2023-10-28,89.48
+P1358,Ana Torres,49,F,La Molina,Traumatología,2024-04-02,454.03
+P1359,Lucía Fernández,51,M,San Isidro,,2023-04-16,384.14
+P1360,Luis Pérez,82,M,Surco,Pediatría,2024-05-10,362.05
+P1361,Carlos Díaz,30,M,Surco,,2024-10-07,426.33
+P1362,,39,F,Barranco,,2023-08-15,337.46
+P1363,Jorge Ramírez,10,M,San Borja,,2024-03-16,187.5
+P1364,Luis Pérez,53,M,,Cardiología,2024-09-08,72.53
+P1365,Lucía Fernández,52,M,,Pediatría,2024-06-11,291.27
+P1366,María Gómez,47,M,San Isidro,Neurología,2023-06-25,463.41
+P1367,Jorge Ramírez,72,F,La Molina,Pediatría,2024-01-01,283.87
+P1368,Jorge Ramírez,47,M,Surco,Traumatología,2024-06-30,194.48
+P1369,Jorge Ramírez,55,M,Barranco,Cardiología,2024-04-16,476.11
+P1370,Jorge Ramírez,53,F,La Molina,Pediatría,2024-02-23,402.37
+P1371,Lucía Fernández,88,F,Barranco,Pediatría,2024-09-30,128.75
+P1372,María Gómez,92,M,San Isidro,Ginecología,2023-09-28,72.29
+P1373,Lucía Fernández,92,F,Miraflores,Ginecología,2023-04-19,401.4
+P1374,María Gómez,38,M,La Molina,Pediatría,2023-06-25,382.03
+P1375,Carlos Díaz,63,M,,Cardiología,2023-08-27,101.66
+P1376,Luis Pérez,94,F,Barranco,Cardiología,2023-10-19,401.55
+P1377,Carlos Díaz,27,F,San Borja,Ginecología,2024-04-11,132.14
+P1378,Ana Torres,72,F,Miraflores,Ginecología,2024-02-24,328.45
+P1379,Lucía Fernández,44,M,San Borja,,2024-08-29,321.86
+P1380,Carlos Díaz,56,M,Surco,Traumatología,2024-09-30,180.32
+P1381,Ana Torres,59,F,Barranco,Pediatría,2023-01-07,368.07
+P1382,Carlos Díaz,30,F,Barranco,Neurología,2024-11-04,382.12
+P1383,Carlos Díaz,15,M,San Borja,Ginecología,2024-03-09,190.26
+P1384,Luis Pérez,96,M,,Odontología,2024-10-19,101.08
+P1385,María Gómez,64,F,Surco,Pediatría,2023-09-09,144.36
+P1386,Carlos Díaz,83,M,La Molina,Cardiología,2024-08-11,105.8
+P1387,Ana Torres,79,M,San Isidro,,2023-06-29,373.88
+P1388,Jorge Ramírez,1,M,,Ginecología,2023-04-03,334.75
+P1389,Carlos Díaz,71,F,Surco,Cardiología,2024-04-21,486.93
+P1390,Ana Torres,65,M,Miraflores,Odontología,2024-11-16,
+P1391,Carlos Díaz,11,F,Surco,,2023-02-17,182.97
+P1392,Carlos Díaz,37,F,Miraflores,Ginecología,2023-11-02,398.97
+P1393,Carlos Díaz,36,M,San Isidro,Neurología,2023-09-10,
+P1394,Ana Torres,82,M,San Borja,Pediatría,2023-12-11,102.89
+P1395,Lucía Fernández,8,F,Barranco,Ginecología,2024-07-22,
+P1396,María Gómez,65,F,San Borja,Odontología,2023-10-15,133.74
+P1397,Ana Torres,34,M,Barranco,Traumatología,2024-08-03,98.93
+P1398,,37,F,,Neurología,2023-10-28,462.57
+P1399,Luis Pérez,68,F,Surco,Cardiología,2023-09-06,127.9
+P1400,Carlos Díaz,51,M,La Molina,Pediatría,2023-04-30,69.41
+P1401,,91,M,San Isidro,Neurología,2023-03-12,125.97
+P1402,Carlos Díaz,68,F,La Molina,Pediatría,2023-04-25,430.73
+P1403,Jorge Ramírez,54,M,La Molina,,2023-04-04,87.01
+P1404,Ana Torres,32,M,La Molina,Pediatría,2024-01-15,154.82
+P1405,Jorge Ramírez,52,F,Surco,Ginecología,2023-11-10,276.59
+P1406,Jorge Ramírez,45,M,Barranco,Neurología,2023-09-16,484.99
+P1407,,41,M,San Borja,Traumatología,2023-03-13,64.63
+P1408,Lucía Fernández,17,M,San Borja,Cardiología,2023-07-18,216.01
+P1409,,97,F,Barranco,Pediatría,2023-05-07,409.67
+P1410,Ana Torres,71,F,San Isidro,Odontología,2023-03-17,245.08
+P1411,María Gómez,69,F,La Molina,Cardiología,2023-07-15,
+P1412,Ana Torres,11,M,,Odontología,2023-01-29,145.6
+P1413,Luis Pérez,72,F,Barranco,Traumatología,2023-12-30,71.86
+P1414,Jorge Ramírez,68,F,La Molina,Pediatría,2023-07-21,136.19
+P1415,María Gómez,96,M,Surco,Cardiología,2024-03-12,69.77
+P1416,Luis Pérez,50,F,La Molina,Traumatología,2023-11-04,200.18
+P1417,Lucía Fernández,12,F,Surco,Ginecología,2023-03-22,474.03
+P1418,Luis Pérez,58,M,Surco,Traumatología,2024-04-06,409.62
+P1419,Lucía Fernández,86,M,Barranco,Traumatología,2024-03-11,149.35
+P1420,Ana Torres,39,M,San Borja,Cardiología,2023-08-13,455.4
+P1421,Ana Torres,10,F,San Borja,Traumatología,2024-01-28,67.78
+P1422,Jorge Ramírez,11,M,La Molina,Traumatología,2023-07-25,291.65
+P1423,Ana Torres,14,F,Barranco,,2023-12-23,234.92
+P1424,Lucía Fernández,94,F,Barranco,Ginecología,2024-03-03,361.83
+P1425,María Gómez,58,F,Surco,,2024-07-15,396.79
+P1426,Luis Pérez,30,F,San Isidro,Cardiología,2023-08-27,476.22
+P1427,María Gómez,91,M,San Isidro,Ginecología,2024-03-25,427.0
+P1428,María Gómez,66,F,Miraflores,Pediatría,2023-03-26,261.62
+P1429,Carlos Díaz,75,M,San Borja,Traumatología,2023-10-03,154.54
+P1430,Ana Torres,44,F,La Molina,Traumatología,2023-03-17,294.9
+P1431,Luis Pérez,11,F,San Isidro,Traumatología,2023-09-11,402.58
+P1432,Ana Torres,66,F,Barranco,Neurología,2024-06-23,385.72
+P1433,Luis Pérez,77,M,Surco,Ginecología,2024-09-20,273.65
+P1434,Lucía Fernández,12,M,Miraflores,,2023-05-21,211.26
+P1435,Luis Pérez,15,M,Barranco,Ginecología,2024-10-02,470.62
+P1436,Carlos Díaz,81,M,Surco,Ginecología,2023-01-06,445.2
+P1437,María Gómez,97,F,Surco,Pediatría,2023-11-03,92.55
+P1438,Carlos Díaz,65,M,La Molina,Cardiología,2023-10-22,486.2
+P1439,Jorge Ramírez,0,M,,Cardiología,2023-08-28,127.08
+P1440,Luis Pérez,89,F,La Molina,Cardiología,2023-11-11,101.58
+P1441,Lucía Fernández,42,F,,Traumatología,2024-01-22,442.17
+P1442,Luis Pérez,81,M,San Isidro,,2023-08-31,250.95
+P1443,Ana Torres,29,F,La Molina,Ginecología,2024-03-24,362.11
+P1444,Luis Pérez,18,F,San Borja,Odontología,2024-08-10,161.07
+P1445,Lucía Fernández,61,M,La Molina,Pediatría,2024-07-29,212.42
+P1446,Ana Torres,16,F,Surco,Ginecología,2024-11-10,231.61
+P1447,Lucía Fernández,9,M,Miraflores,Pediatría,2023-08-04,57.78
+P1448,María Gómez,83,M,Barranco,Pediatría,2023-11-26,110.33
+P1449,,2,M,San Isidro,Ginecología,2023-03-09,270.02
+P1450,Jorge Ramírez,19,F,Surco,Odontología,2023-04-05,380.77
+P1451,Carlos Díaz,86,F,,,2024-05-11,214.11
+P1452,Ana Torres,74,M,La Molina,Pediatría,2024-10-03,101.59
+P1453,Luis Pérez,81,M,,Ginecología,2023-11-06,410.45
+P1454,Carlos Díaz,17,M,,Odontología,2024-09-15,378.92
+P1455,María Gómez,25,M,La Molina,Ginecología,2023-12-30,79.51
+P1456,María Gómez,7,M,Miraflores,Neurología,2023-10-28,229.92
+P1457,María Gómez,30,F,Surco,Cardiología,2024-02-03,350.75
+P1458,Carlos Díaz,96,F,Surco,Ginecología,2023-08-08,323.46
+P1459,María Gómez,80,F,La Molina,Neurología,2023-10-05,317.22
+P1460,Carlos Díaz,50,F,La Molina,Odontología,2024-04-23,444.16
+P1461,María Gómez,28,M,Miraflores,Odontología,2023-06-10,457.12
+P1462,,80,M,Miraflores,Ginecología,2023-06-04,273.01
+P1463,María Gómez,50,M,Surco,Ginecología,2024-08-24,216.15
+P1464,Ana Torres,32,F,San Isidro,,2023-07-26,184.68
+P1465,Luis Pérez,98,M,,Traumatología,2023-04-26,161.2
+P1466,Jorge Ramírez,28,M,La Molina,Ginecología,2024-03-07,156.12
+P1467,Luis Pérez,85,F,La Molina,Odontología,2023-05-30,185.67
+P1468,María Gómez,53,F,Barranco,Pediatría,2023-01-28,134.08
+P1469,Jorge Ramírez,12,F,Miraflores,Traumatología,2023-06-12,96.31
+P1470,Lucía Fernández,7,M,,Cardiología,2023-10-31,98.12
+P1471,Luis Pérez,70,M,La Molina,Ginecología,2023-07-16,391.29
+P1472,Carlos Díaz,81,M,Barranco,Cardiología,2023-09-05,225.11
+P1473,Carlos Díaz,41,M,La Molina,Odontología,2023-05-19,486.47
+P1474,Ana Torres,93,F,San Borja,,2023-07-30,488.82
+P1475,María Gómez,19,M,Miraflores,Ginecología,2024-10-20,259.79
+P1476,Lucía Fernández,62,F,Barranco,Neurología,2024-11-23,192.11
+P1477,Jorge Ramírez,4,F,La Molina,Neurología,2024-06-24,158.88
+P1478,María Gómez,98,M,San Isidro,Pediatría,2024-07-13,363.0
+P1479,Jorge Ramírez,72,F,Surco,Pediatría,2024-07-08,175.89
+P1480,María Gómez,89,M,Surco,Neurología,2024-11-25,89.53
+P1481,Ana Torres,6,M,San Isidro,,2024-01-09,234.98
+P1482,María Gómez,57,F,La Molina,Odontología,2024-07-07,389.57
+P1483,Carlos Díaz,38,M,Miraflores,Cardiología,2023-01-31,236.24
+P1484,Ana Torres,55,F,La Molina,Odontología,2023-04-01,296.74
+P1485,Ana Torres,61,F,Surco,,2024-09-14,86.94
+P1486,Lucía Fernández,19,M,San Borja,Traumatología,2024-01-04,86.4
+P1487,María Gómez,76,M,Surco,Cardiología,2023-05-12,272.07
+P1488,Carlos Díaz,72,M,San Borja,Neurología,2023-02-06,151.38
+P1489,Lucía Fernández,14,F,,Traumatología,2024-02-19,174.82
+P1490,Jorge Ramírez,54,F,Barranco,Pediatría,2024-07-17,375.93
+P1491,Luis Pérez,68,F,Barranco,Pediatría,2024-02-07,427.06
+P1492,Jorge Ramírez,79,F,Surco,Odontología,2023-03-11,312.7
+P1493,Jorge Ramírez,82,M,San Borja,Pediatría,2024-08-06,486.83
+P1494,María Gómez,33,F,Barranco,Odontología,2023-11-26,306.92
+P1495,Ana Torres,29,F,Miraflores,Cardiología,2023-02-20,235.97
+P1496,Jorge Ramírez,3,M,San Borja,Ginecología,2023-05-07,401.15
+P1497,Jorge Ramírez,63,M,San Isidro,Traumatología,2023-06-07,387.2
+P1498,Jorge Ramírez,67,F,Miraflores,Neurología,2024-07-20,413.75
+P1499,Jorge Ramírez,29,M,San Borja,Neurología,2023-08-03,102.15
+P1500,María Gómez,3,M,,Ginecología,2024-05-15,469.65
+P1501,Carlos Díaz,23,M,La Molina,Cardiología,2023-09-16,125.07
+P1502,Lucía Fernández,34,M,Surco,Pediatría,2024-03-12,445.26
+P1503,Luis Pérez,22,M,San Borja,Odontología,2024-01-25,59.51
+P1504,Jorge Ramírez,58,F,,Traumatología,2023-10-25,259.29
+P1505,Carlos Díaz,60,F,Barranco,Odontología,2024-05-24,374.7
+P1506,Ana Torres,31,F,,Pediatría,2024-11-20,290.1
+P1507,Carlos Díaz,48,M,San Borja,Traumatología,2023-03-22,
+P1508,Ana Torres,25,M,San Isidro,,2024-08-19,405.09
+P1509,María Gómez,44,F,San Borja,Traumatología,2024-03-07,
+P1510,Lucía Fernández,35,M,Miraflores,Pediatría,2024-07-16,79.11
+P1511,Carlos Díaz,3,F,Miraflores,Ginecología,2023-07-15,126.73
+P1512,Lucía Fernández,2,F,Barranco,,2024-07-26,100.45
+P1513,Ana Torres,34,F,San Borja,Pediatría,2024-01-06,151.63
+P1514,Ana Torres,78,M,Barranco,Cardiología,2023-01-20,294.13
+P1515,Jorge Ramírez,75,M,Surco,Traumatología,2023-09-05,150.07
+P1516,Ana Torres,39,F,San Isidro,Pediatría,2023-01-21,297.43
+P1517,Lucía Fernández,42,F,San Borja,Pediatría,2023-11-29,199.27
+P1518,Ana Torres,41,F,Miraflores,Traumatología,2023-11-01,119.55
+P1519,Luis Pérez,78,F,Barranco,Cardiología,2023-04-19,299.12
+P1520,Luis Pérez,41,F,Barranco,,2023-11-23,
+P1521,Luis Pérez,67,M,Miraflores,Neurología,2024-05-13,330.19
+P1522,Jorge Ramírez,87,F,Surco,Odontología,2024-05-27,482.04
+P1523,Jorge Ramírez,34,F,Surco,Odontología,2023-12-26,399.25
+P1524,María Gómez,2,F,,Cardiología,2023-10-29,163.15
+P1525,Carlos Díaz,89,M,La Molina,Neurología,2023-01-23,162.45
+P1526,Carlos Díaz,45,M,Barranco,Ginecología,2023-06-13,356.51
+P1527,María Gómez,94,M,Surco,Cardiología,2024-06-26,233.94
+P1528,María Gómez,76,F,Miraflores,Cardiología,2024-03-07,189.57
+P1529,Lucía Fernández,97,M,San Isidro,Cardiología,2023-04-24,72.25
+P1530,María Gómez,49,M,,Traumatología,2024-03-20,120.37
+P1531,Lucía Fernández,30,F,La Molina,Odontología,2023-07-16,324.11
+P1532,Luis Pérez,23,F,Barranco,Pediatría,2023-10-09,153.22
+P1533,Lucía Fernández,5,M,La Molina,Odontología,2024-02-01,286.45
+P1534,María Gómez,57,M,Surco,Neurología,2024-07-08,458.48
+P1535,Carlos Díaz,59,F,Barranco,Odontología,2024-07-27,89.71
+P1536,Lucía Fernández,49,M,Surco,Cardiología,2023-03-22,414.25
+P1537,Luis Pérez,98,F,Miraflores,Odontología,2024-08-21,92.53
+P1538,Ana Torres,83,F,San Isidro,Traumatología,2023-04-19,111.82
+P1539,Luis Pérez,36,M,Surco,,2023-05-30,156.23
+P1540,María Gómez,43,M,Barranco,Ginecología,2024-06-11,499.75
+P1541,María Gómez,75,F,San Isidro,Odontología,2023-05-17,233.39
+P1542,Jorge Ramírez,40,M,,Pediatría,2023-10-30,52.07
+P1543,Ana Torres,6,M,,,2023-02-22,320.98
+P1544,Carlos Díaz,78,M,La Molina,Pediatría,2023-04-20,
+P1545,Jorge Ramírez,64,F,Miraflores,Ginecología,2023-04-28,309.72
+P1546,Luis Pérez,16,F,,Traumatología,2024-01-07,416.12
+P1547,Lucía Fernández,38,M,San Isidro,Traumatología,2023-09-28,
+P1548,Carlos Díaz,46,F,Surco,Odontología,2023-09-26,487.53
+P1549,Luis Pérez,56,M,Barranco,Neurología,2023-02-12,210.94
+P1550,Lucía Fernández,8,F,,,2024-06-08,380.5
+P1551,Lucía Fernández,42,F,Miraflores,Odontología,2023-05-02,120.16
+P1552,Lucía Fernández,40,F,San Borja,Cardiología,2024-10-07,100.23
+P1553,Carlos Díaz,8,M,San Borja,Ginecología,2023-02-15,366.19
+P1554,,81,M,Miraflores,Ginecología,2023-05-18,158.09
+P1555,Lucía Fernández,36,F,San Borja,Ginecología,2023-09-05,
+P1556,Ana Torres,11,F,Barranco,Odontología,2023-05-08,145.36
+P1557,María Gómez,48,F,La Molina,Ginecología,2023-11-20,284.13
+P1558,Jorge Ramírez,46,F,San Isidro,Traumatología,2024-04-26,366.59
+P1559,Luis Pérez,65,F,San Borja,Pediatría,2023-11-20,315.44
+P1560,Luis Pérez,52,M,Surco,Neurología,2024-05-16,217.68
+P1561,Jorge Ramírez,6,M,San Isidro,Neurología,2024-07-23,206.03
+P1562,,8,M,Surco,Neurología,2023-04-30,426.35
+P1563,María Gómez,9,M,Miraflores,Neurología,2023-02-02,464.58
+P1564,Lucía Fernández,91,F,La Molina,Neurología,2023-09-11,412.7
+P1565,Jorge Ramírez,22,M,Barranco,Traumatología,2023-03-02,397.25
+P1566,Carlos Díaz,57,M,Barranco,,2024-02-08,224.57
+P1567,Luis Pérez,37,M,Miraflores,Traumatología,2023-09-08,
+P1568,,95,F,Barranco,Neurología,2023-04-03,
+P1569,Ana Torres,5,F,Surco,Odontología,2023-10-30,347.65
+P1570,Jorge Ramírez,82,M,San Borja,Odontología,2024-06-29,131.02
+P1571,Lucía Fernández,98,F,La Molina,Pediatría,2024-01-17,459.7
+P1572,Luis Pérez,46,F,La Molina,Traumatología,2023-07-01,436.49
+P1573,Jorge Ramírez,2,F,San Borja,Cardiología,2023-09-04,83.16
+P1574,Lucía Fernández,96,M,Barranco,Neurología,2024-08-16,255.93
+P1575,Ana Torres,96,M,San Borja,Traumatología,2023-12-29,472.34
+P1576,Lucía Fernández,85,M,San Borja,Ginecología,2023-02-22,176.11
+P1577,Lucía Fernández,41,M,Surco,,2024-05-11,430.62
+P1578,Lucía Fernández,79,M,San Isidro,Neurología,2023-08-18,53.18
+P1579,María Gómez,58,M,San Isidro,,2024-07-10,424.41
+P1580,María Gómez,5,M,Surco,Neurología,2024-10-14,158.71
+P1581,Lucía Fernández,32,M,Miraflores,Odontología,2024-04-01,172.76
+P1582,María Gómez,89,M,San Borja,,2024-10-03,310.36
+P1583,Ana Torres,32,F,,Cardiología,2024-07-24,248.5
+P1584,Carlos Díaz,71,M,San Isidro,Pediatría,2024-09-09,400.29
+P1585,Ana Torres,61,F,San Borja,Cardiología,2024-02-12,431.03
+P1586,,4,M,La Molina,Pediatría,2023-05-21,347.82
+P1587,Carlos Díaz,40,F,Barranco,Odontología,2023-12-15,474.06
+P1588,Carlos Díaz,81,M,Surco,Pediatría,2023-03-13,221.6
+P1589,,55,M,San Borja,Traumatología,2023-09-20,249.58
+P1590,Carlos Díaz,62,M,San Borja,Neurología,2023-12-24,
+P1591,Luis Pérez,99,F,,Cardiología,2024-01-20,241.38
+P1592,Ana Torres,85,M,Miraflores,Pediatría,2024-11-23,95.96
+P1593,María Gómez,89,F,Barranco,Cardiología,2023-03-18,416.32
+P1594,María Gómez,90,M,Surco,Odontología,2024-05-18,209.38
+P1595,Luis Pérez,51,F,,,2023-09-29,499.65
+P1596,Jorge Ramírez,40,M,,Cardiología,2024-08-16,185.73
+P1597,Carlos Díaz,90,M,San Borja,Cardiología,2024-11-04,326.2
+P1598,Luis Pérez,21,M,Barranco,Traumatología,2023-04-12,489.38
+P1599,Ana Torres,65,M,San Borja,Odontología,2024-01-30,493.72
+P1600,María Gómez,48,F,Barranco,Neurología,2023-04-02,224.82
+P1601,Lucía Fernández,6,M,,Ginecología,2024-08-06,69.48
+P1602,Carlos Díaz,99,F,,Pediatría,2024-04-15,464.71
+P1603,Ana Torres,24,F,San Isidro,Pediatría,2023-03-10,
+P1604,Lucía Fernández,94,M,,Neurología,2024-04-09,438.5
+P1605,Ana Torres,53,M,La Molina,Ginecología,2023-10-31,361.36
+P1606,Jorge Ramírez,19,M,La Molina,Pediatría,2023-11-20,64.04
+P1607,Ana Torres,45,M,Barranco,,2023-12-20,109.42
+P1608,Carlos Díaz,79,M,La Molina,Pediatría,2023-12-09,80.96
+P1609,Jorge Ramírez,86,M,La Molina,,2024-01-09,
+P1610,María Gómez,3,M,Barranco,Neurología,2024-01-01,480.99
+P1611,Lucía Fernández,8,M,San Borja,Odontología,2023-07-26,376.93
+P1612,Ana Torres,48,F,San Borja,Odontología,2024-11-14,464.27
+P1613,Jorge Ramírez,3,F,Surco,Pediatría,2024-03-04,214.43
+P1614,María Gómez,99,F,San Isidro,Cardiología,2023-11-28,456.51
+P1615,María Gómez,91,M,Miraflores,Traumatología,2023-07-05,154.23
+P1616,Luis Pérez,70,F,La Molina,Ginecología,2023-01-26,226.45
+P1617,Carlos Díaz,18,M,Miraflores,Ginecología,2023-07-07,292.62
+P1618,Lucía Fernández,67,M,San Isidro,Ginecología,2024-02-24,129.06
+P1619,Jorge Ramírez,35,F,Barranco,Pediatría,2024-09-25,171.9
+P1620,María Gómez,27,M,Miraflores,Cardiología,2023-12-17,347.43
+P1621,Luis Pérez,77,M,San Borja,Traumatología,2024-04-06,392.3
+P1622,,5,M,Surco,Cardiología,2024-03-13,132.26
+P1623,Jorge Ramírez,90,F,San Borja,Ginecología,2023-02-19,318.04
+P1624,Jorge Ramírez,66,F,Barranco,Traumatología,2023-01-14,
+P1625,Ana Torres,84,F,San Isidro,Neurología,2023-09-02,100.97
+P1626,Carlos Díaz,94,F,Barranco,Ginecología,2023-10-09,463.06
+P1627,Carlos Díaz,45,M,La Molina,,2023-09-12,158.8
+P1628,Luis Pérez,61,M,Miraflores,Cardiología,2024-09-15,
+P1629,Luis Pérez,1,F,La Molina,Neurología,2024-09-26,340.05
+P1630,María Gómez,30,F,Barranco,Neurología,2024-05-27,221.92
+P1631,Ana Torres,28,M,Barranco,Neurología,2024-01-24,258.75
+P1632,,15,F,Miraflores,Pediatría,2023-12-06,291.12
+P1633,Luis Pérez,6,F,Miraflores,Ginecología,2024-03-08,421.83
+P1634,María Gómez,64,F,Miraflores,Traumatología,2023-04-11,397.95
+P1635,Luis Pérez,49,F,Barranco,Ginecología,2024-05-29,464.69
+P1636,Jorge Ramírez,2,F,San Borja,Cardiología,2024-06-05,154.37
+P1637,Jorge Ramírez,27,F,Barranco,Odontología,2023-05-07,156.88
+P1638,Ana Torres,1,M,Barranco,Traumatología,2024-07-31,480.97
+P1639,Luis Pérez,35,M,Barranco,Pediatría,2023-06-27,196.0
+P1640,Jorge Ramírez,76,M,Miraflores,Cardiología,2023-04-04,443.39
+P1641,María Gómez,19,M,San Isidro,Ginecología,2023-01-06,337.72
+P1642,Ana Torres,57,M,Miraflores,Odontología,2023-12-13,343.09
+P1643,Jorge Ramírez,51,F,Barranco,Neurología,2024-03-11,
+P1644,Carlos Díaz,98,M,Surco,Pediatría,2023-10-28,
+P1645,Jorge Ramírez,48,F,San Isidro,Ginecología,2023-06-12,352.29
+P1646,Ana Torres,15,F,,,2023-04-01,419.59
+P1647,Lucía Fernández,44,M,,Pediatría,2024-11-30,
+P1648,Ana Torres,3,F,San Borja,Traumatología,2023-11-04,294.16
+P1649,María Gómez,19,M,San Isidro,Cardiología,2023-12-02,335.44
+P1650,María Gómez,19,M,San Isidro,Neurología,2023-04-14,450.24
+P1651,María Gómez,11,M,San Isidro,Traumatología,2023-10-13,156.16
+P1652,Lucía Fernández,75,F,San Isidro,Pediatría,2023-05-01,152.22
+P1653,Ana Torres,31,F,San Isidro,Odontología,2024-07-22,87.77
+P1654,Lucía Fernández,40,F,Barranco,Ginecología,2023-08-22,351.12
+P1655,,25,M,Barranco,Odontología,2023-10-06,131.89
+P1656,María Gómez,87,M,Barranco,Pediatría,2023-02-14,488.3
+P1657,Carlos Díaz,3,M,La Molina,Neurología,2023-04-28,243.41
+P1658,Luis Pérez,37,M,Surco,Cardiología,2024-10-04,466.42
+P1659,Luis Pérez,22,M,,Cardiología,2023-10-10,220.86
+P1660,Ana Torres,75,F,Barranco,Neurología,2024-08-02,90.75
+P1661,Ana Torres,24,M,San Borja,Traumatología,2023-11-22,348.28
+P1662,Luis Pérez,33,M,Barranco,Pediatría,2024-08-06,203.97
+P1663,Carlos Díaz,30,F,Barranco,Odontología,2023-04-22,277.51
+P1664,Luis Pérez,78,F,Miraflores,Pediatría,2023-11-26,330.04
+P1665,Ana Torres,76,M,San Borja,Cardiología,2024-01-07,106.7
+P1666,Lucía Fernández,75,F,San Isidro,Traumatología,2023-09-29,
+P1667,Lucía Fernández,59,F,San Borja,Neurología,2024-03-11,235.89
+P1668,Ana Torres,18,F,Surco,Cardiología,2023-10-05,424.64
+P1669,Jorge Ramírez,92,M,Barranco,Pediatría,2023-06-22,252.61
+P1670,Jorge Ramírez,16,M,Surco,,2023-02-25,130.54
+P1671,Luis Pérez,87,M,,Odontología,2024-06-24,301.95
+P1672,Carlos Díaz,50,M,La Molina,Pediatría,2024-01-14,244.06
+P1673,Ana Torres,55,F,La Molina,Pediatría,2024-01-26,261.27
+P1674,Luis Pérez,95,F,Surco,,2023-04-16,399.4
+P1675,,96,F,,Ginecología,2023-05-02,241.38
+P1676,Luis Pérez,9,M,Surco,Neurología,2023-03-02,387.51
+P1677,Lucía Fernández,35,M,Miraflores,Odontología,2023-09-13,143.93
+P1678,Carlos Díaz,41,F,Surco,Pediatría,2024-07-01,268.18
+P1679,María Gómez,99,M,Surco,Traumatología,2024-05-03,100.72
+P1680,Ana Torres,95,M,Barranco,Cardiología,2023-06-22,171.75
+P1681,Luis Pérez,41,M,Barranco,Pediatría,2023-06-09,410.81
+P1682,María Gómez,9,M,Surco,Odontología,2024-10-15,290.01
+P1683,,40,F,,Neurología,2024-03-06,359.41
+P1684,Carlos Díaz,12,F,La Molina,Pediatría,2023-07-01,302.03
+P1685,Lucía Fernández,0,F,La Molina,Pediatría,2024-07-13,423.63
+P1686,Carlos Díaz,34,M,San Isidro,Odontología,2024-10-06,360.92
+P1687,Lucía Fernández,89,F,San Isidro,Pediatría,2023-07-05,497.57
+P1688,Jorge Ramírez,38,M,San Isidro,,2023-10-22,436.5
+P1689,María Gómez,25,F,Miraflores,Odontología,2024-10-04,234.04
+P1690,Jorge Ramírez,1,F,San Isidro,Neurología,2024-01-19,406.26
+P1691,María Gómez,16,M,Barranco,Cardiología,2023-03-09,436.87
+P1692,María Gómez,19,F,La Molina,Ginecología,2024-07-19,179.76
+P1693,María Gómez,72,M,Surco,Neurología,2023-04-11,366.5
+P1694,Luis Pérez,51,F,Barranco,Ginecología,2023-06-04,214.58
+P1695,Luis Pérez,89,F,,Pediatría,2023-07-02,326.06
+P1696,Jorge Ramírez,33,M,Miraflores,Pediatría,2024-03-07,291.71
+P1697,Jorge Ramírez,8,M,,Neurología,2023-08-03,256.96
+P1698,Luis Pérez,10,F,,Neurología,2023-05-19,423.2
+P1699,María Gómez,79,F,San Borja,Neurología,2023-01-21,457.07
+P1700,Ana Torres,4,M,Barranco,Cardiología,2024-03-30,195.33
+P1701,Luis Pérez,19,F,San Borja,Pediatría,2024-08-04,114.01
+P1702,María Gómez,8,F,San Borja,Ginecología,2024-09-28,296.82
+P1703,Ana Torres,55,F,Barranco,Neurología,2023-05-31,194.22
+P1704,Jorge Ramírez,95,F,San Borja,Traumatología,2023-04-17,148.36
+P1705,María Gómez,38,F,San Borja,Ginecología,2024-05-01,107.13
+P1706,Luis Pérez,22,F,,Ginecología,2023-12-22,
+P1707,Jorge Ramírez,94,F,San Isidro,Cardiología,2024-01-21,115.99
+P1708,Ana Torres,14,F,Barranco,Pediatría,2024-08-31,160.95
+P1709,Carlos Díaz,67,F,Surco,Pediatría,2024-05-27,78.53
+P1710,Carlos Díaz,46,F,Barranco,Neurología,2024-08-05,365.47
+P1711,Luis Pérez,13,M,Miraflores,Neurología,2024-06-23,126.29
+P1712,Luis Pérez,16,F,San Borja,Pediatría,2023-09-09,266.29
+P1713,Ana Torres,81,F,Barranco,Traumatología,2023-05-15,402.67
+P1714,Jorge Ramírez,25,F,San Borja,Pediatría,2023-01-04,237.5
+P1715,Jorge Ramírez,71,F,Barranco,Traumatología,2023-04-29,451.06
+P1716,María Gómez,40,F,Miraflores,Neurología,2023-12-13,216.84
+P1717,Luis Pérez,96,M,Surco,Pediatría,2023-11-04,348.07
+P1718,Carlos Díaz,62,M,San Borja,Cardiología,2023-07-05,453.07
+P1719,Jorge Ramírez,82,F,Miraflores,Odontología,2023-12-07,
+P1720,Jorge Ramírez,82,M,Miraflores,Neurología,2024-05-19,353.03
+P1721,Ana Torres,0,F,Miraflores,Odontología,2023-10-19,267.68
+P1722,Luis Pérez,65,M,San Isidro,Odontología,2023-05-05,348.41
+P1723,Ana Torres,18,F,La Molina,Cardiología,2024-01-12,180.55
+P1724,Luis Pérez,98,F,San Isidro,Neurología,2024-02-21,107.32
+P1725,Lucía Fernández,93,M,,Ginecología,2024-07-08,
+P1726,Ana Torres,84,F,La Molina,,2024-09-25,136.46
+P1727,Carlos Díaz,96,M,Barranco,Traumatología,2024-03-27,73.71
+P1728,Carlos Díaz,84,M,San Isidro,,2024-04-29,360.23
+P1729,Lucía Fernández,56,F,La Molina,,2023-10-30,144.86
+P1730,Lucía Fernández,27,M,San Borja,Neurología,2024-08-13,81.15
+P1731,María Gómez,52,F,La Molina,Traumatología,2023-04-30,166.87
+P1732,Ana Torres,44,F,,Neurología,2023-01-10,472.32
+P1733,Jorge Ramírez,3,M,San Isidro,Neurología,2023-11-06,468.48
+P1734,Luis Pérez,38,F,,Ginecología,2023-06-23,312.56
+P1735,,68,F,Barranco,Cardiología,2023-01-29,174.19
+P1736,Jorge Ramírez,25,M,,Neurología,2023-09-28,224.68
+P1737,Lucía Fernández,33,M,La Molina,,2023-09-16,92.6
+P1738,Luis Pérez,79,M,San Borja,Ginecología,2023-09-20,
+P1739,María Gómez,77,M,Miraflores,Traumatología,2023-01-08,301.01
+P1740,Ana Torres,92,F,San Borja,Pediatría,2024-09-14,396.66
+P1741,Carlos Díaz,20,M,San Borja,Odontología,2024-05-22,262.49
+P1742,Lucía Fernández,42,F,San Isidro,Neurología,2023-01-08,436.52
+P1743,,81,M,,Traumatología,2024-10-19,435.24
+P1744,Lucía Fernández,0,M,San Isidro,Cardiología,2024-02-14,457.26
+P1745,Luis Pérez,70,F,San Borja,Traumatología,2024-06-26,490.73
+P1746,María Gómez,2,M,Miraflores,Cardiología,2024-03-18,474.56
+P1747,,22,F,Miraflores,Pediatría,2024-08-09,105.47
+P1748,,46,F,Miraflores,Traumatología,2023-01-11,56.39
+P1749,Lucía Fernández,20,M,,Pediatría,2023-10-06,367.29
+P1750,Ana Torres,96,F,Barranco,Neurología,2023-05-23,130.23
+P1751,Luis Pérez,91,F,San Borja,Pediatría,2024-01-27,370.43
+P1752,Jorge Ramírez,26,F,San Isidro,Odontología,2024-03-18,176.88
+P1753,María Gómez,40,F,San Isidro,Neurología,2023-12-16,262.1
+P1754,Lucía Fernández,10,M,Surco,Odontología,2024-07-04,378.17
+P1755,Luis Pérez,47,F,Surco,Ginecología,2024-01-03,479.04
+P1756,Jorge Ramírez,28,F,La Molina,Traumatología,2024-11-13,
+P1757,Luis Pérez,1,M,,,2024-07-21,208.59
+P1758,Ana Torres,41,F,San Borja,Ginecología,2023-02-21,342.89
+P1759,Jorge Ramírez,35,F,San Isidro,Ginecología,2023-11-12,
+P1760,Carlos Díaz,1,F,Barranco,Cardiología,2023-11-01,199.83
+P1761,Carlos Díaz,5,M,Barranco,Neurología,2023-08-06,444.92
+P1762,Lucía Fernández,97,M,San Borja,Neurología,2024-03-07,307.44
+P1763,,75,F,Barranco,Neurología,2023-03-24,
+P1764,Luis Pérez,85,M,Surco,Pediatría,2023-07-21,351.43
+P1765,Ana Torres,7,M,Barranco,Traumatología,2024-11-22,463.85
+P1766,Lucía Fernández,70,F,San Isidro,Pediatría,2024-07-15,288.03
+P1767,Carlos Díaz,63,M,Surco,Odontología,2024-05-21,
+P1768,Ana Torres,70,M,Barranco,Ginecología,2023-09-09,335.51
+P1769,Carlos Díaz,30,M,Surco,Ginecología,2023-09-06,407.74
+P1770,María Gómez,69,M,La Molina,Ginecología,2023-04-23,498.02
+P1771,María Gómez,94,F,Surco,Pediatría,2024-09-30,289.89
+P1772,Ana Torres,12,F,San Isidro,Ginecología,2024-09-11,491.27
+P1773,María Gómez,67,M,Barranco,Ginecología,2023-08-16,52.24
+P1774,Jorge Ramírez,76,M,Miraflores,Ginecología,2023-10-03,137.88
+P1775,Luis Pérez,89,F,Barranco,,2023-10-07,191.01
+P1776,Jorge Ramírez,30,F,La Molina,Cardiología,2024-09-26,398.01
+P1777,Ana Torres,90,M,La Molina,,2024-08-21,394.09
+P1778,Carlos Díaz,22,F,San Isidro,Neurología,2023-12-24,453.61
+P1779,María Gómez,94,M,San Isidro,Cardiología,2023-02-27,147.61
+P1780,Lucía Fernández,46,F,,Cardiología,2024-10-04,373.48
+P1781,Lucía Fernández,98,F,Miraflores,Cardiología,2024-09-29,250.9
+P1782,Luis Pérez,96,F,,Pediatría,2024-02-03,475.74
+P1783,Carlos Díaz,45,F,San Isidro,Odontología,2024-06-07,187.24
+P1784,Carlos Díaz,98,F,Barranco,Cardiología,2024-11-02,162.54
+P1785,Ana Torres,8,F,,Pediatría,2023-04-05,318.64
+P1786,María Gómez,0,F,Miraflores,,2023-06-21,145.39
+P1787,Carlos Díaz,1,M,San Isidro,,2023-05-04,276.05
+P1788,Luis Pérez,47,F,San Isidro,Odontología,2023-07-11,273.53
+P1789,Luis Pérez,5,F,La Molina,Ginecología,2024-08-02,288.95
+P1790,Lucía Fernández,68,F,,Odontología,2024-09-16,397.6
+P1791,Jorge Ramírez,38,F,San Borja,Ginecología,2023-02-05,301.69
+P1792,María Gómez,67,F,La Molina,Pediatría,2023-04-17,183.26
+P1793,María Gómez,90,M,San Borja,Cardiología,2023-06-02,182.65
+P1794,Ana Torres,27,M,Miraflores,Pediatría,2023-03-08,113.61
+P1795,Ana Torres,55,F,San Borja,Pediatría,2023-03-30,165.66
+P1796,Luis Pérez,48,F,,Pediatría,2024-10-14,275.88
+P1797,María Gómez,62,F,La Molina,Neurología,2023-12-11,321.05
+P1798,Lucía Fernández,30,F,San Borja,Cardiología,2024-03-09,328.44
+P1799,Luis Pérez,29,M,La Molina,,2024-05-30,288.38
+P1800,Luis Pérez,29,F,Miraflores,Cardiología,2023-01-01,392.33
+P1801,Jorge Ramírez,85,M,San Borja,Ginecología,2024-02-21,130.99
+P1802,Ana Torres,88,F,La Molina,Neurología,2023-08-24,103.33
+P1803,Lucía Fernández,38,M,San Isidro,Ginecología,2023-01-02,223.41
+P1804,Lucía Fernández,53,F,Surco,Odontología,2023-03-29,66.5
+P1805,Ana Torres,44,F,San Isidro,Traumatología,2024-02-13,181.8
+P1806,Lucía Fernández,78,M,,Ginecología,2023-10-27,119.64
+P1807,Luis Pérez,78,F,Surco,,2023-10-04,477.51
+P1808,Jorge Ramírez,23,F,San Borja,Odontología,2024-07-12,293.48
+P1809,Jorge Ramírez,42,M,San Borja,Cardiología,2024-08-14,116.38
+P1810,Carlos Díaz,10,F,Miraflores,Pediatría,2023-11-28,350.84
+P1811,María Gómez,89,M,San Borja,Ginecología,2024-06-07,239.62
+P1812,Ana Torres,20,M,Surco,Neurología,2024-02-24,131.41
+P1813,Jorge Ramírez,65,F,Surco,Traumatología,2024-05-18,387.64
+P1814,Jorge Ramírez,57,M,Barranco,Pediatría,2024-10-15,111.5
+P1815,Ana Torres,75,M,Surco,,2023-06-24,321.93
+P1816,Lucía Fernández,5,M,,Pediatría,2023-12-07,461.06
+P1817,María Gómez,8,F,,Pediatría,2023-01-05,321.95
+P1818,Carlos Díaz,39,M,Miraflores,Pediatría,2023-05-21,306.26
+P1819,Luis Pérez,13,F,Barranco,Cardiología,2024-04-20,353.22
+P1820,,41,M,Barranco,Pediatría,2023-07-02,460.05
+P1821,,98,M,Barranco,Traumatología,2024-03-14,105.35
+P1822,Jorge Ramírez,56,F,Miraflores,Pediatría,2023-07-22,490.68
+P1823,Luis Pérez,67,F,San Isidro,Pediatría,2024-04-29,242.58
+P1824,María Gómez,65,M,,Ginecología,2024-04-29,491.9
+P1825,Carlos Díaz,56,F,Barranco,Cardiología,2023-01-22,293.67
+P1826,Ana Torres,32,F,Barranco,Odontología,2023-09-23,369.64
+P1827,Jorge Ramírez,95,M,Miraflores,,2023-05-27,444.31
+P1828,Lucía Fernández,86,F,San Isidro,Ginecología,2023-12-20,472.51
+P1829,Luis Pérez,94,F,Surco,Ginecología,2024-01-03,404.82
+P1830,Luis Pérez,30,F,,Pediatría,2024-10-08,91.39
+P1831,,30,M,,Ginecología,2024-04-01,401.96
+P1832,Carlos Díaz,76,F,Miraflores,,2024-02-29,62.35
+P1833,Luis Pérez,11,M,San Borja,Neurología,2024-04-16,271.77
+P1834,,39,F,La Molina,Cardiología,2024-05-16,259.68
+P1835,Carlos Díaz,74,F,San Borja,Ginecología,2023-07-01,76.48
+P1836,Lucía Fernández,26,F,San Borja,Neurología,2023-03-28,336.03
+P1837,Jorge Ramírez,74,F,Surco,Pediatría,2023-05-31,380.23
+P1838,Ana Torres,53,F,Surco,Odontología,2023-07-23,246.27
+P1839,Luis Pérez,12,M,San Isidro,Pediatría,2024-06-13,55.61
+P1840,Ana Torres,67,M,Barranco,Traumatología,2024-03-09,353.89
+P1841,Lucía Fernández,90,M,La Molina,Ginecología,2023-08-16,78.73
+P1842,María Gómez,77,M,San Borja,Neurología,2023-01-08,312.76
+P1843,Carlos Díaz,90,M,Miraflores,Traumatología,2023-12-05,311.92
+P1844,Carlos Díaz,41,F,Surco,Cardiología,2023-09-24,123.33
+P1845,Ana Torres,99,F,San Borja,Traumatología,2023-04-20,306.85
+P1846,Jorge Ramírez,31,F,San Isidro,,2024-03-27,432.12
+P1847,María Gómez,25,F,La Molina,Neurología,2024-11-06,302.84
+P1848,María Gómez,75,M,San Borja,Ginecología,2023-05-18,439.55
+P1849,Luis Pérez,84,M,La Molina,Neurología,2024-09-15,56.12
+P1850,Luis Pérez,80,F,Surco,Odontología,2024-01-12,130.41
+P1851,Luis Pérez,26,M,Miraflores,Ginecología,2024-03-02,322.26
+P1852,Ana Torres,63,M,San Borja,Pediatría,2023-05-13,497.72
+P1853,Luis Pérez,76,M,La Molina,Cardiología,2023-12-22,187.74
+P1854,Luis Pérez,20,F,Surco,Odontología,2023-02-19,297.26
+P1855,Jorge Ramírez,53,M,Barranco,Cardiología,2024-08-12,302.61
+P1856,Luis Pérez,81,M,Miraflores,Neurología,2024-05-06,282.04
+P1857,Ana Torres,92,M,Miraflores,Pediatría,2024-06-11,403.58
+P1858,Ana Torres,63,M,San Isidro,Pediatría,2024-10-19,240.8
+P1859,María Gómez,69,F,,Pediatría,2023-01-03,476.43
+P1860,Luis Pérez,72,M,,Ginecología,2024-11-07,236.36
+P1861,María Gómez,87,F,,,2023-04-27,215.78
+P1862,Lucía Fernández,99,F,,Cardiología,2023-01-08,376.01
+P1863,Carlos Díaz,54,M,Miraflores,Cardiología,2023-01-17,259.68
+P1864,Lucía Fernández,99,M,La Molina,Cardiología,2024-01-29,115.06
+P1865,Luis Pérez,62,M,Miraflores,Odontología,2024-06-01,355.31
+P1866,Lucía Fernández,25,F,La Molina,,2023-08-24,134.6
+P1867,María Gómez,42,F,,Cardiología,2024-10-07,405.81
+P1868,Jorge Ramírez,12,F,Surco,Odontología,2023-05-21,259.1
+P1869,Luis Pérez,32,M,San Isidro,Pediatría,2023-02-13,200.89
+P1870,Carlos Díaz,16,F,San Borja,Odontología,2023-02-12,385.35
+P1871,Jorge Ramírez,54,F,San Borja,Traumatología,2023-05-31,198.23
+P1872,Lucía Fernández,93,F,Barranco,Odontología,2023-11-04,208.82
+P1873,María Gómez,11,F,Barranco,Ginecología,2023-01-13,
+P1874,Lucía Fernández,38,F,San Borja,Cardiología,2024-02-02,392.78
+P1875,Jorge Ramírez,89,M,La Molina,Traumatología,2024-01-15,436.52
+P1876,Luis Pérez,43,M,San Isidro,Traumatología,2023-07-15,185.58
+P1877,María Gómez,51,M,Miraflores,Neurología,2024-09-25,446.56
+P1878,,9,F,San Borja,Traumatología,2023-05-29,291.47
+P1879,María Gómez,95,M,Surco,Ginecología,2024-09-08,174.86
+P1880,María Gómez,97,M,Miraflores,Cardiología,2023-06-06,221.71
+P1881,Carlos Díaz,75,M,San Borja,Cardiología,2024-09-08,201.0
+P1882,Jorge Ramírez,18,F,Surco,Odontología,2023-10-31,122.49
+P1883,María Gómez,17,F,San Isidro,Traumatología,2024-07-07,84.87
+P1884,Lucía Fernández,63,F,,Pediatría,2024-10-02,146.25
+P1885,Luis Pérez,66,M,,Neurología,2023-08-03,298.26
+P1886,Ana Torres,13,M,La Molina,Pediatría,2024-05-25,381.18
+P1887,Lucía Fernández,84,F,,Cardiología,2024-01-04,225.09
+P1888,Lucía Fernández,89,F,La Molina,Odontología,2023-05-26,252.48
+P1889,,29,F,Miraflores,Traumatología,2023-05-30,278.16
+P1890,Luis Pérez,93,M,Surco,Neurología,2023-05-17,140.4
+P1891,Luis Pérez,73,F,La Molina,Cardiología,2023-12-09,256.74
+P1892,Carlos Díaz,54,M,La Molina,Cardiología,2023-03-20,115.4
+P1893,Luis Pérez,25,M,La Molina,Traumatología,2024-10-14,495.94
+P1894,,69,F,,Ginecología,2024-10-31,102.28
+P1895,Luis Pérez,84,M,San Borja,Traumatología,2023-08-04,354.01
+P1896,Carlos Díaz,96,F,,Odontología,2024-06-24,193.28
+P1897,Ana Torres,75,F,,Odontología,2023-10-17,440.78
+P1898,Luis Pérez,17,M,Barranco,Pediatría,2024-09-28,84.95
+P1899,Luis Pérez,78,M,San Isidro,Traumatología,2023-07-01,124.03
+P1900,Ana Torres,92,F,,Ginecología,2024-02-16,319.57
+P1901,Jorge Ramírez,18,M,,Cardiología,2024-10-21,217.51
+P1902,Carlos Díaz,29,F,San Borja,,2024-08-28,397.71
+P1903,,33,F,,Ginecología,2024-08-01,490.41
+P1904,Luis Pérez,9,M,,Ginecología,2023-07-27,270.85
+P1905,Jorge Ramírez,33,F,,Pediatría,2023-03-04,274.51
+P1906,Jorge Ramírez,28,M,La Molina,Odontología,2024-05-24,452.12
+P1907,Ana Torres,22,M,Surco,Ginecología,2023-03-11,473.51
+P1908,Carlos Díaz,42,F,Surco,Ginecología,2024-04-20,188.41
+P1909,Ana Torres,38,F,Barranco,Pediatría,2023-12-18,76.2
+P1910,Jorge Ramírez,80,M,Barranco,Traumatología,2023-03-22,170.58
+P1911,María Gómez,30,F,Barranco,Pediatría,2023-06-15,129.02
+P1912,Ana Torres,81,F,La Molina,Pediatría,2023-09-09,202.89
+P1913,,68,F,Surco,Cardiología,2023-03-19,198.94
+P1914,Ana Torres,57,M,La Molina,Ginecología,2023-05-21,116.98
+P1915,Carlos Díaz,96,M,San Borja,Ginecología,2024-01-07,443.01
+P1916,Lucía Fernández,18,M,San Borja,Ginecología,2023-05-09,195.57
+P1917,Lucía Fernández,91,M,Surco,Ginecología,2024-08-06,194.85
+P1918,Lucía Fernández,95,F,Barranco,Odontología,2024-03-03,85.88
+P1919,Luis Pérez,61,F,Surco,Pediatría,2023-08-01,453.76
+P1920,María Gómez,9,F,San Borja,Neurología,2024-01-02,172.13
+P1921,María Gómez,9,M,Barranco,Pediatría,2023-04-19,275.24
+P1922,Ana Torres,18,M,,Cardiología,2023-02-13,51.38
+P1923,María Gómez,33,M,,Neurología,2024-04-28,392.65
+P1924,Lucía Fernández,66,F,Miraflores,Cardiología,2023-09-26,207.15
+P1925,Jorge Ramírez,37,M,Miraflores,Traumatología,2024-06-19,91.41
+P1926,Carlos Díaz,41,M,La Molina,,2023-01-31,273.3
+P1927,Jorge Ramírez,54,F,Barranco,Cardiología,2024-02-06,401.05
+P1928,Jorge Ramírez,44,F,,Odontología,2023-10-30,181.32
+P1929,Lucía Fernández,77,M,San Isidro,Pediatría,2023-07-11,290.44
+P1930,Carlos Díaz,98,F,Miraflores,Cardiología,2023-11-14,433.56
+P1931,María Gómez,51,M,Barranco,Cardiología,2024-09-21,495.98
+P1932,Carlos Díaz,67,F,Miraflores,Ginecología,2024-09-05,50.06
+P1933,María Gómez,64,M,Surco,Cardiología,2024-01-22,285.33
+P1934,,8,F,Surco,Odontología,2023-02-28,365.45
+P1935,Lucía Fernández,16,M,La Molina,Ginecología,2024-01-23,476.1
+P1936,Carlos Díaz,38,F,San Borja,Pediatría,2023-05-20,321.64
+P1937,Ana Torres,1,M,La Molina,Ginecología,2024-11-23,477.97
+P1938,Ana Torres,36,M,La Molina,Neurología,2023-03-02,212.69
+P1939,Luis Pérez,94,F,La Molina,Ginecología,2023-05-10,333.88
+P1940,Ana Torres,88,F,San Isidro,Odontología,2023-05-09,65.35
+P1941,Lucía Fernández,35,M,San Borja,Traumatología,2023-10-20,172.47
+P1942,Lucía Fernández,50,F,Barranco,,2024-04-18,240.5
+P1943,Jorge Ramírez,24,M,Miraflores,Odontología,2024-07-10,
+P1944,Jorge Ramírez,87,M,San Borja,Odontología,2023-10-25,68.14
+P1945,Luis Pérez,7,M,San Borja,Ginecología,2023-09-07,158.63
+P1946,Ana Torres,3,M,San Isidro,Neurología,2023-05-17,379.17
+P1947,Ana Torres,8,F,Barranco,Ginecología,2024-07-23,153.22
+P1948,Jorge Ramírez,50,F,Miraflores,Pediatría,2024-03-18,270.57
+P1949,María Gómez,61,M,La Molina,Traumatología,2023-01-10,348.93
+P1950,Lucía Fernández,50,F,Barranco,Ginecología,2024-09-26,376.59
+P1951,Jorge Ramírez,37,M,La Molina,Ginecología,2023-09-04,310.83
+P1952,Ana Torres,53,M,La Molina,Pediatría,2023-04-15,289.6
+P1953,Lucía Fernández,48,M,La Molina,Cardiología,2023-01-28,363.94
+P1954,Luis Pérez,73,M,Miraflores,Ginecología,2024-08-20,
+P1955,Jorge Ramírez,40,M,San Borja,Cardiología,2024-03-30,359.11
+P1956,Carlos Díaz,4,F,San Isidro,Ginecología,2023-02-12,457.93
+P1957,María Gómez,98,F,La Molina,Ginecología,2024-04-04,341.55
+P1958,Luis Pérez,26,F,San Borja,,2024-12-01,67.79
+P1959,Lucía Fernández,26,F,,Neurología,2023-05-14,258.35
+P1960,Carlos Díaz,24,M,San Isidro,,2023-04-12,117.85
+P1961,Carlos Díaz,66,F,Miraflores,Ginecología,2024-03-20,457.48
+P1962,Carlos Díaz,93,F,Miraflores,Neurología,2024-06-22,279.41
+P1963,Luis Pérez,57,M,Surco,Odontología,2023-12-13,69.64
+P1964,Carlos Díaz,64,M,La Molina,Traumatología,2024-04-28,302.44
+P1965,Luis Pérez,86,F,Miraflores,,2024-02-10,99.42
+P1966,Carlos Díaz,63,F,Barranco,Traumatología,2024-03-17,188.12
+P1967,Luis Pérez,38,M,San Isidro,,2024-05-18,212.08
+P1968,Luis Pérez,55,M,San Borja,Pediatría,2023-08-19,309.79
+P1969,Ana Torres,6,F,Miraflores,Cardiología,2024-03-26,398.96
+P1970,Carlos Díaz,88,M,Surco,Ginecología,2024-04-13,99.95
+P1971,Jorge Ramírez,39,M,La Molina,Ginecología,2023-11-25,66.39
+P1972,,80,M,Miraflores,Pediatría,2023-06-18,55.49
+P1973,Carlos Díaz,47,M,Miraflores,Ginecología,2023-07-14,221.32
+P1974,Jorge Ramírez,29,F,Surco,Traumatología,2023-01-19,116.35
+P1975,Luis Pérez,84,M,Surco,Cardiología,2024-08-04,101.3
+P1976,María Gómez,49,F,,Ginecología,2023-09-09,276.61
+P1977,Luis Pérez,10,M,San Borja,Cardiología,2024-03-24,364.02
+P1978,Carlos Díaz,14,F,Miraflores,Neurología,2024-05-08,96.8
+P1979,,2,F,Miraflores,Ginecología,2023-11-25,302.45
+P1980,Lucía Fernández,64,M,Barranco,Pediatría,2023-04-03,124.27
+P1981,Jorge Ramírez,34,M,Miraflores,Odontología,2023-10-15,144.75
+P1982,Jorge Ramírez,59,M,San Borja,Ginecología,2023-07-21,365.0
+P1983,Ana Torres,42,M,La Molina,Odontología,2024-08-11,305.15
+P1984,Lucía Fernández,59,F,Miraflores,Traumatología,2023-07-11,349.34
+P1985,Lucía Fernández,97,M,San Isidro,Cardiología,2024-11-12,221.66
+P1986,Jorge Ramírez,87,F,San Isidro,,2024-02-24,258.32
+P1987,María Gómez,25,F,San Isidro,Ginecología,2023-02-19,462.99
+P1988,Lucía Fernández,52,M,Miraflores,Ginecología,2024-09-30,
+P1989,Luis Pérez,89,F,Barranco,Pediatría,2024-06-13,471.93
+P1990,Jorge Ramírez,82,M,San Borja,Cardiología,2024-02-16,397.79
+P1991,Luis Pérez,76,M,La Molina,Ginecología,2023-10-09,113.62
+P1992,Luis Pérez,3,M,San Borja,Ginecología,2024-09-19,169.35
+P1993,Lucía Fernández,25,M,San Borja,Traumatología,2024-04-22,51.6
+P1994,María Gómez,8,F,Surco,Ginecología,2023-07-08,196.0
+P1995,Jorge Ramírez,73,M,San Borja,Neurología,2023-04-17,151.26
+P1996,Lucía Fernández,8,F,Miraflores,Neurología,2024-10-19,461.49
+P1997,Luis Pérez,54,M,La Molina,Neurología,2023-11-29,50.78
+P1998,Carlos Díaz,96,F,San Borja,Neurología,2024-08-26,
+P1999,,99,F,San Isidro,Traumatología,2024-10-12,331.23
+P2000,Ana Torres,23,F,San Isidro,Pediatría,2024-05-13,209.99
+P2001,Jorge Ramírez,88,F,San Isidro,Neurología,2024-07-06,198.77
+P2002,,61,M,Barranco,Traumatología,2023-12-20,162.18
+P2003,Ana Torres,90,F,Surco,,2023-05-11,
+P2004,Lucía Fernández,53,M,Surco,Pediatría,2023-09-12,250.54
+P2005,Jorge Ramírez,0,M,Surco,Pediatría,2024-11-18,460.54
+P2006,Luis Pérez,99,M,San Borja,Odontología,2023-08-26,313.1
+P2007,Carlos Díaz,39,F,La Molina,Pediatría,2024-10-17,477.39
+P2008,Lucía Fernández,92,F,San Borja,Cardiología,2024-01-21,446.76
+P2009,Jorge Ramírez,5,F,Miraflores,Cardiología,2024-05-11,385.62
+P2010,Ana Torres,50,M,Miraflores,Pediatría,2023-04-28,220.12
+P2011,Jorge Ramírez,89,M,San Isidro,Odontología,2024-05-08,436.29
+P2012,Lucía Fernández,83,M,Surco,Odontología,2023-12-31,252.32
+P2013,Jorge Ramírez,21,F,Miraflores,,2024-05-08,286.27
+P2014,María Gómez,52,F,San Isidro,Ginecología,2023-10-27,162.83
+P2015,Jorge Ramírez,34,F,La Molina,Neurología,2024-03-08,432.04
+P2016,Jorge Ramírez,99,M,Barranco,,2023-10-27,117.71
+P2017,Jorge Ramírez,11,M,Barranco,Cardiología,2024-01-04,82.13
+P2018,Ana Torres,97,F,,Ginecología,2024-05-27,453.09
+P2019,Ana Torres,42,F,San Borja,Neurología,2024-01-06,390.41
+P2020,Luis Pérez,88,F,San Borja,Neurología,2024-08-16,495.16
+P2021,Carlos Díaz,32,F,San Isidro,Pediatría,2023-09-07,385.52
+P2022,Jorge Ramírez,88,F,Miraflores,Ginecología,2024-02-23,351.73
+P2023,Carlos Díaz,7,M,,Ginecología,2023-04-14,463.22
+P2024,María Gómez,37,M,Surco,Pediatría,2023-07-12,68.94
+P2025,Jorge Ramírez,12,F,Surco,Ginecología,2024-01-06,301.6
+P2026,Luis Pérez,13,M,Miraflores,Neurología,2024-10-27,436.26
+P2027,Carlos Díaz,72,F,Surco,Odontología,2023-05-27,114.72
+P2028,Luis Pérez,71,M,La Molina,Neurología,2024-01-07,470.67
+P2029,Lucía Fernández,2,M,La Molina,Neurología,2023-10-15,142.43
+P2030,Luis Pérez,92,F,San Isidro,Ginecología,2023-01-12,479.98
+P2031,Lucía Fernández,21,F,La Molina,Traumatología,2023-04-02,285.52
+P2032,Luis Pérez,15,F,San Isidro,Pediatría,2024-10-10,209.95
+P2033,Ana Torres,40,M,Surco,Cardiología,2023-08-21,462.23
+P2034,Carlos Díaz,74,F,La Molina,Pediatría,2024-11-20,
+P2035,María Gómez,10,F,San Borja,Neurología,2024-11-02,251.41
+P2036,Carlos Díaz,65,F,Miraflores,Cardiología,2023-01-10,242.23
+P2037,Carlos Díaz,92,M,San Borja,Pediatría,2023-01-20,139.14
+P2038,María Gómez,78,F,San Isidro,Neurología,2024-10-25,348.25
+P2039,Carlos Díaz,84,M,Barranco,Pediatría,2024-06-18,81.04
+P2040,Ana Torres,46,F,Miraflores,Neurología,2024-08-24,169.9
+P2041,Luis Pérez,94,F,La Molina,Cardiología,2024-04-25,199.67
+P2042,Luis Pérez,91,M,,Pediatría,2024-05-31,434.15
+P2043,María Gómez,16,F,La Molina,Cardiología,2024-07-08,465.1
+P2044,Lucía Fernández,39,F,Miraflores,Cardiología,2024-09-12,101.08
+P2045,Luis Pérez,71,F,Surco,Traumatología,2024-02-29,435.25
+P2046,Luis Pérez,33,M,San Borja,Ginecología,2023-06-05,128.44
+P2047,Luis Pérez,76,M,Barranco,,2024-11-17,58.4
+P2048,Lucía Fernández,40,F,Surco,Traumatología,2023-06-02,328.86
+P2049,,59,M,Barranco,Traumatología,2023-04-24,218.28
+P2050,Luis Pérez,38,M,San Isidro,Traumatología,2024-03-30,113.2
+P2051,Luis Pérez,38,F,San Isidro,Neurología,2023-04-07,365.31
+P2052,Lucía Fernández,43,M,,Odontología,2024-09-23,398.72
+P2053,Lucía Fernández,73,F,La Molina,Neurología,2023-12-22,91.97
+P2054,Jorge Ramírez,62,M,,Cardiología,2023-11-08,356.53
+P2055,Jorge Ramírez,77,M,La Molina,Ginecología,2023-11-02,120.16
+P2056,Lucía Fernández,50,F,San Isidro,Traumatología,2023-06-22,118.86
+P2057,Luis Pérez,0,F,Barranco,Pediatría,2023-02-28,
+P2058,Ana Torres,44,M,San Isidro,Pediatría,2024-01-26,
+P2059,Carlos Díaz,12,F,Barranco,Odontología,2023-08-14,371.34
+P2060,Lucía Fernández,43,F,San Isidro,Neurología,2023-09-14,270.71
+P2061,Lucía Fernández,73,F,San Borja,Pediatría,2023-03-27,349.39
+P2062,Carlos Díaz,13,M,Miraflores,Ginecología,2023-06-03,429.75
+P2063,María Gómez,77,F,San Borja,Ginecología,2023-12-25,215.18
+P2064,Luis Pérez,13,F,Surco,Neurología,2023-07-19,462.63
+P2065,,45,M,San Borja,Odontología,2023-01-12,83.82
+P2066,Carlos Díaz,76,F,Barranco,,2023-07-22,79.88
+P2067,Luis Pérez,85,M,San Borja,Neurología,2024-04-01,379.78
+P2068,María Gómez,11,M,Miraflores,Odontología,2023-11-19,309.33
+P2069,María Gómez,63,F,San Borja,Neurología,2023-03-19,83.42
+P2070,Ana Torres,35,F,San Borja,Cardiología,2024-07-20,300.76
+P2071,Lucía Fernández,12,M,Surco,Cardiología,2024-03-07,486.12
+P2072,Lucía Fernández,40,M,San Borja,Cardiología,2024-08-26,238.16
+P2073,Ana Torres,47,F,Miraflores,Pediatría,2024-05-28,
+P2074,Ana Torres,80,M,San Isidro,Traumatología,2023-08-07,446.55
+P2075,,56,M,Miraflores,Neurología,2023-10-31,82.61
+P2076,Lucía Fernández,9,F,San Borja,Cardiología,2024-03-19,295.79
+P2077,Carlos Díaz,59,F,La Molina,Neurología,2023-11-23,415.09
+P2078,Ana Torres,3,M,Barranco,Pediatría,2023-08-16,485.66
+P2079,Ana Torres,3,F,San Borja,Traumatología,2024-06-03,467.05
+P2080,María Gómez,84,F,Barranco,Odontología,2023-12-14,225.06
+P2081,Ana Torres,19,M,Surco,Ginecología,2023-08-10,407.65
+P2082,Lucía Fernández,40,M,Surco,Cardiología,2024-08-01,166.45
+P2083,Lucía Fernández,44,F,Barranco,Cardiología,2024-09-04,151.21
+P2084,Lucía Fernández,67,F,San Isidro,Pediatría,2024-07-27,103.51
+P2085,Luis Pérez,92,F,Miraflores,Odontología,2023-04-02,433.37
+P2086,,66,M,Miraflores,Odontología,2024-06-18,269.69
+P2087,Luis Pérez,94,F,,Ginecología,2023-04-25,326.94
+P2088,María Gómez,59,M,San Isidro,Odontología,2023-07-13,
+P2089,María Gómez,85,F,San Borja,,2024-11-11,53.76
+P2090,María Gómez,10,F,San Borja,Odontología,2024-09-11,445.81
+P2091,Luis Pérez,61,M,Surco,Odontología,2024-05-02,74.55
+P2092,Jorge Ramírez,9,F,San Borja,Ginecología,2024-04-28,375.13
+P2093,Carlos Díaz,40,M,Barranco,Traumatología,2023-03-22,433.71
+P2094,María Gómez,2,M,San Borja,Ginecología,2023-09-21,138.87
+P2095,Ana Torres,58,M,,Odontología,2023-08-12,149.49
+P2096,Ana Torres,73,M,Surco,Traumatología,2023-04-21,200.15
+P2097,Lucía Fernández,70,F,La Molina,Ginecología,2023-05-03,407.05
+P2098,Ana Torres,96,M,Miraflores,Neurología,2024-01-12,187.78
+P2099,Luis Pérez,39,M,La Molina,Cardiología,2023-10-21,497.35
+P2100,Luis Pérez,13,M,,Ginecología,2023-09-12,105.32
+P2101,María Gómez,38,M,Barranco,Traumatología,2024-06-16,134.73
+P2102,Carlos Díaz,89,F,La Molina,Ginecología,2024-10-08,463.42
+P2103,María Gómez,99,M,San Borja,Ginecología,2024-03-11,252.89
+P2104,Jorge Ramírez,15,M,San Borja,,2023-11-11,451.21
+P2105,Carlos Díaz,35,F,San Isidro,Cardiología,2024-05-27,111.86
+P2106,Luis Pérez,78,M,San Isidro,Cardiología,2024-05-05,263.27
+P2107,Ana Torres,58,F,San Isidro,Odontología,2023-06-02,357.1
+P2108,María Gómez,72,M,La Molina,Pediatría,2024-10-25,111.25
+P2109,Carlos Díaz,19,F,,Cardiología,2024-10-14,350.85
+P2110,Luis Pérez,81,F,Barranco,,2023-04-04,241.8
+P2111,Lucía Fernández,92,F,San Borja,Neurología,2024-02-23,60.15
+P2112,Ana Torres,52,F,Barranco,Cardiología,2023-08-26,56.83
+P2113,Lucía Fernández,98,M,San Isidro,Neurología,2023-01-24,
+P2114,Lucía Fernández,72,M,Barranco,Ginecología,2023-03-05,325.6
+P2115,Ana Torres,5,M,San Borja,Pediatría,2024-08-08,89.85
+P2116,Luis Pérez,4,M,San Isidro,Neurología,2024-06-08,
+P2117,Carlos Díaz,93,M,Miraflores,Cardiología,2023-11-11,278.21
+P2118,Carlos Díaz,98,M,Miraflores,Cardiología,2024-04-16,411.42
+P2119,María Gómez,2,F,Barranco,Pediatría,2023-12-31,278.58
+P2120,Luis Pérez,27,F,Barranco,Traumatología,2024-07-16,140.23
+P2121,Ana Torres,96,M,San Isidro,Pediatría,2023-02-26,82.56
+P2122,Carlos Díaz,98,M,Barranco,Neurología,2024-09-10,446.42
+P2123,Ana Torres,74,M,San Borja,Ginecología,2023-09-09,478.17
+P2124,María Gómez,41,M,Miraflores,Pediatría,2023-09-22,348.59
+P2125,Lucía Fernández,84,M,Surco,Traumatología,2024-11-10,121.66
+P2126,Carlos Díaz,9,M,Miraflores,Neurología,2024-06-03,110.76
+P2127,Carlos Díaz,25,M,Barranco,Pediatría,2023-05-06,196.28
+P2128,Luis Pérez,31,F,Miraflores,Neurología,2023-09-26,403.58
+P2129,Carlos Díaz,74,M,Miraflores,Cardiología,2024-06-12,69.72
+P2130,Jorge Ramírez,33,M,La Molina,Pediatría,2023-07-05,479.36
+P2131,Ana Torres,38,M,La Molina,Traumatología,2024-03-03,243.54
+P2132,Luis Pérez,62,M,Barranco,,2023-09-25,56.95
+P2133,María Gómez,71,F,Miraflores,Neurología,2024-02-20,181.9
+P2134,Lucía Fernández,98,M,San Isidro,Neurología,2023-09-29,183.08
+P2135,Lucía Fernández,15,M,La Molina,Ginecología,2024-05-15,491.65
+P2136,María Gómez,8,F,Barranco,Pediatría,2024-07-11,209.02
+P2137,María Gómez,52,F,San Isidro,Ginecología,2023-01-04,241.44
+P2138,María Gómez,61,M,Miraflores,Cardiología,2024-05-25,74.88
+P2139,Luis Pérez,90,F,San Isidro,,2023-05-31,337.94
+P2140,Carlos Díaz,79,M,,Pediatría,2023-02-24,67.31
+P2141,Lucía Fernández,33,M,La Molina,Odontología,2023-01-07,224.27
+P2142,Carlos Díaz,53,M,Surco,Pediatría,2023-07-10,175.75
+P2143,,18,M,Barranco,Traumatología,2023-08-26,326.64
+P2144,Luis Pérez,92,F,San Borja,,2023-01-31,103.97
+P2145,Lucía Fernández,81,M,La Molina,Neurología,2024-08-14,309.24
+P2146,Lucía Fernández,82,M,Barranco,Cardiología,2024-05-10,449.56
+P2147,,17,M,Surco,Neurología,2023-06-07,405.67
+P2148,Lucía Fernández,1,M,San Isidro,Ginecología,2024-09-06,418.8
+P2149,Carlos Díaz,35,F,Surco,Cardiología,2023-06-13,354.58
+P2150,Carlos Díaz,32,F,Miraflores,Cardiología,2024-01-21,135.96
+P2151,Ana Torres,40,M,Surco,Neurología,2023-12-27,489.68
+P2152,Lucía Fernández,8,F,San Borja,Cardiología,2023-09-24,322.44
+P2153,María Gómez,74,F,La Molina,Odontología,2023-01-07,
+P2154,María Gómez,21,F,Miraflores,Pediatría,2023-10-20,432.42
+P2155,María Gómez,32,M,La Molina,Neurología,2023-03-01,275.53
+P2156,Jorge Ramírez,43,M,Barranco,Cardiología,2024-03-30,345.9
+P2157,Lucía Fernández,4,F,,Neurología,2023-03-18,457.12
+P2158,Lucía Fernández,0,M,,Odontología,2024-04-23,61.32
+P2159,Carlos Díaz,29,F,San Isidro,Odontología,2024-01-17,137.87
+P2160,Carlos Díaz,59,F,Barranco,,2023-12-05,
+P2161,María Gómez,43,F,San Isidro,Traumatología,2023-09-13,390.26
+P2162,Jorge Ramírez,94,M,Surco,Neurología,2023-06-17,
+P2163,,12,M,Miraflores,Neurología,2023-02-05,237.48
+P2164,María Gómez,79,F,La Molina,Traumatología,2024-02-09,463.51
+P2165,María Gómez,47,M,Surco,Traumatología,2023-02-11,317.09
+P2166,Ana Torres,9,F,La Molina,Neurología,2023-12-24,152.07
+P2167,Jorge Ramírez,29,F,San Isidro,Ginecología,2023-07-27,
+P2168,,10,F,Miraflores,Ginecología,2024-07-14,189.11
+P2169,Lucía Fernández,39,F,Barranco,,2024-10-29,
+P2170,Jorge Ramírez,16,F,La Molina,,2023-07-13,355.49
+P2171,María Gómez,6,F,,Traumatología,2023-11-26,455.25
+P2172,Luis Pérez,87,M,Miraflores,Neurología,2024-06-24,307.87
+P2173,Lucía Fernández,45,F,La Molina,,2023-05-09,498.24
+P2174,Ana Torres,22,F,Miraflores,Cardiología,2024-05-03,213.35
+P2175,María Gómez,64,M,San Borja,Odontología,2023-06-09,178.71
+P2176,María Gómez,96,M,Barranco,Pediatría,2024-06-29,316.52
+P2177,Jorge Ramírez,91,M,Surco,,2024-03-12,209.9
+P2178,Jorge Ramírez,69,M,Surco,,2023-05-27,257.96
+P2179,María Gómez,28,M,La Molina,,2024-04-23,269.71
+P2180,Lucía Fernández,76,F,San Borja,Pediatría,2024-03-01,248.54
+P2181,Ana Torres,45,M,Surco,Pediatría,2024-06-30,193.78
+P2182,Jorge Ramírez,98,M,La Molina,,2023-11-21,481.25
+P2183,Jorge Ramírez,31,F,San Borja,Traumatología,2023-01-30,198.27
+P2184,Luis Pérez,73,F,La Molina,Cardiología,2023-05-04,
+P2185,Lucía Fernández,20,M,La Molina,Neurología,2023-09-29,487.62
+P2186,Lucía Fernández,84,F,San Isidro,Neurología,2024-11-20,390.62
+P2187,Lucía Fernández,4,F,San Isidro,Ginecología,2024-04-01,392.56
+P2188,Jorge Ramírez,93,F,Miraflores,Pediatría,2024-01-23,252.4
+P2189,,52,F,San Borja,Pediatría,2023-07-28,230.48
+P2190,Jorge Ramírez,76,M,San Borja,Neurología,2024-07-03,340.39
+P2191,Lucía Fernández,54,F,Surco,Traumatología,2024-01-05,235.32
+P2192,Jorge Ramírez,53,M,La Molina,,2024-02-06,323.44
+P2193,Jorge Ramírez,72,M,Miraflores,,2024-01-15,177.08
+P2194,Carlos Díaz,30,M,La Molina,Cardiología,2024-11-12,384.81
+P2195,Lucía Fernández,78,F,San Borja,Traumatología,2023-11-22,223.69
+P2196,Carlos Díaz,50,M,,Ginecología,2023-08-30,66.06
+P2197,Carlos Díaz,92,F,,Ginecología,2023-09-02,237.72
+P2198,Carlos Díaz,98,M,Barranco,Traumatología,2023-08-24,135.02
+P2199,Lucía Fernández,70,M,La Molina,Neurología,2024-03-20,139.93
+P2200,Ana Torres,0,M,Miraflores,Cardiología,2023-10-14,388.65
+P2201,Lucía Fernández,82,M,Barranco,Ginecología,2024-02-12,85.39
+P2202,María Gómez,1,F,San Isidro,Cardiología,2024-05-04,394.21
+P2203,María Gómez,26,F,San Isidro,Ginecología,2024-07-16,276.24
+P2204,,52,M,La Molina,Odontología,2023-01-14,406.83
+P2205,Lucía Fernández,27,M,Barranco,Odontología,2024-09-02,102.16
+P2206,Luis Pérez,39,F,San Isidro,Cardiología,2023-06-02,173.95
+P2207,María Gómez,83,F,San Isidro,Ginecología,2024-05-26,319.45
+P2208,María Gómez,51,M,Barranco,Ginecología,2024-07-23,233.12
+P2209,Lucía Fernández,61,M,San Borja,Pediatría,2024-08-31,327.04
+P2210,Lucía Fernández,60,F,San Isidro,Cardiología,2024-01-05,103.2
+P2211,Lucía Fernández,46,F,Surco,Pediatría,2024-05-21,448.82
+P2212,Jorge Ramírez,6,M,La Molina,,2024-11-23,328.84
+P2213,Jorge Ramírez,13,M,Miraflores,Traumatología,2024-07-18,340.87
+P2214,Luis Pérez,74,M,San Isidro,Ginecología,2024-09-18,141.03
+P2215,Ana Torres,11,M,Miraflores,Traumatología,2024-01-12,360.62
+P2216,Lucía Fernández,20,F,,Ginecología,2023-01-18,477.57
+P2217,Carlos Díaz,17,M,San Borja,Neurología,2024-07-29,488.17
+P2218,Carlos Díaz,0,F,Miraflores,Odontología,2024-07-13,103.34
+P2219,Carlos Díaz,58,F,,Traumatología,2024-08-28,88.72
+P2220,Lucía Fernández,9,F,Miraflores,Ginecología,2024-01-19,220.85
+P2221,Lucía Fernández,22,M,San Isidro,Ginecología,2024-10-07,54.07
+P2222,Lucía Fernández,99,M,San Isidro,Cardiología,2024-05-05,224.01
+P2223,María Gómez,51,M,San Isidro,Traumatología,2023-04-04,137.49
+P2224,Jorge Ramírez,58,M,La Molina,Pediatría,2024-08-23,66.53
+P2225,Ana Torres,90,F,Barranco,Pediatría,2024-10-17,
+P2226,María Gómez,1,M,,Ginecología,2023-03-05,265.94
+P2227,Lucía Fernández,27,M,Barranco,Ginecología,2024-10-23,404.62
+P2228,Lucía Fernández,34,M,San Isidro,Pediatría,2024-03-27,475.98
+P2229,Lucía Fernández,53,F,Surco,Pediatría,2024-05-29,419.23
+P2230,Carlos Díaz,66,M,Miraflores,Cardiología,2024-05-27,374.8
+P2231,Jorge Ramírez,38,F,Barranco,Cardiología,2024-09-09,282.29
+P2232,Carlos Díaz,54,F,Barranco,Neurología,2024-04-23,253.93
+P2233,Jorge Ramírez,41,M,,Cardiología,2023-03-17,389.28
+P2234,Ana Torres,82,M,La Molina,,2024-06-16,227.54
+P2235,María Gómez,51,F,La Molina,Odontología,2023-04-17,
+P2236,Carlos Díaz,9,M,San Borja,,2023-06-20,121.52
+P2237,Carlos Díaz,2,F,San Isidro,Pediatría,2024-04-02,235.97
+P2238,Carlos Díaz,18,M,San Borja,Neurología,2023-03-01,127.24
+P2239,Lucía Fernández,25,M,,Neurología,2023-07-25,277.78
+P2240,Luis Pérez,1,F,Miraflores,Odontología,2023-11-02,75.55
+P2241,Carlos Díaz,33,M,San Isidro,Cardiología,2023-10-07,212.48
+P2242,María Gómez,96,M,Miraflores,Odontología,2024-08-10,268.02
+P2243,Lucía Fernández,59,M,La Molina,Odontología,2024-06-07,190.91
+P2244,Jorge Ramírez,32,F,Barranco,Pediatría,2024-11-25,74.44
+P2245,Lucía Fernández,53,F,Miraflores,Pediatría,2024-10-23,324.35
+P2246,Lucía Fernández,5,M,Miraflores,,2024-04-29,84.39
+P2247,María Gómez,28,M,San Borja,Cardiología,2023-06-21,390.98
+P2248,Luis Pérez,15,M,La Molina,Ginecología,2024-02-28,182.89
+P2249,Lucía Fernández,24,M,Miraflores,,2024-06-21,305.81
+P2250,Carlos Díaz,7,M,Surco,Cardiología,2024-07-16,284.57
+P2251,Lucía Fernández,0,M,San Isidro,Odontología,2023-09-11,292.41
+P2252,Luis Pérez,62,F,Surco,Ginecología,2023-03-15,412.86
+P2253,Ana Torres,89,F,Surco,Ginecología,2023-05-10,99.77
+P2254,Ana Torres,92,M,La Molina,Traumatología,2023-12-07,176.7
+P2255,Jorge Ramírez,28,F,,Pediatría,2023-11-28,197.74
+P2256,Luis Pérez,28,F,,Traumatología,2023-09-03,442.79
+P2257,Luis Pérez,82,M,Surco,Traumatología,2024-10-02,339.97
+P2258,Carlos Díaz,8,F,San Isidro,Cardiología,2023-09-13,187.95
+P2259,Jorge Ramírez,74,M,Miraflores,Cardiología,2023-10-09,213.64
+P2260,Lucía Fernández,26,F,Surco,Pediatría,2023-03-06,198.53
+P2261,,51,F,,Odontología,2023-06-15,69.48
+P2262,Jorge Ramírez,90,F,San Borja,Cardiología,2023-12-11,240.5
+P2263,María Gómez,37,M,Barranco,Pediatría,2023-11-24,214.21
+P2264,Carlos Díaz,37,F,Surco,Pediatría,2023-09-18,236.62
+P2265,Lucía Fernández,39,M,La Molina,Neurología,2024-08-17,436.26
+P2266,Ana Torres,87,M,San Borja,Neurología,2024-10-15,107.31
+P2267,Jorge Ramírez,51,F,La Molina,Pediatría,2023-09-08,96.69
+P2268,Jorge Ramírez,70,F,Miraflores,Pediatría,2023-02-05,80.97
+P2269,Ana Torres,64,F,La Molina,Traumatología,2024-10-08,217.84
+P2270,Lucía Fernández,92,F,Miraflores,Pediatría,2024-02-14,430.37
+P2271,María Gómez,38,F,San Isidro,Pediatría,2024-07-11,150.72
+P2272,Jorge Ramírez,37,F,San Borja,Neurología,2023-11-30,160.36
+P2273,María Gómez,95,M,,Traumatología,2023-03-10,362.55
+P2274,Jorge Ramírez,17,M,Surco,Odontología,2023-05-23,462.63
+P2275,,34,M,Barranco,Traumatología,2023-03-14,147.89
+P2276,Ana Torres,87,M,Surco,Cardiología,2024-02-22,292.25
+P2277,Luis Pérez,83,F,San Borja,Traumatología,2023-05-06,316.1
+P2278,Lucía Fernández,46,F,Miraflores,Traumatología,2023-02-03,167.77
+P2279,Luis Pérez,23,M,San Isidro,Odontología,2024-03-25,248.85
+P2280,Lucía Fernández,25,M,Surco,Pediatría,2023-02-11,98.18
+P2281,Carlos Díaz,88,F,Surco,Traumatología,2024-09-13,70.99
+P2282,Luis Pérez,34,F,San Isidro,Ginecología,2023-05-08,293.04
+P2283,Lucía Fernández,79,M,San Borja,Traumatología,2024-09-09,241.34
+P2284,Carlos Díaz,97,F,Miraflores,Odontología,2023-05-14,114.13
+P2285,Carlos Díaz,97,M,Miraflores,Odontología,2023-09-01,426.74
+P2286,Lucía Fernández,28,M,Miraflores,Cardiología,2024-04-30,63.64
+P2287,María Gómez,24,M,San Isidro,Odontología,2024-09-23,427.19
+P2288,Luis Pérez,51,F,Miraflores,Pediatría,2024-01-11,321.85
+P2289,Carlos Díaz,66,M,Surco,Pediatría,2023-10-07,177.89
+P2290,Lucía Fernández,59,F,San Isidro,Traumatología,2024-11-23,408.18
+P2291,Jorge Ramírez,92,M,San Borja,Cardiología,2023-09-09,210.96
+P2292,Jorge Ramírez,33,F,Barranco,Cardiología,2024-08-14,98.2
+P2293,,99,M,Surco,Ginecología,2023-02-23,256.55
+P2294,María Gómez,23,F,San Borja,Pediatría,2024-07-20,97.09
+P2295,María Gómez,22,F,San Borja,Traumatología,2023-01-30,426.53
+P2296,Lucía Fernández,63,M,La Molina,Neurología,2024-02-03,326.2
+P2297,Ana Torres,2,M,Miraflores,,2023-01-10,
+P2298,Carlos Díaz,10,M,Miraflores,Neurología,2023-06-24,214.56
+P2299,Carlos Díaz,7,M,San Borja,Cardiología,2024-10-27,196.88
+P2300,Luis Pérez,8,M,Barranco,Traumatología,2024-02-26,386.73
+P2301,Luis Pérez,90,F,Surco,Traumatología,2024-03-06,206.23
+P2302,Ana Torres,56,M,,Pediatría,2024-08-04,136.46
+P2303,Jorge Ramírez,69,M,San Isidro,Odontología,2023-03-05,448.15
+P2304,Luis Pérez,43,F,San Borja,Neurología,2024-06-28,52.04
+P2305,,57,F,Barranco,Odontología,2024-10-20,351.97
+P2306,Ana Torres,72,M,Miraflores,Neurología,2023-05-23,409.92
+P2307,Ana Torres,70,F,Barranco,Cardiología,2023-05-17,77.83
+P2308,Carlos Díaz,53,F,Barranco,Traumatología,2023-10-25,129.1
+P2309,Carlos Díaz,44,M,San Isidro,,2023-06-21,275.49
+P2310,Ana Torres,12,M,Barranco,Ginecología,2024-09-19,406.63
+P2311,Lucía Fernández,82,M,Miraflores,,2023-07-18,452.15
+P2312,María Gómez,86,M,Barranco,Cardiología,2023-07-19,403.27
+P2313,Lucía Fernández,62,M,San Isidro,Ginecología,2024-01-29,404.81
+P2314,Lucía Fernández,13,M,,Pediatría,2023-07-12,291.23
+P2315,,71,F,La Molina,,2024-07-13,411.51
+P2316,Lucía Fernández,14,M,Miraflores,Traumatología,2023-06-29,158.37
+P2317,Jorge Ramírez,54,M,San Isidro,Pediatría,2023-01-05,213.89
+P2318,Ana Torres,6,F,San Isidro,Traumatología,2023-08-28,409.86
+P2319,Jorge Ramírez,77,F,Miraflores,Odontología,2023-07-08,105.2
+P2320,Lucía Fernández,1,F,Barranco,Ginecología,2023-06-24,303.86
+P2321,Jorge Ramírez,22,F,San Isidro,,2023-07-02,256.76
+P2322,María Gómez,66,M,San Borja,Cardiología,2024-09-25,321.98
+P2323,María Gómez,9,F,La Molina,Ginecología,2024-03-19,
+P2324,Lucía Fernández,95,M,San Isidro,Traumatología,2024-07-10,109.63
+P2325,Ana Torres,55,F,,Ginecología,2023-07-16,313.41
+P2326,María Gómez,38,F,La Molina,Cardiología,2024-08-11,189.9
+P2327,Ana Torres,65,F,Barranco,,2023-09-12,242.18
+P2328,Jorge Ramírez,6,M,La Molina,Cardiología,2024-09-20,358.73
+P2329,María Gómez,25,F,Surco,Odontología,2024-04-23,181.72
+P2330,Luis Pérez,26,M,La Molina,Traumatología,2023-02-08,461.88
+P2331,Ana Torres,8,M,San Isidro,Pediatría,2023-06-05,253.99
+P2332,,62,F,San Isidro,Traumatología,2023-02-14,
+P2333,Jorge Ramírez,9,M,Surco,Cardiología,2023-01-28,298.68
+P2334,María Gómez,26,F,La Molina,Cardiología,2024-06-13,469.82
+P2335,Luis Pérez,19,F,San Isidro,Pediatría,2024-07-11,162.4
+P2336,Carlos Díaz,37,M,Surco,Neurología,2023-09-06,168.24
+P2337,Ana Torres,44,M,La Molina,,2024-02-20,200.19
+P2338,Ana Torres,15,F,San Isidro,Odontología,2024-10-02,62.84
+P2339,Jorge Ramírez,95,M,Miraflores,Traumatología,2024-02-25,245.76
+P2340,Lucía Fernández,15,F,San Isidro,Pediatría,2024-03-02,402.11
+P2341,María Gómez,45,M,San Borja,Neurología,2023-05-21,213.54
+P2342,María Gómez,61,F,San Isidro,Pediatría,2024-05-30,479.86
+P2343,Carlos Díaz,0,F,Surco,,2023-02-15,254.19
+P2344,Carlos Díaz,42,M,La Molina,Pediatría,2024-03-04,175.32
+P2345,Jorge Ramírez,96,F,Surco,Cardiología,2024-10-25,277.64
+P2346,Jorge Ramírez,10,M,La Molina,Pediatría,2024-10-24,162.7
+P2347,Ana Torres,61,M,Surco,Pediatría,2023-09-22,316.31
+P2348,Lucía Fernández,88,F,San Isidro,Traumatología,2023-05-05,352.87
+P2349,Jorge Ramírez,57,M,Miraflores,,2024-10-01,491.14
+P2350,Jorge Ramírez,9,F,Miraflores,Neurología,2023-10-23,108.65
+P2351,Jorge Ramírez,15,F,Surco,,2024-04-21,239.09
+P2352,Lucía Fernández,10,M,Miraflores,Cardiología,2023-06-08,149.92
+P2353,María Gómez,69,F,Surco,Cardiología,2024-09-25,205.08
+P2354,María Gómez,86,M,San Isidro,Neurología,2023-10-04,182.32
+P2355,Luis Pérez,81,F,,Pediatría,2023-12-28,462.56
+P2356,Jorge Ramírez,52,M,La Molina,Neurología,2023-05-08,52.34
+P2357,Ana Torres,11,F,Surco,Odontología,2023-07-04,104.47
+P2358,Luis Pérez,89,F,,,2023-06-08,355.12
+P2359,Lucía Fernández,92,M,Barranco,Pediatría,2023-01-26,404.45
+P2360,Lucía Fernández,41,F,Surco,Traumatología,2023-04-22,81.06
+P2361,Carlos Díaz,72,F,San Isidro,Ginecología,2024-08-16,411.91
+P2362,María Gómez,14,M,,Odontología,2024-08-28,427.86
+P2363,Ana Torres,92,F,San Isidro,Odontología,2024-09-28,103.83
+P2364,Luis Pérez,36,F,Barranco,Traumatología,2023-02-09,
+P2365,Lucía Fernández,64,F,San Borja,Cardiología,2023-11-04,67.36
+P2366,,63,M,San Isidro,Pediatría,2024-06-14,254.23
+P2367,Ana Torres,92,M,Surco,Pediatría,2024-07-07,310.07
+P2368,Ana Torres,5,F,San Isidro,Cardiología,2024-01-11,394.69
+P2369,Carlos Díaz,92,M,Miraflores,Cardiología,2024-02-07,422.73
+P2370,Lucía Fernández,39,F,Surco,Neurología,2023-10-06,449.3
+P2371,Jorge Ramírez,20,M,La Molina,Neurología,2023-03-07,237.28
+P2372,Lucía Fernández,8,M,La Molina,Cardiología,2024-01-29,449.09
+P2373,Luis Pérez,49,F,Barranco,Neurología,2023-05-03,221.98
+P2374,Ana Torres,99,M,La Molina,Cardiología,2024-05-26,94.07
+P2375,Lucía Fernández,50,F,Surco,Pediatría,2024-08-14,224.93
+P2376,Ana Torres,31,F,San Isidro,Ginecología,2024-01-04,381.42
+P2377,Lucía Fernández,5,M,San Isidro,Neurología,2023-09-24,260.46
+P2378,Lucía Fernández,97,M,San Isidro,Neurología,2023-07-18,263.12
+P2379,Jorge Ramírez,15,M,Surco,Traumatología,2023-09-16,134.49
+P2380,María Gómez,31,M,La Molina,Ginecología,2023-10-05,410.89
+P2381,Ana Torres,39,M,Barranco,Cardiología,2023-02-19,345.26
+P2382,María Gómez,18,M,San Borja,Pediatría,2024-09-12,269.25
+P2383,Luis Pérez,79,F,Barranco,Pediatría,2024-08-28,210.17
+P2384,Jorge Ramírez,53,F,La Molina,Odontología,2023-12-20,54.01
+P2385,Carlos Díaz,38,M,San Borja,Traumatología,2024-11-21,443.52
+P2386,Carlos Díaz,6,F,San Borja,Ginecología,2024-08-07,231.97
+P2387,María Gómez,95,M,La Molina,Neurología,2024-04-22,303.55
+P2388,Lucía Fernández,84,M,Miraflores,Pediatría,2023-08-23,83.06
+P2389,Ana Torres,59,F,San Isidro,Pediatría,2024-02-03,328.46
+P2390,Luis Pérez,8,M,Surco,,2024-11-23,355.17
+P2391,María Gómez,15,F,La Molina,,2023-06-05,255.8
+P2392,Luis Pérez,28,M,La Molina,Traumatología,2023-12-23,244.16
+P2393,Lucía Fernández,40,F,San Isidro,Ginecología,2024-10-28,296.51
+P2394,Lucía Fernández,11,F,,Ginecología,2023-10-09,264.73
+P2395,María Gómez,79,F,Miraflores,Traumatología,2023-08-08,462.02
+P2396,María Gómez,52,M,Miraflores,Traumatología,2023-12-14,390.87
+P2397,María Gómez,2,F,Surco,Pediatría,2023-06-20,270.84
+P2398,Ana Torres,67,M,La Molina,Neurología,2023-06-30,60.1
+P2399,María Gómez,27,F,San Isidro,,2023-09-01,323.38
+P2400,Lucía Fernández,82,M,Barranco,Ginecología,2024-05-22,376.06
+P2401,Jorge Ramírez,16,M,Surco,Traumatología,2023-03-12,132.88
+P2402,Lucía Fernández,29,F,San Borja,Pediatría,2024-06-17,472.26
+P2403,Lucía Fernández,66,F,Surco,Traumatología,2023-03-02,
+P2404,María Gómez,38,F,,Ginecología,2023-08-24,
+P2405,Luis Pérez,64,M,San Isidro,Cardiología,2024-07-04,66.88
+P2406,Lucía Fernández,94,M,San Borja,,2023-12-27,137.89
+P2407,Jorge Ramírez,11,M,La Molina,Traumatología,2023-04-07,410.68
+P2408,Jorge Ramírez,47,M,San Borja,Neurología,2024-10-12,92.6
+P2409,Luis Pérez,78,M,San Borja,Ginecología,2024-01-12,357.87
+P2410,María Gómez,60,F,La Molina,Pediatría,2023-05-15,195.32
+P2411,Luis Pérez,39,F,Surco,Ginecología,2023-10-24,384.27
+P2412,Jorge Ramírez,4,F,San Borja,Neurología,2023-07-07,219.97
+P2413,Lucía Fernández,66,M,La Molina,Odontología,2024-07-30,466.1
+P2414,Ana Torres,32,F,Barranco,Traumatología,2023-06-21,70.54
+P2415,Lucía Fernández,32,F,Barranco,,2023-04-23,
+P2416,Luis Pérez,45,F,La Molina,Ginecología,2023-05-01,242.59
+P2417,Luis Pérez,40,M,San Borja,Cardiología,2024-08-26,238.57
+P2418,María Gómez,71,F,Miraflores,Traumatología,2024-03-08,66.12
+P2419,Ana Torres,27,F,Surco,Traumatología,2023-08-29,82.51
+P2420,Ana Torres,9,M,La Molina,Pediatría,2023-08-22,458.18
+P2421,Luis Pérez,94,M,San Isidro,Neurología,2023-05-20,232.08
+P2422,Carlos Díaz,35,M,San Isidro,Cardiología,2023-11-07,267.09
+P2423,Ana Torres,7,F,San Isidro,,2023-01-16,
+P2424,María Gómez,76,M,La Molina,Ginecología,2024-09-27,133.47
+P2425,Carlos Díaz,66,M,Surco,Neurología,2024-09-25,210.09
+P2426,María Gómez,8,M,San Borja,Traumatología,2023-01-15,481.95
+P2427,Ana Torres,36,F,San Isidro,Ginecología,2024-08-27,431.23
+P2428,María Gómez,70,M,,Cardiología,2024-03-01,445.35
+P2429,Luis Pérez,69,F,San Borja,Cardiología,2024-03-30,139.19
+P2430,María Gómez,62,M,San Borja,,2024-07-17,
+P2431,Carlos Díaz,46,M,Surco,Odontología,2023-07-09,92.5
+P2432,Ana Torres,62,F,Miraflores,Odontología,2023-11-21,292.44
+P2433,Lucía Fernández,44,M,,Neurología,2023-05-16,286.92
+P2434,Jorge Ramírez,13,F,,Ginecología,2024-01-19,103.7
+P2435,,96,M,Miraflores,Traumatología,2023-11-17,150.34
+P2436,Ana Torres,96,F,Barranco,Pediatría,2024-05-27,
+P2437,Lucía Fernández,29,M,San Borja,Cardiología,2024-03-26,437.68
+P2438,Luis Pérez,36,M,San Borja,Odontología,2023-06-23,471.41
+P2439,Luis Pérez,96,F,La Molina,Cardiología,2024-07-16,71.35
+P2440,Luis Pérez,23,M,Surco,Neurología,2023-05-01,370.77
+P2441,,50,M,Barranco,Traumatología,2024-10-09,56.41
+P2442,Carlos Díaz,22,M,Miraflores,Cardiología,2024-04-27,338.44
+P2443,Luis Pérez,73,M,La Molina,,2024-04-19,324.38
+P2444,,15,M,San Isidro,Ginecología,2023-02-23,348.77
+P2445,Luis Pérez,5,F,San Isidro,Pediatría,2024-05-12,425.67
+P2446,Ana Torres,84,M,Surco,Pediatría,2024-10-15,175.28
+P2447,Ana Torres,67,M,Miraflores,Cardiología,2024-11-14,267.32
+P2448,Jorge Ramírez,62,M,La Molina,Pediatría,2023-06-13,85.75
+P2449,Lucía Fernández,44,M,Surco,Traumatología,2024-10-31,333.7
+P2450,Lucía Fernández,74,F,Barranco,Neurología,2023-07-03,162.29
+P2451,,61,F,Barranco,Ginecología,2023-03-20,171.83
+P2452,Luis Pérez,95,F,Surco,Ginecología,2024-07-15,117.27
+P2453,María Gómez,8,M,Miraflores,Cardiología,2023-06-23,117.13
+P2454,María Gómez,60,M,La Molina,Pediatría,2024-01-11,72.64
+P2455,,12,F,San Borja,Traumatología,2023-05-28,479.61
+P2456,Luis Pérez,58,M,Miraflores,Traumatología,2024-01-13,497.62
+P2457,Carlos Díaz,46,M,San Isidro,,2024-08-08,194.9
+P2458,,57,F,La Molina,Traumatología,2024-03-01,171.44
+P2459,Jorge Ramírez,79,F,Miraflores,Odontología,2023-03-25,165.33
+P2460,María Gómez,19,M,San Borja,Neurología,2023-02-20,422.43
+P2461,María Gómez,8,M,Surco,Odontología,2023-06-10,470.58
+P2462,Lucía Fernández,10,F,San Borja,Cardiología,2023-04-21,402.06
+P2463,Lucía Fernández,58,F,Barranco,Odontología,2023-04-01,67.48
+P2464,Ana Torres,76,F,Surco,,2024-02-29,415.24
+P2465,Ana Torres,41,F,San Isidro,Traumatología,2024-03-23,489.66
+P2466,Jorge Ramírez,29,M,Barranco,Neurología,2024-03-26,387.45
+P2467,Ana Torres,68,F,Miraflores,Cardiología,2023-03-19,311.74
+P2468,María Gómez,93,M,San Borja,Odontología,2023-06-14,453.94
+P2469,Ana Torres,99,M,La Molina,Traumatología,2024-03-13,427.17
+P2470,Ana Torres,33,F,Barranco,Odontología,2023-08-18,245.26
+P2471,Jorge Ramírez,67,F,La Molina,Cardiología,2023-09-15,474.85
+P2472,Lucía Fernández,88,M,,,2024-05-29,216.95
+P2473,María Gómez,68,M,,Ginecología,2023-02-04,155.68
+P2474,Ana Torres,19,F,,Neurología,2023-02-13,208.42
+P2475,María Gómez,34,F,San Borja,Ginecología,2023-09-04,330.74
+P2476,Jorge Ramírez,33,M,Miraflores,Cardiología,2023-11-24,492.74
+P2477,Jorge Ramírez,62,M,Surco,Odontología,2023-07-11,136.48
+P2478,Jorge Ramírez,11,F,San Isidro,Ginecología,2023-02-27,101.64
+P2479,Lucía Fernández,46,M,San Isidro,Ginecología,2023-09-29,155.54
+P2480,Lucía Fernández,23,M,La Molina,Pediatría,2023-09-07,446.74
+P2481,Ana Torres,13,M,Surco,Cardiología,2024-05-09,112.37
+P2482,Jorge Ramírez,15,F,San Borja,Ginecología,2023-06-24,102.42
+P2483,María Gómez,49,F,La Molina,Cardiología,2023-08-30,133.52
+P2484,Carlos Díaz,44,F,Surco,,2023-10-13,73.11
+P2485,María Gómez,9,M,San Borja,,2024-10-19,162.52
+P2486,Jorge Ramírez,38,M,Miraflores,Neurología,2024-06-30,259.4
+P2487,,18,F,,Ginecología,2023-04-21,399.86
+P2488,María Gómez,41,M,San Isidro,Neurología,2023-06-19,96.91
+P2489,Jorge Ramírez,10,M,Miraflores,Odontología,2023-08-17,398.28
+P2490,María Gómez,74,F,Surco,Odontología,2024-02-22,367.44
+P2491,Carlos Díaz,18,M,San Isidro,Neurología,2024-03-26,55.78
+P2492,María Gómez,86,F,Barranco,Odontología,2023-04-09,309.49
+P2493,Lucía Fernández,0,F,San Isidro,Pediatría,2024-05-07,421.61
+P2494,Jorge Ramírez,44,M,San Isidro,Traumatología,2024-08-08,290.1
+P2495,Luis Pérez,83,M,Miraflores,Odontología,2024-10-10,145.01
+P2496,María Gómez,6,F,Miraflores,Ginecología,2024-01-10,110.16
+P2497,Carlos Díaz,9,F,Miraflores,Pediatría,2024-05-12,57.21
+P2498,Luis Pérez,49,M,,Pediatría,2024-09-25,302.85
+P2499,Ana Torres,96,M,Barranco,Traumatología,2023-02-05,316.65
+P2500,Lucía Fernández,26,F,La Molina,Traumatología,2023-11-07,135.42
+P2501,,71,M,Surco,Odontología,2024-01-28,201.25
+P2502,Lucía Fernández,54,F,San Isidro,Traumatología,2024-06-28,77.35
+P2503,Jorge Ramírez,57,F,,Pediatría,2024-08-04,459.48
+P2504,Luis Pérez,63,M,San Borja,Traumatología,2023-10-22,183.4
+P2505,Luis Pérez,23,F,Surco,Neurología,2024-10-19,
+P2506,Jorge Ramírez,71,M,La Molina,Cardiología,2024-01-07,288.07
+P2507,Carlos Díaz,69,F,Surco,Odontología,2024-05-01,436.12
+P2508,Ana Torres,27,M,Barranco,,2023-06-27,230.69
+P2509,Jorge Ramírez,88,F,Surco,Cardiología,2024-02-18,140.65
+P2510,Carlos Díaz,59,M,La Molina,Odontología,2023-09-03,388.02
+P2511,Carlos Díaz,98,M,,Pediatría,2023-12-20,247.51
+P2512,Ana Torres,69,M,,Cardiología,2023-12-31,68.53
+P2513,Jorge Ramírez,91,M,Barranco,Odontología,2023-04-06,166.07
+P2514,Lucía Fernández,56,F,Surco,Odontología,2023-02-24,273.94
+P2515,Luis Pérez,38,F,,Neurología,2023-08-31,77.13
+P2516,Luis Pérez,82,F,Surco,Odontología,2023-12-03,278.56
+P2517,Ana Torres,45,F,Barranco,Cardiología,2024-11-20,90.29
+P2518,Luis Pérez,44,M,Surco,Odontología,2023-05-21,81.82
+P2519,,88,F,Miraflores,Cardiología,2023-12-01,268.66
+P2520,Lucía Fernández,72,M,Miraflores,Pediatría,2023-09-02,96.68
+P2521,Carlos Díaz,92,F,,,2023-04-09,471.85
+P2522,Lucía Fernández,32,M,Surco,Neurología,2024-08-26,328.19
+P2523,Luis Pérez,5,F,La Molina,Pediatría,2024-11-06,333.45
+P2524,Luis Pérez,66,F,Miraflores,,2024-10-13,461.52
+P2525,María Gómez,45,F,San Borja,Ginecología,2023-02-26,360.77
+P2526,María Gómez,94,F,Barranco,Odontología,2024-03-28,153.64
+P2527,María Gómez,32,F,La Molina,,2024-01-30,340.88
+P2528,María Gómez,30,M,La Molina,Pediatría,2023-03-25,368.84
+P2529,María Gómez,20,F,San Isidro,Neurología,2024-09-29,276.93
+P2530,Lucía Fernández,51,F,Barranco,Odontología,2023-08-07,375.01
+P2531,María Gómez,67,F,Surco,Traumatología,2023-04-14,353.1
+P2532,Ana Torres,4,M,La Molina,Traumatología,2023-02-18,238.02
+P2533,,8,M,,Cardiología,2023-04-10,166.18
+P2534,Carlos Díaz,33,M,,Neurología,2023-07-19,75.31
+P2535,María Gómez,45,M,Surco,Odontología,2023-11-21,239.41
+P2536,Luis Pérez,97,F,Barranco,Odontología,2023-02-18,51.21
+P2537,María Gómez,60,M,La Molina,Pediatría,2023-12-20,456.99
+P2538,Luis Pérez,33,F,Miraflores,Neurología,2023-07-26,385.78
+P2539,María Gómez,24,F,Barranco,Odontología,2024-10-30,133.87
+P2540,Carlos Díaz,49,M,San Isidro,Pediatría,2023-08-24,115.69
+P2541,Jorge Ramírez,72,F,La Molina,Pediatría,2024-10-12,
+P2542,Jorge Ramírez,58,M,San Borja,Odontología,2023-11-25,172.39
+P2543,Carlos Díaz,78,M,San Borja,Ginecología,2023-01-03,107.76
+P2544,Carlos Díaz,76,F,Miraflores,Traumatología,2024-03-25,401.52
+P2545,Lucía Fernández,4,M,San Isidro,Cardiología,2023-06-18,417.01
+P2546,Jorge Ramírez,60,M,San Isidro,Traumatología,2024-07-27,108.9
+P2547,Jorge Ramírez,63,F,San Isidro,Cardiología,2024-10-28,411.06
+P2548,Carlos Díaz,51,M,Barranco,Traumatología,2024-07-11,76.0
+P2549,Jorge Ramírez,9,F,Surco,Cardiología,2024-09-26,188.01
+P2550,Ana Torres,2,F,Miraflores,Ginecología,2024-08-28,333.25
+P2551,Carlos Díaz,69,F,La Molina,Odontología,2024-06-21,257.78
+P2552,Luis Pérez,13,M,San Borja,Ginecología,2023-04-24,133.51
+P2553,Lucía Fernández,84,M,Miraflores,Neurología,2024-08-31,403.39
+P2554,Jorge Ramírez,26,M,Miraflores,Neurología,2024-09-01,230.11
+P2555,Luis Pérez,61,F,,Pediatría,2024-05-22,99.66
+P2556,Luis Pérez,61,M,San Borja,Pediatría,2023-03-24,78.61
+P2557,María Gómez,17,F,Surco,Cardiología,2023-12-19,176.45
+P2558,Lucía Fernández,27,F,Miraflores,Pediatría,2024-08-18,442.09
+P2559,Lucía Fernández,68,M,Miraflores,Odontología,2024-01-12,63.11
+P2560,María Gómez,96,M,La Molina,Pediatría,2023-04-05,55.31
+P2561,Jorge Ramírez,86,M,Barranco,Traumatología,2023-12-02,189.79
+P2562,María Gómez,66,M,San Borja,Odontología,2024-08-08,134.41
+P2563,Ana Torres,1,M,San Borja,Odontología,2024-10-08,330.51
+P2564,Jorge Ramírez,66,M,San Borja,Traumatología,2024-11-09,461.23
+P2565,Luis Pérez,34,M,Surco,Pediatría,2024-05-08,70.4
+P2566,María Gómez,38,M,La Molina,Pediatría,2023-10-14,118.15
+P2567,Luis Pérez,36,M,,,2023-02-11,279.22
+P2568,,14,M,Miraflores,Cardiología,2023-04-28,274.81
+P2569,Lucía Fernández,54,M,Surco,Pediatría,2023-09-22,247.74
+P2570,Lucía Fernández,6,M,Miraflores,Neurología,2024-07-09,483.17
+P2571,María Gómez,10,F,San Isidro,Neurología,2023-11-02,238.13
+P2572,,66,F,Miraflores,Odontología,2023-04-09,162.83
+P2573,Luis Pérez,6,M,Barranco,,2024-05-03,68.07
+P2574,María Gómez,41,F,Miraflores,Cardiología,2023-08-09,
+P2575,Luis Pérez,67,M,San Isidro,Traumatología,2024-08-15,295.28
+P2576,María Gómez,34,F,San Borja,Neurología,2024-03-13,255.32
+P2577,Carlos Díaz,94,M,La Molina,,2023-10-01,291.81
+P2578,Ana Torres,90,M,Miraflores,Odontología,2023-01-02,202.4
+P2579,Carlos Díaz,64,F,San Borja,Neurología,2024-03-02,62.01
+P2580,Ana Torres,30,F,San Isidro,Cardiología,2024-03-03,242.06
+P2581,Ana Torres,47,M,Barranco,Neurología,2024-01-07,247.43
+P2582,Ana Torres,36,M,Surco,Pediatría,2024-08-01,427.24
+P2583,Ana Torres,92,M,Miraflores,Ginecología,2024-11-06,328.49
+P2584,Lucía Fernández,64,M,Barranco,Ginecología,2023-01-27,348.92
+P2585,Ana Torres,48,M,San Borja,Ginecología,2023-10-06,498.14
+P2586,Ana Torres,20,M,,Traumatología,2023-01-12,259.61
+P2587,Jorge Ramírez,80,M,Miraflores,Ginecología,2024-03-11,479.33
+P2588,Ana Torres,57,F,Surco,Odontología,2023-05-19,224.22
+P2589,Carlos Díaz,88,M,,Neurología,2023-12-24,418.23
+P2590,Ana Torres,27,F,La Molina,Odontología,2024-10-27,244.78
+P2591,Luis Pérez,19,M,San Borja,Odontología,2023-11-17,202.57
+P2592,Ana Torres,77,M,San Isidro,Neurología,2023-11-12,485.57
+P2593,Lucía Fernández,12,F,La Molina,Ginecología,2023-05-15,210.13
+P2594,Ana Torres,72,F,Barranco,Traumatología,2023-07-31,163.69
+P2595,,83,M,Barranco,Neurología,2023-06-06,208.88
+P2596,Ana Torres,25,M,Barranco,Ginecología,2023-01-01,148.39
+P2597,Lucía Fernández,0,F,La Molina,Pediatría,2023-09-08,334.75
+P2598,María Gómez,90,F,Surco,Ginecología,2023-07-21,467.7
+P2599,Lucía Fernández,27,M,Barranco,Odontología,2023-03-22,212.89
+P2600,Carlos Díaz,82,M,San Borja,Traumatología,2023-07-15,439.74
+P2601,Lucía Fernández,23,F,San Borja,Pediatría,2024-07-17,58.29
+P2602,María Gómez,53,M,,Cardiología,2023-08-24,310.08
+P2603,Ana Torres,17,F,Surco,Traumatología,2023-02-22,417.01
+P2604,Lucía Fernández,4,M,Surco,Pediatría,2024-10-25,158.27
+P2605,María Gómez,43,F,San Isidro,Neurología,2024-11-05,186.0
+P2606,Jorge Ramírez,38,M,La Molina,,2024-10-15,492.79
+P2607,Carlos Díaz,54,M,Miraflores,Traumatología,2024-03-23,296.87
+P2608,Ana Torres,71,M,Miraflores,Pediatría,2024-07-18,195.46
+P2609,Carlos Díaz,73,F,San Isidro,Neurología,2023-10-28,367.51
+P2610,Luis Pérez,28,M,San Borja,Cardiología,2023-12-04,462.73
+P2611,Luis Pérez,78,F,San Isidro,,2024-06-03,
+P2612,Ana Torres,11,M,Surco,Cardiología,2024-10-18,123.78
+P2613,,25,M,San Borja,Traumatología,2024-08-19,173.1
+P2614,Luis Pérez,97,M,Miraflores,Ginecología,2023-10-20,
+P2615,Lucía Fernández,23,F,,Neurología,2023-06-15,277.8
+P2616,Ana Torres,1,F,San Isidro,Traumatología,2023-12-13,130.98
+P2617,Luis Pérez,98,F,San Isidro,Traumatología,2023-02-18,415.21
+P2618,Carlos Díaz,10,F,Barranco,Odontología,2024-11-20,113.35
+P2619,Luis Pérez,37,F,La Molina,Pediatría,2023-12-17,431.78
+P2620,Carlos Díaz,72,F,San Isidro,Traumatología,2023-10-24,202.92
+P2621,Lucía Fernández,78,M,Barranco,Cardiología,2024-03-24,478.34
+P2622,María Gómez,5,F,San Borja,,2023-12-13,433.49
+P2623,Luis Pérez,47,M,Miraflores,Traumatología,2024-09-03,78.82
+P2624,Jorge Ramírez,14,F,Miraflores,Neurología,2024-01-03,432.44
+P2625,María Gómez,25,F,Miraflores,Odontología,2024-04-29,
+P2626,Lucía Fernández,62,M,San Isidro,Ginecología,2024-09-30,481.31
+P2627,María Gómez,29,F,San Borja,Neurología,2023-06-04,180.54
+P2628,Carlos Díaz,94,M,La Molina,,2023-06-17,342.91
+P2629,Ana Torres,42,M,San Isidro,Odontología,2023-08-03,200.45
+P2630,María Gómez,71,F,Barranco,Ginecología,2024-11-05,
+P2631,Ana Torres,5,M,Surco,Ginecología,2023-08-22,469.17
+P2632,María Gómez,62,M,Miraflores,Odontología,2024-03-04,427.52
+P2633,Luis Pérez,66,M,La Molina,Neurología,2024-08-03,182.54
+P2634,Lucía Fernández,80,M,San Borja,,2024-10-20,355.89
+P2635,Carlos Díaz,32,M,San Borja,Pediatría,2023-08-16,195.63
+P2636,Ana Torres,85,F,Surco,Ginecología,2023-03-22,78.95
+P2637,,62,M,San Isidro,Ginecología,2024-03-09,450.64
+P2638,,19,F,San Isidro,Traumatología,2023-06-04,182.27
+P2639,Carlos Díaz,24,F,La Molina,Neurología,2023-11-03,374.47
+P2640,Carlos Díaz,31,M,,,2023-05-05,356.7
+P2641,Ana Torres,66,M,Surco,Traumatología,2024-09-11,356.53
+P2642,Carlos Díaz,34,M,San Borja,Cardiología,2023-06-24,328.06
+P2643,Carlos Díaz,15,F,La Molina,Traumatología,2023-07-23,93.54
+P2644,María Gómez,64,F,San Borja,Pediatría,2024-09-18,382.37
+P2645,Jorge Ramírez,60,M,Surco,Traumatología,2023-11-27,454.16
+P2646,Lucía Fernández,9,M,,,2023-04-23,331.37
+P2647,Luis Pérez,68,M,,Cardiología,2024-11-21,236.8
+P2648,María Gómez,51,F,La Molina,Neurología,2023-12-31,351.79
+P2649,Lucía Fernández,45,M,,Cardiología,2024-01-18,468.2
+P2650,Carlos Díaz,84,M,Miraflores,Cardiología,2023-01-22,481.77
+P2651,Jorge Ramírez,79,F,San Isidro,Pediatría,2024-02-15,95.65
+P2652,Carlos Díaz,9,M,Miraflores,Cardiología,2023-04-18,97.77
+P2653,Carlos Díaz,34,M,Surco,Cardiología,2023-12-16,
+P2654,Jorge Ramírez,93,F,San Borja,Neurología,2024-11-01,134.54
+P2655,Jorge Ramírez,67,M,San Borja,Ginecología,2023-12-09,52.02
+P2656,María Gómez,0,F,Surco,Traumatología,2024-02-04,443.75
+P2657,Luis Pérez,78,F,Surco,Cardiología,2024-01-07,446.93
+P2658,Lucía Fernández,41,M,San Borja,Cardiología,2023-05-28,313.77
+P2659,Jorge Ramírez,82,M,San Isidro,Pediatría,2023-08-15,124.84
+P2660,María Gómez,14,F,Barranco,Cardiología,2024-08-30,
+P2661,Luis Pérez,1,F,Surco,Neurología,2023-03-27,165.85
+P2662,Jorge Ramírez,74,F,San Borja,Pediatría,2023-11-08,156.63
+P2663,Carlos Díaz,22,F,Barranco,,2023-08-01,460.06
+P2664,Luis Pérez,56,M,Barranco,Neurología,2023-02-22,238.4
+P2665,Luis Pérez,45,M,San Borja,Pediatría,2023-04-23,402.85
+P2666,,29,F,Barranco,Neurología,2024-11-08,221.66
+P2667,Jorge Ramírez,81,F,,Cardiología,2024-02-28,188.45
+P2668,Ana Torres,29,M,La Molina,Cardiología,2023-01-28,163.06
+P2669,Jorge Ramírez,32,M,Surco,,2024-06-08,230.41
+P2670,Ana Torres,6,F,La Molina,Odontología,2023-10-31,167.5
+P2671,Luis Pérez,73,M,San Borja,Ginecología,2024-04-22,469.32
+P2672,María Gómez,97,M,San Borja,Traumatología,2023-08-02,419.16
+P2673,Lucía Fernández,98,M,Miraflores,Odontología,2024-11-16,275.59
+P2674,Lucía Fernández,38,F,San Isidro,Cardiología,2024-08-19,153.9
+P2675,María Gómez,12,F,San Borja,,2023-12-06,97.76
+P2676,Ana Torres,77,M,,Pediatría,2023-09-10,218.75
+P2677,Lucía Fernández,20,F,La Molina,Traumatología,2024-11-28,241.01
+P2678,Ana Torres,57,F,Miraflores,Odontología,2024-01-07,102.8
+P2679,Luis Pérez,26,F,La Molina,,2024-10-28,326.05
+P2680,Luis Pérez,8,M,San Borja,Cardiología,2023-07-10,136.92
+P2681,Carlos Díaz,70,M,San Isidro,Traumatología,2023-04-01,63.4
+P2682,Jorge Ramírez,14,M,,Ginecología,2023-10-06,159.78
+P2683,Ana Torres,81,M,La Molina,Pediatría,2024-07-14,426.64
+P2684,Carlos Díaz,76,M,San Borja,Pediatría,2023-02-18,438.58
+P2685,Ana Torres,43,F,La Molina,Odontología,2023-12-06,491.99
+P2686,Carlos Díaz,14,F,Miraflores,Ginecología,2024-03-04,378.14
+P2687,Lucía Fernández,83,F,La Molina,Ginecología,2024-09-01,126.79
+P2688,Luis Pérez,61,F,Miraflores,Neurología,2024-11-01,494.67
+P2689,Luis Pérez,33,M,Miraflores,,2024-06-17,55.09
+P2690,Carlos Díaz,49,M,Barranco,Odontología,2023-02-24,209.03
+P2691,Ana Torres,74,M,La Molina,,2023-07-25,412.96
+P2692,Luis Pérez,87,M,San Isidro,Neurología,2024-02-24,366.07
+P2693,Ana Torres,1,M,Surco,Traumatología,2024-10-12,289.63
+P2694,Lucía Fernández,84,F,La Molina,Traumatología,2023-05-18,489.4
+P2695,María Gómez,34,F,Barranco,Odontología,2024-08-09,222.96
+P2696,María Gómez,79,M,Miraflores,Traumatología,2023-09-06,235.33
+P2697,María Gómez,86,F,Surco,Cardiología,2023-06-29,148.75
+P2698,Ana Torres,93,F,San Isidro,Traumatología,2023-05-10,493.55
+P2699,Carlos Díaz,97,F,La Molina,,2024-09-01,95.96
+P2700,Luis Pérez,21,M,Miraflores,Traumatología,2023-10-07,136.5
+P2701,María Gómez,68,M,San Borja,Neurología,2023-08-20,450.47
+P2702,Luis Pérez,3,F,San Isidro,Neurología,2024-11-30,457.11
+P2703,Luis Pérez,56,M,San Isidro,Traumatología,2024-07-17,446.38
+P2704,María Gómez,43,F,San Borja,Traumatología,2023-04-20,60.59
+P2705,,85,F,San Borja,Traumatología,2024-06-15,91.45
+P2706,María Gómez,80,M,San Isidro,,2024-02-17,338.57
+P2707,Ana Torres,32,M,Barranco,Pediatría,2023-03-13,223.52
+P2708,Jorge Ramírez,94,F,Surco,Traumatología,2024-05-25,233.84
+P2709,Lucía Fernández,42,F,La Molina,Neurología,2023-08-09,169.93
+P2710,María Gómez,91,M,Barranco,Odontología,2024-03-15,410.51
+P2711,Carlos Díaz,14,F,La Molina,Neurología,2023-08-03,
+P2712,María Gómez,67,M,San Isidro,Pediatría,2023-03-12,299.87
+P2713,Carlos Díaz,60,F,Surco,,2023-10-20,432.25
+P2714,Luis Pérez,40,F,Surco,Pediatría,2023-06-04,444.44
+P2715,Luis Pérez,40,F,Miraflores,Ginecología,2024-04-13,333.16
+P2716,Ana Torres,64,F,San Isidro,Neurología,2023-12-08,424.47
+P2717,Luis Pérez,12,M,San Isidro,Cardiología,2023-11-29,273.32
+P2718,Lucía Fernández,72,F,Surco,Ginecología,2024-03-15,201.25
+P2719,Jorge Ramírez,80,F,Surco,,2024-02-23,241.43
+P2720,María Gómez,78,F,San Borja,Traumatología,2023-08-09,
+P2721,María Gómez,47,F,San Isidro,Pediatría,2023-06-19,219.36
+P2722,Lucía Fernández,25,M,San Borja,Neurología,2023-08-22,291.8
+P2723,Jorge Ramírez,97,M,Barranco,Odontología,2023-09-11,358.62
+P2724,Lucía Fernández,9,M,Surco,Odontología,2024-09-23,428.64
+P2725,Carlos Díaz,12,F,San Isidro,Pediatría,2023-12-26,330.62
+P2726,Carlos Díaz,43,M,La Molina,Cardiología,2023-06-12,326.63
+P2727,,95,F,Miraflores,Ginecología,2023-04-11,89.7
+P2728,Luis Pérez,28,M,San Isidro,Traumatología,2024-09-09,223.98
+P2729,Carlos Díaz,47,M,San Borja,Traumatología,2024-09-19,295.71
+P2730,María Gómez,36,F,,Pediatría,2024-05-18,232.22
+P2731,Lucía Fernández,79,F,Surco,Neurología,2024-02-03,385.15
+P2732,Ana Torres,88,M,La Molina,Odontología,2023-10-24,158.22
+P2733,María Gómez,3,M,San Borja,Odontología,2024-09-04,166.94
+P2734,Carlos Díaz,45,F,Barranco,Pediatría,2023-11-19,427.99
+P2735,Ana Torres,85,F,San Borja,Cardiología,2023-07-30,372.68
+P2736,María Gómez,53,M,San Isidro,Traumatología,2024-08-05,374.6
+P2737,Luis Pérez,94,F,San Borja,Ginecología,2023-02-17,358.89
+P2738,Lucía Fernández,56,M,La Molina,Ginecología,2023-01-15,
+P2739,Jorge Ramírez,69,M,San Isidro,Neurología,2023-09-02,113.82
+P2740,Lucía Fernández,97,M,Surco,Traumatología,2024-11-04,132.11
+P2741,Carlos Díaz,26,F,Barranco,Pediatría,2024-09-13,306.81
+P2742,María Gómez,59,F,La Molina,Odontología,2024-08-20,269.79
+P2743,Jorge Ramírez,43,F,Surco,Ginecología,2023-02-18,392.12
+P2744,,55,M,Surco,Neurología,2024-07-28,197.28
+P2745,Luis Pérez,14,F,San Borja,Ginecología,2024-07-15,231.37
+P2746,Jorge Ramírez,33,F,Miraflores,Neurología,2024-10-14,427.3
+P2747,Lucía Fernández,59,M,La Molina,Neurología,2024-10-22,346.66
+P2748,Carlos Díaz,54,M,,Ginecología,2024-08-21,222.37
+P2749,María Gómez,28,M,La Molina,Traumatología,2024-07-18,
+P2750,Lucía Fernández,39,F,San Isidro,Neurología,2023-03-20,483.4
+P2751,María Gómez,81,M,Barranco,Odontología,2023-03-28,165.48
+P2752,Ana Torres,56,F,,Odontología,2024-04-19,159.65
+P2753,Jorge Ramírez,39,F,San Borja,Odontología,2023-02-18,246.51
+P2754,Luis Pérez,96,F,San Borja,Traumatología,2024-07-20,180.8
+P2755,Carlos Díaz,92,F,Barranco,Cardiología,2024-04-26,453.68
+P2756,,24,M,Miraflores,,2024-04-30,196.92
+P2757,Carlos Díaz,97,F,La Molina,Odontología,2023-05-30,259.97
+P2758,Lucía Fernández,87,F,Barranco,Traumatología,2024-02-04,73.54
+P2759,Jorge Ramírez,18,F,La Molina,Pediatría,2023-12-01,175.64
+P2760,,46,F,La Molina,Traumatología,2024-09-10,312.45
+P2761,Lucía Fernández,92,M,Barranco,Neurología,2023-03-08,190.17
+P2762,Luis Pérez,22,M,,Odontología,2023-07-26,462.06
+P2763,Lucía Fernández,97,F,,Neurología,2023-04-04,466.31
+P2764,,83,M,Barranco,Cardiología,2024-02-22,418.82
+P2765,Ana Torres,88,F,San Borja,Neurología,2023-02-27,303.82
+P2766,Jorge Ramírez,70,F,Barranco,Ginecología,2024-06-04,225.45
+P2767,Lucía Fernández,69,F,La Molina,Ginecología,2024-07-20,385.4
+P2768,Carlos Díaz,52,F,San Isidro,Odontología,2023-10-13,209.37
+P2769,Luis Pérez,85,M,San Isidro,Traumatología,2023-03-19,260.55
+P2770,Carlos Díaz,56,F,Barranco,Traumatología,2023-07-16,438.78
+P2771,Jorge Ramírez,71,M,Surco,Traumatología,2023-08-31,329.51
+P2772,Ana Torres,36,M,Surco,Ginecología,2023-09-14,470.31
+P2773,Jorge Ramírez,53,F,Surco,Odontología,2023-07-11,325.32
+P2774,María Gómez,77,F,Surco,Ginecología,2024-04-10,426.62
+P2775,,5,M,Miraflores,Neurología,2023-09-27,
+P2776,Jorge Ramírez,15,M,Barranco,Neurología,2024-09-03,194.08
+P2777,Ana Torres,76,F,San Borja,Cardiología,2023-02-08,333.63
+P2778,Carlos Díaz,89,F,La Molina,Pediatría,2023-06-24,141.5
+P2779,Ana Torres,41,F,Surco,Cardiología,2024-06-08,298.43
+P2780,María Gómez,88,M,Barranco,Traumatología,2023-02-13,202.23
+P2781,Luis Pérez,98,F,Surco,Neurología,2024-07-19,354.06
+P2782,Ana Torres,12,F,La Molina,Ginecología,2023-07-02,282.57
+P2783,Ana Torres,76,M,San Isidro,Pediatría,2023-05-13,110.94
+P2784,Luis Pérez,84,F,Barranco,Odontología,2024-02-08,448.28
+P2785,Jorge Ramírez,10,F,Miraflores,Odontología,2023-12-17,447.99
+P2786,Lucía Fernández,5,F,Barranco,Pediatría,2024-06-15,317.21
+P2787,Ana Torres,73,M,San Borja,Traumatología,2023-01-30,330.35
+P2788,Ana Torres,75,F,San Isidro,Odontología,2023-12-10,467.35
+P2789,,32,M,Surco,Traumatología,2023-10-24,463.97
+P2790,Jorge Ramírez,29,M,San Isidro,,2024-08-31,276.04
+P2791,Luis Pérez,96,F,Surco,Neurología,2023-08-09,330.54
+P2792,Luis Pérez,36,F,Surco,Ginecología,2024-04-03,266.61
+P2793,Jorge Ramírez,49,M,La Molina,Cardiología,2024-01-20,360.13
+P2794,Jorge Ramírez,69,M,,Traumatología,2024-04-13,92.6
+P2795,Ana Torres,17,F,Barranco,,2023-07-26,107.65
+P2796,María Gómez,36,F,,Cardiología,2024-08-11,405.24
+P2797,Jorge Ramírez,64,M,Barranco,Odontología,2023-12-24,91.83
+P2798,Luis Pérez,39,F,San Borja,Traumatología,2023-11-07,291.68
+P2799,Carlos Díaz,72,F,Miraflores,Odontología,2024-06-08,413.26
+P2800,Carlos Díaz,79,F,Miraflores,,2023-08-02,109.31
+P2801,Luis Pérez,7,M,Miraflores,Traumatología,2024-11-02,341.56
+P2802,Lucía Fernández,70,F,Surco,,2024-03-01,383.51
+P2803,Ana Torres,31,M,Barranco,Traumatología,2024-05-09,190.35
+P2804,María Gómez,41,M,,Traumatología,2024-07-12,338.78
+P2805,Ana Torres,1,M,San Borja,Ginecología,2024-05-09,104.59
+P2806,Ana Torres,89,F,Surco,Neurología,2024-03-10,247.03
+P2807,Carlos Díaz,99,M,Miraflores,Cardiología,2024-05-20,364.26
+P2808,,78,F,San Borja,Pediatría,2023-12-09,55.15
+P2809,Lucía Fernández,67,M,Miraflores,Traumatología,2024-11-18,65.77
+P2810,Ana Torres,84,F,Miraflores,Traumatología,2023-10-24,95.6
+P2811,Ana Torres,32,M,San Borja,,2023-07-16,425.41
+P2812,Jorge Ramírez,66,M,San Isidro,Odontología,2024-02-22,382.31
+P2813,Lucía Fernández,87,F,Miraflores,Ginecología,2024-05-01,86.32
+P2814,Carlos Díaz,92,F,San Borja,Traumatología,2024-01-02,410.48
+P2815,Luis Pérez,60,M,Surco,Pediatría,2024-08-04,418.47
+P2816,Carlos Díaz,53,M,,Cardiología,2023-08-20,474.34
+P2817,María Gómez,55,F,Surco,Cardiología,2023-02-11,277.34
+P2818,Lucía Fernández,37,M,Surco,Odontología,2023-01-30,162.52
+P2819,Carlos Díaz,9,M,Surco,Odontología,2023-04-20,442.69
+P2820,Ana Torres,91,M,La Molina,Ginecología,2024-08-29,131.44
+P2821,Jorge Ramírez,9,F,San Borja,Cardiología,2024-10-29,91.38
+P2822,Carlos Díaz,40,F,Miraflores,Ginecología,2024-10-11,425.88
+P2823,Ana Torres,12,M,San Isidro,Cardiología,2024-04-28,424.83
+P2824,María Gómez,80,F,San Borja,Cardiología,2023-05-17,130.18
+P2825,Ana Torres,46,F,,Odontología,2023-03-30,
+P2826,Carlos Díaz,84,F,La Molina,Odontología,2023-03-06,359.35
+P2827,,62,F,La Molina,Odontología,2024-07-20,249.04
+P2828,Jorge Ramírez,61,M,La Molina,Neurología,2023-07-10,149.05
+P2829,Lucía Fernández,35,F,La Molina,Ginecología,2024-10-14,169.89
+P2830,Jorge Ramírez,84,M,Barranco,Ginecología,2023-04-30,277.45
+P2831,Ana Torres,97,M,Barranco,,2023-11-07,208.36
+P2832,Lucía Fernández,65,F,La Molina,Odontología,2024-08-11,70.17
+P2833,Jorge Ramírez,98,F,Surco,Pediatría,2024-09-15,422.39
+P2834,Jorge Ramírez,75,M,Surco,Neurología,2023-02-27,231.43
+P2835,Lucía Fernández,31,M,Miraflores,Neurología,2023-07-16,466.5
+P2836,Jorge Ramírez,30,M,Surco,Odontología,2024-06-06,494.44
+P2837,Ana Torres,16,F,Surco,Neurología,2023-07-27,476.14
+P2838,Luis Pérez,66,F,Surco,Pediatría,2023-01-12,342.99
+P2839,Lucía Fernández,25,F,San Isidro,Traumatología,2023-01-11,256.37
+P2840,María Gómez,44,F,Surco,Traumatología,2023-01-31,354.29
+P2841,Carlos Díaz,19,M,La Molina,Traumatología,2024-02-13,483.15
+P2842,Jorge Ramírez,40,F,San Borja,Pediatría,2024-06-11,194.8
+P2843,María Gómez,12,M,,Traumatología,2023-05-21,158.0
+P2844,Lucía Fernández,74,M,San Borja,Cardiología,2024-08-13,139.41
+P2845,Lucía Fernández,19,F,Surco,Pediatría,2024-05-14,75.49
+P2846,Lucía Fernández,85,M,,,2023-11-11,355.41
+P2847,Carlos Díaz,29,M,Surco,Ginecología,2024-06-24,174.24
+P2848,Lucía Fernández,24,F,San Borja,Neurología,2023-02-18,211.2
+P2849,Jorge Ramírez,38,F,San Isidro,Odontología,2024-04-24,321.4
+P2850,Jorge Ramírez,55,F,La Molina,Pediatría,2023-12-17,166.65
+P2851,Lucía Fernández,99,F,La Molina,,2024-11-30,347.59
+P2852,María Gómez,36,F,,,2024-08-02,107.36
+P2853,Lucía Fernández,50,M,Surco,Pediatría,2024-08-05,61.81
+P2854,Ana Torres,84,M,Miraflores,Neurología,2023-12-22,367.05
+P2855,Lucía Fernández,23,M,Barranco,Neurología,2023-06-15,183.8
+P2856,Luis Pérez,52,M,,Ginecología,2024-08-10,400.91
+P2857,Carlos Díaz,80,F,Miraflores,Pediatría,2023-04-11,382.05
+P2858,,45,M,La Molina,Neurología,2023-02-26,
+P2859,Lucía Fernández,75,F,Miraflores,Neurología,2023-03-11,158.2
+P2860,Carlos Díaz,76,M,Surco,Ginecología,2024-02-08,403.84
+P2861,María Gómez,38,M,Surco,Neurología,2024-09-11,143.61
+P2862,María Gómez,31,F,La Molina,Traumatología,2024-09-02,154.51
+P2863,Carlos Díaz,68,F,Miraflores,Traumatología,2024-10-12,236.83
+P2864,Jorge Ramírez,92,F,San Isidro,Pediatría,2024-04-14,281.27
+P2865,Luis Pérez,91,F,La Molina,Cardiología,2024-02-13,483.66
+P2866,María Gómez,29,M,Miraflores,Odontología,2024-08-09,142.85
+P2867,María Gómez,57,F,La Molina,Pediatría,2024-08-02,341.86
+P2868,,71,M,San Isidro,Traumatología,2023-07-31,334.29
+P2869,Luis Pérez,89,F,La Molina,Traumatología,2023-10-12,329.05
+P2870,Luis Pérez,6,M,La Molina,Traumatología,2023-05-28,
+P2871,María Gómez,25,F,San Isidro,Cardiología,2023-09-22,
+P2872,Jorge Ramírez,33,M,Barranco,Cardiología,2023-09-04,69.02
+P2873,María Gómez,8,F,Barranco,Neurología,2023-08-24,254.8
+P2874,María Gómez,42,F,Barranco,Pediatría,2023-02-01,415.83
+P2875,Carlos Díaz,71,F,San Borja,Neurología,2023-06-16,376.5
+P2876,Ana Torres,18,F,Miraflores,Pediatría,2023-09-24,226.17
+P2877,María Gómez,75,F,La Molina,,2024-03-01,179.92
+P2878,Jorge Ramírez,26,M,Miraflores,Odontología,2023-08-10,90.32
+P2879,Luis Pérez,72,M,,Neurología,2024-05-27,96.36
+P2880,Luis Pérez,19,F,San Borja,Odontología,2023-03-17,189.06
+P2881,Jorge Ramírez,3,M,San Borja,Pediatría,2023-08-11,93.35
+P2882,María Gómez,31,M,San Borja,Pediatría,2023-01-24,141.63
+P2883,Jorge Ramírez,3,M,Miraflores,Odontología,2023-11-30,318.31
+P2884,Luis Pérez,26,F,Surco,Cardiología,2024-02-27,433.5
+P2885,Ana Torres,54,F,Miraflores,Neurología,2023-02-04,121.56
+P2886,Ana Torres,22,M,La Molina,Traumatología,2023-01-11,201.2
+P2887,Lucía Fernández,62,F,Surco,Neurología,2023-09-26,94.66
+P2888,Carlos Díaz,16,F,La Molina,Ginecología,2024-11-05,191.24
+P2889,Lucía Fernández,4,F,Barranco,Ginecología,2024-01-06,288.92
+P2890,Luis Pérez,50,F,Barranco,Pediatría,2024-11-02,217.97
+P2891,María Gómez,1,F,La Molina,Traumatología,2023-09-11,311.37
+P2892,Lucía Fernández,91,F,San Isidro,Neurología,2023-12-18,83.96
+P2893,Luis Pérez,76,F,Miraflores,Odontología,2023-01-23,243.1
+P2894,Jorge Ramírez,83,F,La Molina,Cardiología,2024-03-23,94.04
+P2895,Jorge Ramírez,39,F,La Molina,Odontología,2024-07-31,346.82
+P2896,Jorge Ramírez,69,F,,Traumatología,2023-09-21,475.41
+P2897,María Gómez,19,M,Miraflores,Neurología,2024-11-01,443.15
+P2898,Lucía Fernández,57,F,Miraflores,Cardiología,2024-10-11,354.72
+P2899,Carlos Díaz,66,F,San Borja,Ginecología,2023-03-15,232.41
+P2900,,95,F,La Molina,Neurología,2023-08-24,146.62
+P2901,María Gómez,25,F,Miraflores,Neurología,2024-06-29,64.09
+P2902,Ana Torres,94,M,San Isidro,Odontología,2023-07-18,372.62
+P2903,Lucía Fernández,99,F,Barranco,Neurología,2023-08-17,289.81
+P2904,Ana Torres,59,F,Surco,Cardiología,2023-01-03,492.17
+P2905,Ana Torres,84,F,San Isidro,Traumatología,2024-08-10,96.64
+P2906,Lucía Fernández,30,F,San Isidro,Ginecología,2024-04-30,365.19
+P2907,Jorge Ramírez,89,F,Barranco,Traumatología,2023-06-20,496.62
+P2908,Ana Torres,78,M,Miraflores,Ginecología,2024-09-23,444.22
+P2909,Lucía Fernández,12,F,Miraflores,Cardiología,2023-08-27,227.88
+P2910,Ana Torres,49,F,Barranco,Odontología,2023-09-25,220.95
+P2911,Jorge Ramírez,56,F,San Isidro,Ginecología,2023-11-06,242.61
+P2912,Ana Torres,64,M,Surco,Traumatología,2023-11-28,275.42
+P2913,María Gómez,41,F,San Isidro,Pediatría,2023-12-11,
+P2914,Luis Pérez,60,M,,Cardiología,2023-01-12,366.02
+P2915,María Gómez,27,M,San Isidro,Cardiología,2023-01-31,183.98
+P2916,Lucía Fernández,21,F,La Molina,Cardiología,2023-02-10,332.09
+P2917,Carlos Díaz,35,M,Miraflores,Pediatría,2023-06-09,291.32
+P2918,Lucía Fernández,26,F,Miraflores,Cardiología,2024-01-05,
+P2919,Lucía Fernández,52,M,Barranco,Ginecología,2024-10-28,250.12
+P2920,Luis Pérez,10,F,San Borja,Odontología,2023-04-23,106.75
+P2921,Carlos Díaz,69,F,Barranco,Odontología,2024-05-26,
+P2922,Luis Pérez,36,F,San Borja,Ginecología,2023-07-22,415.88
+P2923,Carlos Díaz,93,F,San Borja,Cardiología,2024-11-04,270.67
+P2924,Ana Torres,15,M,La Molina,,2023-10-01,398.41
+P2925,Ana Torres,78,M,San Borja,Pediatría,2023-01-03,141.32
+P2926,Luis Pérez,62,F,Barranco,Pediatría,2024-04-25,257.3
+P2927,María Gómez,79,F,Surco,Traumatología,2023-12-04,94.31
+P2928,Lucía Fernández,32,F,Surco,Traumatología,2024-06-17,314.73
+P2929,Luis Pérez,16,F,Surco,Ginecología,2024-10-17,372.28
+P2930,Lucía Fernández,48,M,San Borja,Cardiología,2023-07-19,415.14
+P2931,Jorge Ramírez,38,M,Surco,Traumatología,2024-11-22,334.18
+P2932,Lucía Fernández,68,F,La Molina,Neurología,2024-01-03,426.33
+P2933,Lucía Fernández,15,F,La Molina,Cardiología,2024-08-21,224.51
+P2934,,97,F,San Borja,Ginecología,2023-07-25,99.05
+P2935,Ana Torres,70,M,San Isidro,Neurología,2023-12-24,462.68
+P2936,Jorge Ramírez,15,F,Barranco,Ginecología,2023-05-23,277.21
+P2937,Lucía Fernández,61,F,San Isidro,Pediatría,2024-09-08,212.52
+P2938,,7,F,Miraflores,Ginecología,2023-10-01,438.28
+P2939,María Gómez,25,F,San Borja,Ginecología,2023-08-05,374.6
+P2940,Lucía Fernández,98,M,San Borja,Pediatría,2024-06-07,357.18
+P2941,Carlos Díaz,53,M,La Molina,Pediatría,2023-11-20,114.81
+P2942,Luis Pérez,7,F,Barranco,Pediatría,2023-07-11,489.19
+P2943,Ana Torres,12,M,La Molina,Pediatría,2024-07-04,99.67
+P2944,Ana Torres,11,M,,Odontología,2023-10-02,389.87
+P2945,Jorge Ramírez,45,F,,Pediatría,2024-01-29,373.64
+P2946,Luis Pérez,1,M,Miraflores,Cardiología,2024-09-06,121.28
+P2947,Carlos Díaz,61,M,La Molina,Cardiología,2023-01-17,305.13
+P2948,Ana Torres,86,F,San Isidro,Odontología,2023-03-12,190.07
+P2949,Luis Pérez,21,M,Miraflores,Ginecología,2023-07-27,211.08
+P2950,María Gómez,78,F,San Borja,Odontología,2023-12-02,65.3
+P2951,Jorge Ramírez,83,F,Miraflores,Ginecología,2024-06-18,461.02
+P2952,,57,F,Barranco,Odontología,2024-01-08,180.88
+P2953,María Gómez,7,M,San Borja,Ginecología,2023-05-06,68.45
+P2954,Lucía Fernández,52,M,Barranco,,2024-06-06,341.93
+P2955,Carlos Díaz,60,F,Miraflores,,2024-11-10,402.74
+P2956,Lucía Fernández,41,F,Miraflores,,2023-01-06,306.21
+P2957,Ana Torres,31,M,,Ginecología,2024-05-08,357.54
+P2958,Carlos Díaz,83,F,San Isidro,,2024-03-20,168.77
+P2959,Ana Torres,97,M,San Borja,,2023-11-16,208.63
+P2960,Jorge Ramírez,55,M,Surco,Odontología,2023-02-26,383.77
+P2961,Luis Pérez,22,F,San Isidro,Ginecología,2024-10-10,322.29
+P2962,Jorge Ramírez,0,M,Miraflores,Pediatría,2023-02-13,177.73
+P2963,Lucía Fernández,62,M,San Borja,Odontología,2023-12-22,218.91
+P2964,Carlos Díaz,90,F,San Isidro,Traumatología,2024-07-29,84.31
+P2965,Carlos Díaz,97,F,San Borja,Neurología,2024-01-31,380.41
+P2966,Ana Torres,25,M,Barranco,Ginecología,2023-06-06,300.68
+P2967,,84,M,Miraflores,Cardiología,2024-09-17,326.46
+P2968,María Gómez,94,F,Surco,,2023-01-02,283.31
+P2969,Lucía Fernández,45,F,Miraflores,Traumatología,2024-11-17,107.36
+P2970,Carlos Díaz,78,M,San Isidro,Odontología,2023-04-21,239.94
+P2971,Ana Torres,71,M,Miraflores,,2023-08-03,118.13
+P2972,Luis Pérez,1,M,Miraflores,,2024-04-13,494.27
+P2973,Jorge Ramírez,9,M,San Borja,Neurología,2023-05-19,280.96
+P2974,Lucía Fernández,50,F,Surco,Ginecología,2023-01-23,436.27
+P2975,Jorge Ramírez,23,F,La Molina,,2024-03-09,444.77
+P2976,María Gómez,63,F,Barranco,Odontología,2023-11-18,94.96
+P2977,Ana Torres,87,M,La Molina,Cardiología,2023-04-19,278.07
+P2978,Carlos Díaz,41,F,San Borja,Cardiología,2023-10-20,387.5
+P2979,Luis Pérez,94,F,Surco,Cardiología,2023-08-05,
+P2980,Lucía Fernández,39,M,Surco,Neurología,2023-06-26,94.64
+P2981,,5,F,San Borja,Odontología,2024-11-03,358.67
+P2982,Luis Pérez,27,M,San Borja,Odontología,2024-05-10,384.8
+P2983,,12,M,La Molina,Odontología,2023-11-30,433.75
+P2984,María Gómez,77,F,Barranco,Odontología,2023-07-05,282.61
+P2985,Lucía Fernández,60,F,Miraflores,Odontología,2024-09-03,90.08
+P2986,Luis Pérez,44,F,Surco,Ginecología,2023-06-18,343.92
+P2987,Ana Torres,62,F,Barranco,Pediatría,2023-12-18,315.13
+P2988,Jorge Ramírez,36,F,La Molina,,2023-12-19,68.53
+P2989,,50,F,Barranco,Traumatología,2024-04-27,106.91
+P2990,Ana Torres,26,M,San Borja,Traumatología,2024-01-11,479.59
+P2991,Ana Torres,32,M,Barranco,Traumatología,2024-01-09,304.54
+P2992,Jorge Ramírez,45,M,La Molina,Cardiología,2024-11-25,304.55
+P2993,Ana Torres,74,F,,Cardiología,2023-06-26,156.75
+P2994,Ana Torres,15,F,San Isidro,Neurología,2024-09-28,410.4
+P2995,Lucía Fernández,96,F,,Pediatría,2024-10-11,179.0
+P2996,Ana Torres,20,M,,Cardiología,2023-05-31,311.38
+P2997,Lucía Fernández,55,F,,Cardiología,2023-03-29,110.87
+P2998,Carlos Díaz,77,M,Surco,Pediatría,2024-11-26,427.6
+P2999,Jorge Ramírez,79,F,La Molina,Pediatría,2023-06-25,466.57
+P3000,María Gómez,30,F,La Molina,Neurología,2023-01-25,496.15
